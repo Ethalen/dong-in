@@ -51,7 +51,7 @@
       "오솟",
       "취미글주의"
     ],
-    "cover": "https://img.ridicdn.net/cover/6305000035/large#1",
+    "cover": "https://img.ridicdn.net/cover/6305000036/large#1",
     "category": "판타지/SF / 웹툰",
     "rating": "all",
     "rank": 2,
@@ -60,18 +60,18 @@
     "updatedAt": "2026-07-06T15:00:00.000Z",
     "price": {
       "currency": "KRW",
-      "current": 500,
+      "current": 300,
       "regular": 500,
-      "discountRate": 0,
+      "discountRate": 40,
       "unit": "episode",
       "seriesTotal": {
-        "current": 17000,
-        "regular": 17000,
-        "count": 34
+        "current": 10700,
+        "regular": 17500,
+        "count": 35
       },
       "rentalTotal": {
-        "current": 9300,
-        "regular": 9300
+        "current": 9600,
+        "regular": 9600
       }
     },
     "promo": {
@@ -125,46 +125,6 @@
   {
     "source": "ridi",
     "region": "KR",
-    "id": "5536000001",
-    "url": "https://ridibooks.com/books/5536000001",
-    "title": "상류 사회 1화",
-    "seriesTitle": "상류 사회",
-    "authors": [
-      "스르륵코믹스",
-      "견우"
-    ],
-    "cover": "https://img.ridicdn.net/cover/5536000115/large#1",
-    "category": "로판 / 웹툰",
-    "rating": "all",
-    "rank": 4,
-    "rankList": "webtoon:monthly",
-    "releasedAt": "2024-04-07T15:00:00.000Z",
-    "updatedAt": "2026-11-22T15:00:00.000Z",
-    "price": {
-      "currency": "KRW",
-      "current": 500,
-      "regular": 500,
-      "discountRate": 0,
-      "unit": "episode",
-      "seriesTotal": {
-        "current": 53500,
-        "regular": 53500,
-        "count": 107
-      },
-      "rentalTotal": {
-        "current": 31200,
-        "regular": 31200
-      }
-    },
-    "promo": {
-      "freeEpisodes": 3,
-      "text": null
-    },
-    "titleKey": "상류사회"
-  },
-  {
-    "source": "ridi",
-    "region": "KR",
     "id": "6039000001",
     "url": "https://ridibooks.com/books/6039000001",
     "title": "악인 남편 1화",
@@ -176,7 +136,7 @@
     "cover": "https://img.ridicdn.net/cover/6039000056/large#1",
     "category": "로판 / 웹툰",
     "rating": "all",
-    "rank": 5,
+    "rank": 4,
     "rankList": "webtoon:monthly",
     "releasedAt": "2025-09-06T15:00:00.000Z",
     "updatedAt": "2026-11-26T15:00:00.000Z",
@@ -201,6 +161,46 @@
       "text": null
     },
     "titleKey": "악인남편"
+  },
+  {
+    "source": "ridi",
+    "region": "KR",
+    "id": "5536000001",
+    "url": "https://ridibooks.com/books/5536000001",
+    "title": "상류 사회 1화",
+    "seriesTitle": "상류 사회",
+    "authors": [
+      "스르륵코믹스",
+      "견우"
+    ],
+    "cover": "https://img.ridicdn.net/cover/5536000115/large#1",
+    "category": "로판 / 웹툰",
+    "rating": "all",
+    "rank": 5,
+    "rankList": "webtoon:monthly",
+    "releasedAt": "2024-04-07T15:00:00.000Z",
+    "updatedAt": "2026-11-22T15:00:00.000Z",
+    "price": {
+      "currency": "KRW",
+      "current": 500,
+      "regular": 500,
+      "discountRate": 0,
+      "unit": "episode",
+      "seriesTotal": {
+        "current": 53500,
+        "regular": 53500,
+        "count": 107
+      },
+      "rentalTotal": {
+        "current": 31200,
+        "regular": 31200
+      }
+    },
+    "promo": {
+      "freeEpisodes": 3,
+      "text": null
+    },
+    "titleKey": "상류사회"
   },
   {
     "source": "ridi",
@@ -568,6 +568,47 @@
   {
     "source": "ridi",
     "region": "KR",
+    "id": "3776004050",
+    "url": "https://ridibooks.com/books/3776004050",
+    "title": "봄 불은 여우 불이라 [개정판] 1화",
+    "seriesTitle": "봄 불은 여우 불이라 [개정판]",
+    "authors": [
+      "까나밀",
+      "떼냐",
+      "박희"
+    ],
+    "cover": "https://img.ridicdn.net/cover/3776004079/large#1",
+    "category": "로맨스 / 웹툰",
+    "rating": "all",
+    "rank": 15,
+    "rankList": "webtoon:monthly",
+    "releasedAt": "2026-10-31T15:00:00.000Z",
+    "updatedAt": "2026-11-28T15:00:00.000Z",
+    "price": {
+      "currency": "KRW",
+      "current": 500,
+      "regular": 500,
+      "discountRate": 0,
+      "unit": "episode",
+      "seriesTotal": {
+        "current": 7500,
+        "regular": 7500,
+        "count": 15
+      },
+      "rentalTotal": {
+        "current": 3600,
+        "regular": 3600
+      }
+    },
+    "promo": {
+      "freeEpisodes": 3,
+      "text": null
+    },
+    "titleKey": "봄불은여우불이라"
+  },
+  {
+    "source": "ridi",
+    "region": "KR",
     "id": "4158001245",
     "url": "https://ridibooks.com/books/4158001245",
     "title": "블랙우드 경은 하녀의 죽음에 책임이 있다 1화",
@@ -578,7 +619,7 @@
     "cover": "https://img.ridicdn.net/cover/4158001326/large#1",
     "category": "로판 / 웹툰",
     "rating": "all",
-    "rank": 15,
+    "rank": 16,
     "rankList": "webtoon:monthly",
     "releasedAt": "2026-10-21T15:00:00.000Z",
     "updatedAt": "2026-11-25T15:00:00.000Z",
@@ -603,47 +644,6 @@
       "text": null
     },
     "titleKey": "블랙우드경은하녀의죽음에책임이있다"
-  },
-  {
-    "source": "ridi",
-    "region": "KR",
-    "id": "3776004050",
-    "url": "https://ridibooks.com/books/3776004050",
-    "title": "봄 불은 여우 불이라 [개정판] 1화",
-    "seriesTitle": "봄 불은 여우 불이라 [개정판]",
-    "authors": [
-      "까나밀",
-      "떼냐",
-      "박희"
-    ],
-    "cover": "https://img.ridicdn.net/cover/3776004078/large#1",
-    "category": "로맨스 / 웹툰",
-    "rating": "all",
-    "rank": 16,
-    "rankList": "webtoon:monthly",
-    "releasedAt": "2026-10-31T15:00:00.000Z",
-    "updatedAt": "2026-11-21T15:00:00.000Z",
-    "price": {
-      "currency": "KRW",
-      "current": 500,
-      "regular": 500,
-      "discountRate": 0,
-      "unit": "episode",
-      "seriesTotal": {
-        "current": 7000,
-        "regular": 7000,
-        "count": 14
-      },
-      "rentalTotal": {
-        "current": 3300,
-        "regular": 3300
-      }
-    },
-    "promo": {
-      "freeEpisodes": 3,
-      "text": null
-    },
-    "titleKey": "봄불은여우불이라"
   },
   {
     "source": "ridi",
@@ -738,13 +738,13 @@
       "므랑",
       "그일도"
     ],
-    "cover": "https://img.ridicdn.net/cover/3000018037/large#1",
+    "cover": "https://img.ridicdn.net/cover/3000018039/large#1",
     "category": "로맨스 / 드라마 / 웹툰",
     "rating": "all",
     "rank": 19,
     "rankList": "webtoon:monthly",
     "releasedAt": "2026-11-07T15:00:00.000Z",
-    "updatedAt": "2026-11-21T15:00:00.000Z",
+    "updatedAt": "2026-11-28T15:00:00.000Z",
     "price": {
       "currency": "KRW",
       "current": 500,
@@ -752,13 +752,13 @@
       "discountRate": 0,
       "unit": "episode",
       "seriesTotal": {
-        "current": 7000,
-        "regular": 7000,
-        "count": 14
+        "current": 7500,
+        "regular": 7500,
+        "count": 15
       },
       "rentalTotal": {
-        "current": 3900,
-        "regular": 3900
+        "current": 4200,
+        "regular": 4200
       }
     },
     "promo": {
@@ -1211,48 +1211,6 @@
   {
     "source": "ridi",
     "region": "KR",
-    "id": "6283000001",
-    "url": "https://ridibooks.com/books/6283000001",
-    "title": "언아더 헤븐 프롤로그",
-    "seriesTitle": "언아더 헤븐",
-    "authors": [
-      "아트리",
-      "단하루",
-      "오쏘",
-      "황유하"
-    ],
-    "cover": "https://img.ridicdn.net/cover/6283000107/large#1",
-    "category": "로판 / 웹툰",
-    "rating": "all",
-    "rank": 31,
-    "rankList": "webtoon:monthly",
-    "releasedAt": "2026-06-22T15:00:00.000Z",
-    "updatedAt": "2026-11-19T15:00:00.000Z",
-    "price": {
-      "currency": "KRW",
-      "current": 500,
-      "regular": 500,
-      "discountRate": 0,
-      "unit": "episode",
-      "seriesTotal": {
-        "current": 38500,
-        "regular": 38500,
-        "count": 77
-      },
-      "rentalTotal": {
-        "current": 21900,
-        "regular": 21900
-      }
-    },
-    "promo": {
-      "freeEpisodes": 4,
-      "text": null
-    },
-    "titleKey": "언아더헤븐"
-  },
-  {
-    "source": "ridi",
-    "region": "KR",
     "id": "5208000065",
     "url": "https://ridibooks.com/books/5208000065",
     "title": "안개를 삼킨 나비 프롤로그",
@@ -1264,7 +1222,7 @@
     "cover": "https://img.ridicdn.net/cover/5208000108/large#1",
     "category": "로판 / 웹툰",
     "rating": "all",
-    "rank": 32,
+    "rank": 31,
     "rankList": "webtoon:monthly",
     "releasedAt": "2025-12-01T15:00:00.000Z",
     "updatedAt": "2026-09-07T15:00:00.000Z",
@@ -1293,6 +1251,90 @@
   {
     "source": "ridi",
     "region": "KR",
+    "id": "6283000001",
+    "url": "https://ridibooks.com/books/6283000001",
+    "title": "언아더 헤븐 프롤로그",
+    "seriesTitle": "언아더 헤븐",
+    "authors": [
+      "아트리",
+      "단하루",
+      "오쏘",
+      "황유하"
+    ],
+    "cover": "https://img.ridicdn.net/cover/6283000107/large#1",
+    "category": "로판 / 웹툰",
+    "rating": "all",
+    "rank": 32,
+    "rankList": "webtoon:monthly",
+    "releasedAt": "2026-06-22T15:00:00.000Z",
+    "updatedAt": "2026-11-19T15:00:00.000Z",
+    "price": {
+      "currency": "KRW",
+      "current": 500,
+      "regular": 500,
+      "discountRate": 0,
+      "unit": "episode",
+      "seriesTotal": {
+        "current": 38500,
+        "regular": 38500,
+        "count": 77
+      },
+      "rentalTotal": {
+        "current": 21900,
+        "regular": 21900
+      }
+    },
+    "promo": {
+      "freeEpisodes": 4,
+      "text": null
+    },
+    "titleKey": "언아더헤븐"
+  },
+  {
+    "source": "ridi",
+    "region": "KR",
+    "id": "3498027202",
+    "url": "https://ridibooks.com/books/3498027202",
+    "title": "탐식증 [개정판] 프롤로그",
+    "seriesTitle": "탐식증 [개정판]",
+    "authors": [
+      "숙면",
+      "지묵겸",
+      "와퍼",
+      "솔땀"
+    ],
+    "cover": "https://img.ridicdn.net/cover/3498027221/large#1",
+    "category": "로맨스 / 웹툰",
+    "rating": "all",
+    "rank": 33,
+    "rankList": "webtoon:monthly",
+    "releasedAt": "2026-11-21T15:00:00.000Z",
+    "updatedAt": "2026-11-28T15:00:00.000Z",
+    "price": {
+      "currency": "KRW",
+      "current": 0,
+      "regular": 0,
+      "discountRate": 0,
+      "unit": "episode",
+      "seriesTotal": {
+        "current": 5500,
+        "regular": 5500,
+        "count": 12
+      },
+      "rentalTotal": {
+        "current": 2700,
+        "regular": 2700
+      }
+    },
+    "promo": {
+      "freeEpisodes": 3,
+      "text": null
+    },
+    "titleKey": "탐식증"
+  },
+  {
+    "source": "ridi",
+    "region": "KR",
     "id": "5778000001",
     "url": "https://ridibooks.com/books/5778000001",
     "title": "친애하는 익명의 후원자님께 1화",
@@ -1305,7 +1347,7 @@
     "cover": "https://img.ridicdn.net/cover/5778000080/large#1",
     "category": "로판 / 웹툰",
     "rating": "all",
-    "rank": 33,
+    "rank": 34,
     "rankList": "webtoon:monthly",
     "releasedAt": "2025-02-15T15:00:00.000Z",
     "updatedAt": "2026-11-21T15:00:00.000Z",
@@ -1330,48 +1372,6 @@
       "text": null
     },
     "titleKey": "친애하는익명의후원자님께"
-  },
-  {
-    "source": "ridi",
-    "region": "KR",
-    "id": "3498027202",
-    "url": "https://ridibooks.com/books/3498027202",
-    "title": "탐식증 [개정판] 프롤로그",
-    "seriesTitle": "탐식증 [개정판]",
-    "authors": [
-      "숙면",
-      "지묵겸",
-      "와퍼",
-      "솔땀"
-    ],
-    "cover": "https://img.ridicdn.net/cover/3498027212/large#1",
-    "category": "로맨스 / 웹툰",
-    "rating": "all",
-    "rank": 34,
-    "rankList": "webtoon:monthly",
-    "releasedAt": "2026-11-21T15:00:00.000Z",
-    "updatedAt": "2026-11-21T15:00:00.000Z",
-    "price": {
-      "currency": "KRW",
-      "current": 0,
-      "regular": 0,
-      "discountRate": 0,
-      "unit": "episode",
-      "seriesTotal": {
-        "current": 5000,
-        "regular": 5000,
-        "count": 11
-      },
-      "rentalTotal": {
-        "current": 2400,
-        "regular": 2400
-      }
-    },
-    "promo": {
-      "freeEpisodes": 3,
-      "text": null
-    },
-    "titleKey": "탐식증"
   },
   {
     "source": "ridi",
@@ -1468,13 +1468,13 @@
       "망고문어",
       "문스톤"
     ],
-    "cover": "https://img.ridicdn.net/cover/5285003297/large#1",
+    "cover": "https://img.ridicdn.net/cover/5285003361/large#1",
     "category": "로맨스 / 웹툰",
     "rating": "all",
     "rank": 37,
     "rankList": "webtoon:monthly",
     "releasedAt": "2026-10-29T15:00:00.000Z",
-    "updatedAt": "2026-11-16T15:00:00.000Z",
+    "updatedAt": "2026-11-23T15:00:00.000Z",
     "price": {
       "currency": "KRW",
       "current": 500,
@@ -1482,13 +1482,13 @@
       "discountRate": 0,
       "unit": "episode",
       "seriesTotal": {
-        "current": 5000,
-        "regular": 5000,
-        "count": 10
+        "current": 5500,
+        "regular": 5500,
+        "count": 11
       },
       "rentalTotal": {
-        "current": 2700,
-        "regular": 2700
+        "current": 3000,
+        "regular": 3000
       }
     },
     "promo": {
@@ -1496,6 +1496,46 @@
       "text": null
     },
     "titleKey": "친구오빠와한집에서"
+  },
+  {
+    "source": "ridi",
+    "region": "KR",
+    "id": "6032000069",
+    "url": "https://ridibooks.com/books/6032000069",
+    "title": "너를 속이는 밤 1화",
+    "seriesTitle": "너를 속이는 밤",
+    "authors": [
+      "스르륵코믹스",
+      "정은동"
+    ],
+    "cover": "https://img.ridicdn.net/cover/6032000182/large#1",
+    "category": "로맨스 / 웹툰",
+    "rating": "all",
+    "rank": 38,
+    "rankList": "webtoon:monthly",
+    "releasedAt": "2026-02-23T15:00:00.000Z",
+    "updatedAt": "2026-11-23T15:00:00.000Z",
+    "price": {
+      "currency": "KRW",
+      "current": 500,
+      "regular": 500,
+      "discountRate": 0,
+      "unit": "episode",
+      "seriesTotal": {
+        "current": 23000,
+        "regular": 23000,
+        "count": 46
+      },
+      "rentalTotal": {
+        "current": 12900,
+        "regular": 12900
+      }
+    },
+    "promo": {
+      "freeEpisodes": 3,
+      "text": null
+    },
+    "titleKey": "너를속이는밤"
   },
   {
     "source": "ridi",
@@ -1510,7 +1550,7 @@
     "cover": "https://img.ridicdn.net/cover/5078000340/large#1",
     "category": "로판 / 웹툰",
     "rating": "all",
-    "rank": 38,
+    "rank": 39,
     "rankList": "webtoon:monthly",
     "releasedAt": "2021-11-23T15:00:00.000Z",
     "updatedAt": "2026-11-06T15:00:00.000Z",
@@ -1549,7 +1589,7 @@
     "cover": "https://img.ridicdn.net/cover/6121000600/large#1",
     "category": "GL / 웹툰",
     "rating": "all",
-    "rank": 39,
+    "rank": 40,
     "rankList": "webtoon:monthly",
     "releasedAt": "2026-09-03T15:00:00.000Z",
     "updatedAt": "2026-09-03T15:00:00.000Z",
@@ -1586,13 +1626,13 @@
       "스르륵코믹스",
       "달슬"
     ],
-    "cover": "https://img.ridicdn.net/cover/6360000045/large#1",
+    "cover": "https://img.ridicdn.net/cover/6360000047/large#1",
     "category": "로판 / 웹툰",
     "rating": "all",
-    "rank": 40,
+    "rank": 41,
     "rankList": "webtoon:monthly",
     "releasedAt": "2026-09-30T15:00:00.000Z",
-    "updatedAt": "2026-11-21T15:00:00.000Z",
+    "updatedAt": "2026-11-28T15:00:00.000Z",
     "price": {
       "currency": "KRW",
       "current": 500,
@@ -1600,13 +1640,13 @@
       "discountRate": 0,
       "unit": "episode",
       "seriesTotal": {
-        "current": 11000,
-        "regular": 11000,
-        "count": 22
+        "current": 11500,
+        "regular": 11500,
+        "count": 23
       },
       "rentalTotal": {
-        "current": 5400,
-        "regular": 5400
+        "current": 5700,
+        "regular": 5700
       }
     },
     "promo": {
@@ -1630,7 +1670,7 @@
     "cover": "https://img.ridicdn.net/cover/3776004203/large#1",
     "category": "로판 / 웹툰",
     "rating": "all",
-    "rank": 41,
+    "rank": 42,
     "rankList": "webtoon:monthly",
     "releasedAt": "2026-04-10T15:00:00.000Z",
     "updatedAt": "2026-11-27T15:00:00.000Z",
@@ -1655,46 +1695,6 @@
       "text": null
     },
     "titleKey": "우리이제모르는사이해요"
-  },
-  {
-    "source": "ridi",
-    "region": "KR",
-    "id": "6032000069",
-    "url": "https://ridibooks.com/books/6032000069",
-    "title": "너를 속이는 밤 1화",
-    "seriesTitle": "너를 속이는 밤",
-    "authors": [
-      "스르륵코믹스",
-      "정은동"
-    ],
-    "cover": "https://img.ridicdn.net/cover/6032000182/large#1",
-    "category": "로맨스 / 웹툰",
-    "rating": "all",
-    "rank": 42,
-    "rankList": "webtoon:monthly",
-    "releasedAt": "2026-02-23T15:00:00.000Z",
-    "updatedAt": "2026-11-23T15:00:00.000Z",
-    "price": {
-      "currency": "KRW",
-      "current": 500,
-      "regular": 500,
-      "discountRate": 0,
-      "unit": "episode",
-      "seriesTotal": {
-        "current": 23000,
-        "regular": 23000,
-        "count": 46
-      },
-      "rentalTotal": {
-        "current": 12900,
-        "regular": 12900
-      }
-    },
-    "promo": {
-      "freeEpisodes": 3,
-      "text": null
-    },
-    "titleKey": "너를속이는밤"
   },
   {
     "source": "ridi",
@@ -1736,47 +1736,6 @@
       "text": null
     },
     "titleKey": "화려한후회를부탁해"
-  },
-  {
-    "source": "ridi",
-    "region": "KR",
-    "id": "297084137",
-    "url": "https://ridibooks.com/books/297084137",
-    "title": "이세계에서 불법으로 동물병원을 개원했습니다 1화",
-    "seriesTitle": "이세계에서 불법으로 동물병원을 개원했습니다",
-    "authors": [
-      "비비",
-      "도이",
-      "윤소솜"
-    ],
-    "cover": "https://img.ridicdn.net/cover/297084137/large#1",
-    "category": "로판 / 웹툰",
-    "rating": "all",
-    "rank": 44,
-    "rankList": "webtoon:monthly",
-    "releasedAt": "2025-10-01T15:00:00.000Z",
-    "updatedAt": "2026-10-28T15:00:00.000Z",
-    "price": {
-      "currency": "KRW",
-      "current": 300,
-      "regular": 500,
-      "discountRate": 40,
-      "unit": "episode",
-      "seriesTotal": {
-        "current": 16200,
-        "regular": 27000,
-        "count": 54
-      },
-      "rentalTotal": {
-        "current": 0,
-        "regular": 0
-      }
-    },
-    "promo": {
-      "freeEpisodes": 54,
-      "text": null
-    },
-    "titleKey": "이세계에서불법으로동물병원을개원했습니다"
   },
   {
     "source": "ridi",
@@ -1832,7 +1791,7 @@
     "cover": "https://img.ridicdn.net/cover/4158001313/large#1",
     "category": "로맨스 / 웹툰",
     "rating": "all",
-    "rank": 47,
+    "rank": 46,
     "rankList": "webtoon:monthly",
     "releasedAt": "2026-05-04T15:00:00.000Z",
     "updatedAt": "2026-11-23T15:00:00.000Z",
@@ -1861,43 +1820,83 @@
   {
     "source": "ridi",
     "region": "KR",
-    "id": "297091836",
-    "url": "https://ridibooks.com/books/297091836",
-    "title": "소문의 주인공(일반판) 1화",
-    "seriesTitle": "소문의 주인공(일반판)",
+    "id": "297084137",
+    "url": "https://ridibooks.com/books/297084137",
+    "title": "이세계에서 불법으로 동물병원을 개원했습니다 1화",
+    "seriesTitle": "이세계에서 불법으로 동물병원을 개원했습니다",
     "authors": [
-      "테사",
-      "진원",
-      "김지애"
+      "비비",
+      "도이",
+      "윤소솜"
     ],
-    "cover": "https://img.ridicdn.net/cover/297093967/large#1",
-    "category": "로맨스 / 웹툰",
+    "cover": "https://img.ridicdn.net/cover/297084137/large#1",
+    "category": "로판 / 웹툰",
     "rating": "all",
-    "rank": 48,
+    "rank": 47,
     "rankList": "webtoon:monthly",
-    "releasedAt": "2026-08-31T15:00:00.000Z",
-    "updatedAt": "2026-11-23T15:00:00.000Z",
+    "releasedAt": "2025-10-01T15:00:00.000Z",
+    "updatedAt": "2026-10-28T15:00:00.000Z",
     "price": {
       "currency": "KRW",
-      "current": 500,
+      "current": 300,
       "regular": 500,
-      "discountRate": 0,
+      "discountRate": 40,
       "unit": "episode",
       "seriesTotal": {
-        "current": 13500,
-        "regular": 13500,
-        "count": 27
+        "current": 16200,
+        "regular": 27000,
+        "count": 54
       },
       "rentalTotal": {
-        "current": 7500,
-        "regular": 7500
+        "current": 0,
+        "regular": 0
       }
     },
     "promo": {
-      "freeEpisodes": 2,
+      "freeEpisodes": 54,
       "text": null
     },
-    "titleKey": "소문의주인공일반판"
+    "titleKey": "이세계에서불법으로동물병원을개원했습니다"
+  },
+  {
+    "source": "ridi",
+    "region": "KR",
+    "id": "3076065056",
+    "url": "https://ridibooks.com/books/3076065056",
+    "title": "피아노 천재의 예고 생활 1화",
+    "seriesTitle": "피아노 천재의 예고 생활",
+    "authors": [
+      "오보소",
+      "체대생"
+    ],
+    "cover": "https://img.ridicdn.net/cover/3076065056/large#1",
+    "category": "판타지/SF / 드라마 / 웹툰",
+    "rating": "all",
+    "rank": 48,
+    "rankList": "webtoon:monthly",
+    "releasedAt": "2026-10-25T15:00:00.000Z",
+    "updatedAt": "2026-11-02T15:00:00.000Z",
+    "price": {
+      "currency": "KRW",
+      "current": 0,
+      "regular": 0,
+      "discountRate": 0,
+      "unit": "episode",
+      "seriesTotal": {
+        "current": 23200,
+        "regular": 23200,
+        "count": 61
+      },
+      "rentalTotal": {
+        "current": 11600,
+        "regular": 11600
+      }
+    },
+    "promo": {
+      "freeEpisodes": 3,
+      "text": null
+    },
+    "titleKey": "피아노천재의예고생활"
   },
   {
     "source": "ridi",
@@ -1942,46 +1941,6 @@
   {
     "source": "ridi",
     "region": "KR",
-    "id": "3076065056",
-    "url": "https://ridibooks.com/books/3076065056",
-    "title": "피아노 천재의 예고 생활 1화",
-    "seriesTitle": "피아노 천재의 예고 생활",
-    "authors": [
-      "오보소",
-      "체대생"
-    ],
-    "cover": "https://img.ridicdn.net/cover/3076065056/large#1",
-    "category": "판타지/SF / 드라마 / 웹툰",
-    "rating": "all",
-    "rank": 50,
-    "rankList": "webtoon:monthly",
-    "releasedAt": "2026-10-25T15:00:00.000Z",
-    "updatedAt": "2026-11-02T15:00:00.000Z",
-    "price": {
-      "currency": "KRW",
-      "current": 0,
-      "regular": 0,
-      "discountRate": 0,
-      "unit": "episode",
-      "seriesTotal": {
-        "current": 23200,
-        "regular": 23200,
-        "count": 61
-      },
-      "rentalTotal": {
-        "current": 11600,
-        "regular": 11600
-      }
-    },
-    "promo": {
-      "freeEpisodes": 3,
-      "text": null
-    },
-    "titleKey": "피아노천재의예고생활"
-  },
-  {
-    "source": "ridi",
-    "region": "KR",
     "id": "5794000001",
     "url": "https://ridibooks.com/books/5794000001",
     "title": "남편에게 쫓기고 있습니다 1화",
@@ -1993,7 +1952,7 @@
     "cover": "https://img.ridicdn.net/cover/5794000068/large#1",
     "category": "로판 / 웹툰",
     "rating": "all",
-    "rank": 51,
+    "rank": 50,
     "rankList": "webtoon:monthly",
     "releasedAt": "2025-03-07T15:00:00.000Z",
     "updatedAt": "2026-11-22T15:00:00.000Z",
@@ -2034,7 +1993,7 @@
     "cover": "https://img.ridicdn.net/cover/845058581/large#1",
     "category": "로판 / 웹툰",
     "rating": "all",
-    "rank": 52,
+    "rank": 51,
     "rankList": "webtoon:monthly",
     "releasedAt": "2026-11-10T15:00:00.000Z",
     "updatedAt": "2026-11-10T15:00:00.000Z",
@@ -2063,42 +2022,84 @@
   {
     "source": "ridi",
     "region": "KR",
-    "id": "2968009885",
-    "url": "https://ridibooks.com/books/2968009885",
-    "title": "남편 대신 먹었습니다 [개정판] 1화",
-    "seriesTitle": "남편 대신 먹었습니다 [개정판]",
+    "id": "297091836",
+    "url": "https://ridibooks.com/books/297091836",
+    "title": "소문의 주인공(일반판) 1화",
+    "seriesTitle": "소문의 주인공(일반판)",
     "authors": [
-      "서닐",
-      "유채"
+      "테사",
+      "진원",
+      "김지애"
     ],
-    "cover": "https://img.ridicdn.net/cover/2968010882/large#1",
+    "cover": "https://img.ridicdn.net/cover/297093967/large#1",
+    "category": "로맨스 / 웹툰",
+    "rating": "all",
+    "rank": 52,
+    "rankList": "webtoon:monthly",
+    "releasedAt": "2026-08-31T15:00:00.000Z",
+    "updatedAt": "2026-11-23T15:00:00.000Z",
+    "price": {
+      "currency": "KRW",
+      "current": 500,
+      "regular": 500,
+      "discountRate": 0,
+      "unit": "episode",
+      "seriesTotal": {
+        "current": 13500,
+        "regular": 13500,
+        "count": 27
+      },
+      "rentalTotal": {
+        "current": 7500,
+        "regular": 7500
+      }
+    },
+    "promo": {
+      "freeEpisodes": 2,
+      "text": null
+    },
+    "titleKey": "소문의주인공일반판"
+  },
+  {
+    "source": "ridi",
+    "region": "KR",
+    "id": "4928003510",
+    "url": "https://ridibooks.com/books/4928003510",
+    "title": "집착당하면 파멸합니다 1화",
+    "seriesTitle": "집착당하면 파멸합니다",
+    "authors": [
+      "Plum",
+      "백화등",
+      "특급환상배송"
+    ],
+    "cover": "https://img.ridicdn.net/cover/4928005742/large#1",
     "category": "로판 / 웹툰",
     "rating": "all",
     "rank": 53,
     "rankList": "webtoon:monthly",
-    "releasedAt": "2026-04-16T15:00:00.000Z",
-    "updatedAt": "2026-10-22T15:00:00.000Z",
+    "releasedAt": "2025-01-15T15:00:00.000Z",
+    "updatedAt": "2026-11-25T15:00:00.000Z",
     "price": {
       "currency": "KRW",
-      "current": 400,
-      "regular": 400,
+      "current": 500,
+      "regular": 500,
       "discountRate": 0,
       "unit": "episode",
       "seriesTotal": {
-        "current": 10800,
-        "regular": 10800,
-        "count": 27
+        "current": 55500,
+        "regular": 55500,
+        "count": 111
       },
       "rentalTotal": {
-        "current": 7200,
-        "regular": 7200
+        "current": 32400,
+        "regular": 32400
       }
     },
     "promo": {
       "freeEpisodes": 3,
       "text": null
     },
-    "titleKey": "남편대신먹었습니다"
+    "titleKey": "집착당하면파멸합니다"
   },
   {
     "source": "ridi",
@@ -2144,88 +2145,6 @@
   {
     "source": "ridi",
     "region": "KR",
-    "id": "4343003809",
-    "url": "https://ridibooks.com/books/4343003809",
-    "title": "소꿉친구 길들이기 [개정판] [프롤로그]",
-    "seriesTitle": "소꿉친구 길들이기 [개정판]",
-    "authors": [
-      "룍",
-      "마루 더 레드",
-      "곽두팔"
-    ],
-    "cover": "https://img.ridicdn.net/cover/4343003809/large#1",
-    "category": "로맨스 / 웹툰",
-    "rating": "all",
-    "rank": 55,
-    "rankList": "webtoon:monthly",
-    "releasedAt": "2026-10-15T15:00:00.000Z",
-    "updatedAt": "2026-10-29T15:00:00.000Z",
-    "price": {
-      "currency": "KRW",
-      "current": 0,
-      "regular": 0,
-      "discountRate": 0,
-      "unit": "episode",
-      "seriesTotal": {
-        "current": 6500,
-        "regular": 6500,
-        "count": 14
-      },
-      "rentalTotal": {
-        "current": 3600,
-        "regular": 3600
-      }
-    },
-    "promo": {
-      "freeEpisodes": 2,
-      "text": null
-    },
-    "titleKey": "소꿉친구길들이기"
-  },
-  {
-    "source": "ridi",
-    "region": "KR",
-    "id": "4928003510",
-    "url": "https://ridibooks.com/books/4928003510",
-    "title": "집착당하면 파멸합니다 1화",
-    "seriesTitle": "집착당하면 파멸합니다",
-    "authors": [
-      "Plum",
-      "백화등",
-      "특급환상배송"
-    ],
-    "cover": "https://img.ridicdn.net/cover/4928005742/large#1",
-    "category": "로판 / 웹툰",
-    "rating": "all",
-    "rank": 56,
-    "rankList": "webtoon:monthly",
-    "releasedAt": "2025-01-15T15:00:00.000Z",
-    "updatedAt": "2026-11-25T15:00:00.000Z",
-    "price": {
-      "currency": "KRW",
-      "current": 500,
-      "regular": 500,
-      "discountRate": 0,
-      "unit": "episode",
-      "seriesTotal": {
-        "current": 55500,
-        "regular": 55500,
-        "count": 111
-      },
-      "rentalTotal": {
-        "current": 32400,
-        "regular": 32400
-      }
-    },
-    "promo": {
-      "freeEpisodes": 3,
-      "text": null
-    },
-    "titleKey": "집착당하면파멸합니다"
-  },
-  {
-    "source": "ridi",
-    "region": "KR",
     "id": "2404039935",
     "url": "https://ridibooks.com/books/2404039935",
     "title": "인어 꼬리 [개정판] 1화",
@@ -2238,7 +2157,7 @@
     "cover": "https://img.ridicdn.net/cover/2404040104/large#1",
     "category": "로판 / 웹툰",
     "rating": "all",
-    "rank": 57,
+    "rank": 55,
     "rankList": "webtoon:monthly",
     "releasedAt": "2026-11-08T15:00:00.000Z",
     "updatedAt": "2026-11-26T15:00:00.000Z",
@@ -2263,6 +2182,87 @@
       "text": null
     },
     "titleKey": "인어꼬리"
+  },
+  {
+    "source": "ridi",
+    "region": "KR",
+    "id": "2968009885",
+    "url": "https://ridibooks.com/books/2968009885",
+    "title": "남편 대신 먹었습니다 [개정판] 1화",
+    "seriesTitle": "남편 대신 먹었습니다 [개정판]",
+    "authors": [
+      "서닐",
+      "유채"
+    ],
+    "cover": "https://img.ridicdn.net/cover/2968010882/large#1",
+    "category": "로판 / 웹툰",
+    "rating": "all",
+    "rank": 56,
+    "rankList": "webtoon:monthly",
+    "releasedAt": "2026-04-16T15:00:00.000Z",
+    "updatedAt": "2026-10-22T15:00:00.000Z",
+    "price": {
+      "currency": "KRW",
+      "current": 400,
+      "regular": 400,
+      "discountRate": 0,
+      "unit": "episode",
+      "seriesTotal": {
+        "current": 10800,
+        "regular": 10800,
+        "count": 27
+      },
+      "rentalTotal": {
+        "current": 7200,
+        "regular": 7200
+      }
+    },
+    "promo": {
+      "freeEpisodes": 3,
+      "text": null
+    },
+    "titleKey": "남편대신먹었습니다"
+  },
+  {
+    "source": "ridi",
+    "region": "KR",
+    "id": "4343003809",
+    "url": "https://ridibooks.com/books/4343003809",
+    "title": "소꿉친구 길들이기 [개정판] [프롤로그]",
+    "seriesTitle": "소꿉친구 길들이기 [개정판]",
+    "authors": [
+      "룍",
+      "마루 더 레드",
+      "곽두팔"
+    ],
+    "cover": "https://img.ridicdn.net/cover/4343003809/large#1",
+    "category": "로맨스 / 웹툰",
+    "rating": "all",
+    "rank": 57,
+    "rankList": "webtoon:monthly",
+    "releasedAt": "2026-10-15T15:00:00.000Z",
+    "updatedAt": "2026-10-29T15:00:00.000Z",
+    "price": {
+      "currency": "KRW",
+      "current": 0,
+      "regular": 0,
+      "discountRate": 0,
+      "unit": "episode",
+      "seriesTotal": {
+        "current": 6500,
+        "regular": 6500,
+        "count": 14
+      },
+      "rentalTotal": {
+        "current": 3600,
+        "regular": 3600
+      }
+    },
+    "promo": {
+      "freeEpisodes": 2,
+      "text": null
+    },
+    "titleKey": "소꿉친구길들이기"
   },
   {
     "source": "ridi",
@@ -2308,43 +2308,42 @@
   {
     "source": "ridi",
     "region": "KR",
-    "id": "3000017506",
-    "url": "https://ridibooks.com/books/3000017506",
-    "title": "허들 [개정판] 1화",
-    "seriesTitle": "허들 [개정판]",
+    "id": "5659000001",
+    "url": "https://ridibooks.com/books/5659000001",
+    "title": "속죄, 그 잔혹함에 대하여 [개정판] 프롤로그",
+    "seriesTitle": "속죄, 그 잔혹함에 대하여 [개정판]",
     "authors": [
-      "좌청룡",
-      "두연",
-      "임은성"
+      "아냑",
+      "한보연"
     ],
-    "cover": "https://img.ridicdn.net/cover/3000018831/large#1",
-    "category": "로맨스 / 드라마 / 웹툰",
+    "cover": "https://img.ridicdn.net/cover/5659000062/large#1",
+    "category": "로판 / 웹툰",
     "rating": "all",
     "rank": 60,
     "rankList": "webtoon:monthly",
-    "releasedAt": "2026-09-22T15:00:00.000Z",
-    "updatedAt": "2026-11-24T15:00:00.000Z",
+    "releasedAt": "2026-05-08T15:00:00.000Z",
+    "updatedAt": "2026-05-08T15:00:00.000Z",
     "price": {
       "currency": "KRW",
-      "current": 500,
-      "regular": 500,
+      "current": 0,
+      "regular": 0,
       "discountRate": 0,
       "unit": "episode",
       "seriesTotal": {
-        "current": 9500,
-        "regular": 9500,
-        "count": 19
+        "current": 15000,
+        "regular": 15000,
+        "count": 31
       },
       "rentalTotal": {
-        "current": 5400,
-        "regular": 5400
+        "current": 8100,
+        "regular": 8100
       }
     },
     "promo": {
-      "freeEpisodes": 1,
+      "freeEpisodes": 4,
       "text": null
     },
-    "titleKey": "허들"
+    "titleKey": "속죄그잔혹함에대하여"
   },
   {
     "source": "ridi",
@@ -2495,45 +2494,6 @@
   {
     "source": "ridi",
     "region": "KR",
-    "id": "505071334",
-    "url": "https://ridibooks.com/books/505071334",
-    "title": "타몬 군 지금 어느 쪽?! 1권",
-    "seriesTitle": "타몬 군 지금 어느 쪽?!",
-    "authors": [
-      "시와스 유키"
-    ],
-    "cover": "https://img.ridicdn.net/cover/505112581/large#1",
-    "category": "해외 순정 / 만화 e북",
-    "rating": "all",
-    "rank": 5,
-    "rankList": "comic:monthly",
-    "releasedAt": "2023-04-20T15:00:00.000Z",
-    "updatedAt": "2026-11-10T15:00:00.000Z",
-    "price": {
-      "currency": "KRW",
-      "current": 3420,
-      "regular": 3800,
-      "discountRate": 10,
-      "unit": "volume",
-      "seriesTotal": {
-        "current": 47880,
-        "regular": 53200,
-        "count": 14
-      },
-      "rentalTotal": {
-        "current": 0,
-        "regular": 0
-      }
-    },
-    "promo": {
-      "freeEpisodes": 1,
-      "text": null
-    },
-    "titleKey": "타몬군지금어느쪽"
-  },
-  {
-    "source": "ridi",
-    "region": "KR",
     "id": "1019000209",
     "url": "https://ridibooks.com/books/1019000209",
     "title": "원피스 1권",
@@ -2544,7 +2504,7 @@
     "cover": "https://img.ridicdn.net/cover/1019125414/large#1",
     "category": "판타지/SF / 만화 e북",
     "rating": "all",
-    "rank": 6,
+    "rank": 5,
     "rankList": "comic:monthly",
     "releasedAt": "2013-01-17T15:00:00.000Z",
     "updatedAt": "2026-11-11T15:00:00.000Z",
@@ -2567,40 +2527,6 @@
   {
     "source": "ridi",
     "region": "KR",
-    "id": "1690002234",
-    "url": "https://ridibooks.com/books/1690002234",
-    "title": "안녕하세요. 반한 사람에게 사랑의 묘약을 의뢰받은 마녀입니다. 1권",
-    "seriesTitle": "안녕하세요. 반한 사람에게 사랑의 묘약을 의뢰받은 마녀입니다.",
-    "authors": [
-      "카마다",
-      "무츠하나 에이코"
-    ],
-    "cover": "https://img.ridicdn.net/cover/1690005168/large#1",
-    "category": "해외 순정 / 판타지/SF / 만화 e북",
-    "rating": "all",
-    "rank": 7,
-    "rankList": "comic:monthly",
-    "releasedAt": "2023-08-16T15:00:00.000Z",
-    "updatedAt": "2026-10-25T15:00:00.000Z",
-    "price": {
-      "currency": "KRW",
-      "current": 4500,
-      "regular": 4500,
-      "discountRate": 0,
-      "unit": "volume",
-      "seriesTotal": {
-        "current": 27000,
-        "regular": 27000,
-        "count": 6
-      },
-      "rentalTotal": null
-    },
-    "promo": null,
-    "titleKey": "안녕하세요반한사람에게사랑의묘약을의뢰받은마녀입니다"
-  },
-  {
-    "source": "ridi",
-    "region": "KR",
     "id": "297093499",
     "url": "https://ridibooks.com/books/297093499",
     "title": "전생에 냉철 왕자의 말이었습니다 1권",
@@ -2612,7 +2538,7 @@
     "cover": "https://img.ridicdn.net/cover/297093500/large#1",
     "category": "해외 순정 / 판타지/SF / 만화 e북",
     "rating": "all",
-    "rank": 8,
+    "rank": 6,
     "rankList": "comic:monthly",
     "releasedAt": "2026-11-02T15:00:00.000Z",
     "updatedAt": "2026-11-02T15:00:00.000Z",
@@ -2646,7 +2572,7 @@
     "cover": "https://img.ridicdn.net/cover/1019124896/large#1",
     "category": "판타지/SF / 만화 e북",
     "rating": "all",
-    "rank": 9,
+    "rank": 7,
     "rankList": "comic:monthly",
     "releasedAt": "2025-10-12T15:00:00.000Z",
     "updatedAt": "2026-10-31T15:00:00.000Z",
@@ -2679,7 +2605,7 @@
     "cover": "https://img.ridicdn.net/cover/2066009366/large#1",
     "category": "드라마 / 코믹 / 만화 e북",
     "rating": "all",
-    "rank": 10,
+    "rank": 8,
     "rankList": "comic:monthly",
     "releasedAt": "2023-01-12T15:00:00.000Z",
     "updatedAt": "2026-11-05T15:00:00.000Z",
@@ -2704,6 +2630,79 @@
       "text": null
     },
     "titleKey": "야무진고양이는오늘도우울"
+  },
+  {
+    "source": "ridi",
+    "region": "KR",
+    "id": "1690002234",
+    "url": "https://ridibooks.com/books/1690002234",
+    "title": "안녕하세요. 반한 사람에게 사랑의 묘약을 의뢰받은 마녀입니다. 1권",
+    "seriesTitle": "안녕하세요. 반한 사람에게 사랑의 묘약을 의뢰받은 마녀입니다.",
+    "authors": [
+      "카마다",
+      "무츠하나 에이코"
+    ],
+    "cover": "https://img.ridicdn.net/cover/1690005168/large#1",
+    "category": "해외 순정 / 판타지/SF / 만화 e북",
+    "rating": "all",
+    "rank": 9,
+    "rankList": "comic:monthly",
+    "releasedAt": "2023-08-16T15:00:00.000Z",
+    "updatedAt": "2026-10-25T15:00:00.000Z",
+    "price": {
+      "currency": "KRW",
+      "current": 4500,
+      "regular": 4500,
+      "discountRate": 0,
+      "unit": "volume",
+      "seriesTotal": {
+        "current": 27000,
+        "regular": 27000,
+        "count": 6
+      },
+      "rentalTotal": null
+    },
+    "promo": null,
+    "titleKey": "안녕하세요반한사람에게사랑의묘약을의뢰받은마녀입니다"
+  },
+  {
+    "source": "ridi",
+    "region": "KR",
+    "id": "505071334",
+    "url": "https://ridibooks.com/books/505071334",
+    "title": "타몬 군 지금 어느 쪽?! 1권",
+    "seriesTitle": "타몬 군 지금 어느 쪽?!",
+    "authors": [
+      "시와스 유키"
+    ],
+    "cover": "https://img.ridicdn.net/cover/505112581/large#1",
+    "category": "해외 순정 / 만화 e북",
+    "rating": "all",
+    "rank": 10,
+    "rankList": "comic:monthly",
+    "releasedAt": "2023-04-20T15:00:00.000Z",
+    "updatedAt": "2026-11-10T15:00:00.000Z",
+    "price": {
+      "currency": "KRW",
+      "current": 3420,
+      "regular": 3800,
+      "discountRate": 10,
+      "unit": "volume",
+      "seriesTotal": {
+        "current": 47880,
+        "regular": 53200,
+        "count": 14
+      },
+      "rentalTotal": {
+        "current": 0,
+        "regular": 0
+      }
+    },
+    "promo": {
+      "freeEpisodes": 1,
+      "text": null
+    },
+    "titleKey": "타몬군지금어느쪽"
   },
   {
     "source": "ridi",
@@ -2959,39 +2958,6 @@
   {
     "source": "ridi",
     "region": "KR",
-    "id": "1019093550",
-    "url": "https://ridibooks.com/books/1019093550",
-    "title": "반딧불이의 혼례 1권",
-    "seriesTitle": "반딧불이의 혼례",
-    "authors": [
-      "타치바나 오레코"
-    ],
-    "cover": "https://img.ridicdn.net/cover/1019121090/large#1",
-    "category": "해외 순정 / 만화 e북",
-    "rating": "all",
-    "rank": 18,
-    "rankList": "comic:monthly",
-    "releasedAt": "2024-07-31T15:00:00.000Z",
-    "updatedAt": "2026-07-31T15:00:00.000Z",
-    "price": {
-      "currency": "KRW",
-      "current": 4500,
-      "regular": 5000,
-      "discountRate": 10,
-      "unit": "volume",
-      "seriesTotal": {
-        "current": 49500,
-        "regular": 55000,
-        "count": 11
-      },
-      "rentalTotal": null
-    },
-    "promo": null,
-    "titleKey": "반딧불이의혼례"
-  },
-  {
-    "source": "ridi",
-    "region": "KR",
     "id": "3010009910",
     "url": "https://ridibooks.com/books/3010009910",
     "title": "[코믹] 악역 영애, 세실리아 실비는 죽기 싫으므로 남장하기로 했습니다. 1권",
@@ -3004,7 +2970,7 @@
     "cover": "https://img.ridicdn.net/cover/3010024866/large#1",
     "category": "해외 순정 / 판타지/SF / 만화 e북",
     "rating": "all",
-    "rank": 19,
+    "rank": 18,
     "rankList": "comic:monthly",
     "releasedAt": "2022-05-05T15:00:00.000Z",
     "updatedAt": "2026-11-10T15:00:00.000Z",
@@ -3030,46 +2996,6 @@
   {
     "source": "ridi",
     "region": "KR",
-    "id": "4633000376",
-    "url": "https://ridibooks.com/books/4633000376",
-    "title": "죽음에서 돌아온 박복한 영애, 이번 생에는 최종 보스 오라버니에게 사랑받고 있어요 1권",
-    "seriesTitle": "죽음에서 돌아온 박복한 영애, 이번 생에는 최종 보스 오라버니에게 사랑받고 있어요",
-    "authors": [
-      "야마이모 산타로",
-      "유즈 레몬"
-    ],
-    "cover": "https://img.ridicdn.net/cover/4633000715/large#1",
-    "category": "해외 순정 / 판타지/SF / 만화 e북",
-    "rating": "all",
-    "rank": 20,
-    "rankList": "comic:monthly",
-    "releasedAt": "2024-05-15T15:00:00.000Z",
-    "updatedAt": "2026-11-01T15:00:00.000Z",
-    "price": {
-      "currency": "KRW",
-      "current": 3150,
-      "regular": 3500,
-      "discountRate": 10,
-      "unit": "volume",
-      "seriesTotal": {
-        "current": 31500,
-        "regular": 35000,
-        "count": 10
-      },
-      "rentalTotal": {
-        "current": 0,
-        "regular": 0
-      }
-    },
-    "promo": {
-      "freeEpisodes": 1,
-      "text": null
-    },
-    "titleKey": "죽음에서돌아온박복한영애이번생에는최종보스오라버니에게사랑받고있어요"
-  },
-  {
-    "source": "ridi",
-    "region": "KR",
     "id": "3010000310",
     "url": "https://ridibooks.com/books/3010000310",
     "title": "블루 피리어드 1권",
@@ -3080,7 +3006,7 @@
     "cover": "https://img.ridicdn.net/cover/3010025018/large#1",
     "category": "드라마 / 학원 / 만화 e북",
     "rating": "all",
-    "rank": 21,
+    "rank": 19,
     "rankList": "comic:monthly",
     "releasedAt": "2018-09-20T15:00:00.000Z",
     "updatedAt": "2026-11-15T15:00:00.000Z",
@@ -3109,6 +3035,39 @@
   {
     "source": "ridi",
     "region": "KR",
+    "id": "1019093550",
+    "url": "https://ridibooks.com/books/1019093550",
+    "title": "반딧불이의 혼례 1권",
+    "seriesTitle": "반딧불이의 혼례",
+    "authors": [
+      "타치바나 오레코"
+    ],
+    "cover": "https://img.ridicdn.net/cover/1019121090/large#1",
+    "category": "해외 순정 / 만화 e북",
+    "rating": "all",
+    "rank": 20,
+    "rankList": "comic:monthly",
+    "releasedAt": "2024-07-31T15:00:00.000Z",
+    "updatedAt": "2026-07-31T15:00:00.000Z",
+    "price": {
+      "currency": "KRW",
+      "current": 4500,
+      "regular": 5000,
+      "discountRate": 10,
+      "unit": "volume",
+      "seriesTotal": {
+        "current": 49500,
+        "regular": 55000,
+        "count": 11
+      },
+      "rentalTotal": null
+    },
+    "promo": null,
+    "titleKey": "반딧불이의혼례"
+  },
+  {
+    "source": "ridi",
+    "region": "KR",
     "id": "777181579",
     "url": "https://ridibooks.com/books/777181579",
     "title": "상처와 붕대 1권",
@@ -3119,7 +3078,7 @@
     "cover": "https://img.ridicdn.net/cover/777196557/large#1",
     "category": "해외 순정 / 코믹 / 만화 e북",
     "rating": "all",
-    "rank": 22,
+    "rank": 21,
     "rankList": "comic:monthly",
     "releasedAt": "2026-05-13T15:00:00.000Z",
     "updatedAt": "2026-11-15T15:00:00.000Z",
@@ -3138,6 +3097,46 @@
     },
     "promo": null,
     "titleKey": "상처와붕대"
+  },
+  {
+    "source": "ridi",
+    "region": "KR",
+    "id": "4633000376",
+    "url": "https://ridibooks.com/books/4633000376",
+    "title": "죽음에서 돌아온 박복한 영애, 이번 생에는 최종 보스 오라버니에게 사랑받고 있어요 1권",
+    "seriesTitle": "죽음에서 돌아온 박복한 영애, 이번 생에는 최종 보스 오라버니에게 사랑받고 있어요",
+    "authors": [
+      "야마이모 산타로",
+      "유즈 레몬"
+    ],
+    "cover": "https://img.ridicdn.net/cover/4633000715/large#1",
+    "category": "해외 순정 / 판타지/SF / 만화 e북",
+    "rating": "all",
+    "rank": 22,
+    "rankList": "comic:monthly",
+    "releasedAt": "2024-05-15T15:00:00.000Z",
+    "updatedAt": "2026-11-01T15:00:00.000Z",
+    "price": {
+      "currency": "KRW",
+      "current": 3150,
+      "regular": 3500,
+      "discountRate": 10,
+      "unit": "volume",
+      "seriesTotal": {
+        "current": 31500,
+        "regular": 35000,
+        "count": 10
+      },
+      "rentalTotal": {
+        "current": 0,
+        "regular": 0
+      }
+    },
+    "promo": {
+      "freeEpisodes": 1,
+      "text": null
+    },
+    "titleKey": "죽음에서돌아온박복한영애이번생에는최종보스오라버니에게사랑받고있어요"
   },
   {
     "source": "ridi",
@@ -3208,39 +3207,6 @@
   {
     "source": "ridi",
     "region": "KR",
-    "id": "1019100204",
-    "url": "https://ridibooks.com/books/1019100204",
-    "title": "불가항력의 I LOVE YOU 1권",
-    "seriesTitle": "불가항력의 I LOVE YOU",
-    "authors": [
-      "호시노 미즈키"
-    ],
-    "cover": "https://img.ridicdn.net/cover/1019124584/large#1",
-    "category": "해외 순정 / 만화 e북",
-    "rating": "all",
-    "rank": 25,
-    "rankList": "comic:monthly",
-    "releasedAt": "2025-01-08T15:00:00.000Z",
-    "updatedAt": "2026-10-21T15:00:00.000Z",
-    "price": {
-      "currency": "KRW",
-      "current": 4000,
-      "regular": 4000,
-      "discountRate": 0,
-      "unit": "volume",
-      "seriesTotal": {
-        "current": 36000,
-        "regular": 36000,
-        "count": 9
-      },
-      "rentalTotal": null
-    },
-    "promo": null,
-    "titleKey": "불가항력의iloveyou"
-  },
-  {
-    "source": "ridi",
-    "region": "KR",
     "id": "297003061",
     "url": "https://ridibooks.com/books/297003061",
     "title": "열혈강호 1권",
@@ -3252,7 +3218,7 @@
     "cover": "https://img.ridicdn.net/cover/297093849/large#1",
     "category": "무협 / 액션 / 만화 e북",
     "rating": "all",
-    "rank": 26,
+    "rank": 25,
     "rankList": "comic:monthly",
     "releasedAt": "1995-02-28T15:00:00.000Z",
     "updatedAt": "2026-11-12T15:00:00.000Z",
@@ -3277,6 +3243,39 @@
       "text": null
     },
     "titleKey": "열혈강호"
+  },
+  {
+    "source": "ridi",
+    "region": "KR",
+    "id": "1019100204",
+    "url": "https://ridibooks.com/books/1019100204",
+    "title": "불가항력의 I LOVE YOU 1권",
+    "seriesTitle": "불가항력의 I LOVE YOU",
+    "authors": [
+      "호시노 미즈키"
+    ],
+    "cover": "https://img.ridicdn.net/cover/1019124584/large#1",
+    "category": "해외 순정 / 만화 e북",
+    "rating": "all",
+    "rank": 26,
+    "rankList": "comic:monthly",
+    "releasedAt": "2025-01-08T15:00:00.000Z",
+    "updatedAt": "2026-10-21T15:00:00.000Z",
+    "price": {
+      "currency": "KRW",
+      "current": 4000,
+      "regular": 4000,
+      "discountRate": 0,
+      "unit": "volume",
+      "seriesTotal": {
+        "current": 36000,
+        "regular": 36000,
+        "count": 9
+      },
+      "rentalTotal": null
+    },
+    "promo": null,
+    "titleKey": "불가항력의iloveyou"
   },
   {
     "source": "ridi",
@@ -3315,6 +3314,39 @@
   {
     "source": "ridi",
     "region": "KR",
+    "id": "297076235",
+    "url": "https://ridibooks.com/books/297076235",
+    "title": "이 세계의 공략집을 주워버렸습니다 1권",
+    "seriesTitle": "이 세계의 공략집을 주워버렸습니다",
+    "authors": [
+      "앗치 아이"
+    ],
+    "cover": "https://img.ridicdn.net/cover/297094021/large#1",
+    "category": "해외 순정 / 판타지/SF / 만화 e북",
+    "rating": "all",
+    "rank": 28,
+    "rankList": "comic:monthly",
+    "releasedAt": "2024-12-11T15:00:00.000Z",
+    "updatedAt": "2026-11-25T15:00:00.000Z",
+    "price": {
+      "currency": "KRW",
+      "current": 4950,
+      "regular": 5500,
+      "discountRate": 10,
+      "unit": "volume",
+      "seriesTotal": {
+        "current": 14850,
+        "regular": 16500,
+        "count": 3
+      },
+      "rentalTotal": null
+    },
+    "promo": null,
+    "titleKey": "이세계의공략집을주워버렸습니다"
+  },
+  {
+    "source": "ridi",
+    "region": "KR",
     "id": "2066005600",
     "url": "https://ridibooks.com/books/2066005600",
     "title": "호랑이는 용을 아직 먹지 않는다 1권",
@@ -3325,7 +3357,7 @@
     "cover": "https://img.ridicdn.net/cover/2066009368/large#1",
     "category": "판타지/SF / 드라마 / 만화 e북",
     "rating": "all",
-    "rank": 28,
+    "rank": 29,
     "rankList": "comic:monthly",
     "releasedAt": "2023-04-13T15:00:00.000Z",
     "updatedAt": "2026-11-05T15:00:00.000Z",
@@ -3354,6 +3386,74 @@
   {
     "source": "ridi",
     "region": "KR",
+    "id": "297085467",
+    "url": "https://ridibooks.com/books/297085467",
+    "title": "악역 영애들은 흔들리지 않는다 1권",
+    "seriesTitle": "악역 영애들은 흔들리지 않는다",
+    "authors": [
+      "니나 아카바네",
+      "야츠키 와카츠"
+    ],
+    "cover": "https://img.ridicdn.net/cover/297094066/large#1",
+    "category": "해외 순정 / 만화 e북",
+    "rating": "all",
+    "rank": 30,
+    "rankList": "comic:monthly",
+    "releasedAt": "2025-12-02T15:00:00.000Z",
+    "updatedAt": "2026-11-26T15:00:00.000Z",
+    "price": {
+      "currency": "KRW",
+      "current": 3150,
+      "regular": 3500,
+      "discountRate": 10,
+      "unit": "volume",
+      "seriesTotal": {
+        "current": 9450,
+        "regular": 10500,
+        "count": 3
+      },
+      "rentalTotal": null
+    },
+    "promo": null,
+    "titleKey": "악역영애들은흔들리지않는다"
+  },
+  {
+    "source": "ridi",
+    "region": "KR",
+    "id": "1019008154",
+    "url": "https://ridibooks.com/books/1019008154",
+    "title": "원펀맨 1권",
+    "seriesTitle": "원펀맨",
+    "authors": [
+      "무라타 유스케",
+      "ONE"
+    ],
+    "cover": "https://img.ridicdn.net/cover/1019126096/large#1",
+    "category": "액션 / 판타지/SF / 만화 e북",
+    "rating": "all",
+    "rank": 31,
+    "rankList": "comic:monthly",
+    "releasedAt": "2017-04-30T15:00:00.000Z",
+    "updatedAt": "2026-11-25T15:00:00.000Z",
+    "price": {
+      "currency": "KRW",
+      "current": 2700,
+      "regular": 3000,
+      "discountRate": 10,
+      "unit": "volume",
+      "seriesTotal": {
+        "current": 97200,
+        "regular": 108000,
+        "count": 36
+      },
+      "rentalTotal": null
+    },
+    "promo": null,
+    "titleKey": "원펀맨"
+  },
+  {
+    "source": "ridi",
+    "region": "KR",
     "id": "845057561",
     "url": "https://ridibooks.com/books/845057561",
     "title": "요리 군과 다시 만날 수는 없어! 1권",
@@ -3364,7 +3464,7 @@
     "cover": "https://img.ridicdn.net/cover/845058734/large#1",
     "category": "해외 순정 / 만화 e북",
     "rating": "all",
-    "rank": 29,
+    "rank": 32,
     "rankList": "comic:monthly",
     "releasedAt": "2026-08-31T15:00:00.000Z",
     "updatedAt": "2026-11-12T15:00:00.000Z",
@@ -3397,7 +3497,7 @@
     "cover": "https://img.ridicdn.net/cover/297093888/large#1",
     "category": "판타지/SF / 만화 e북",
     "rating": "all",
-    "rank": 30,
+    "rank": 33,
     "rankList": "comic:monthly",
     "releasedAt": "2024-09-05T15:00:00.000Z",
     "updatedAt": "2026-11-18T15:00:00.000Z",
@@ -3436,7 +3536,7 @@
     "cover": "https://img.ridicdn.net/cover/297093659/large#1",
     "category": "판타지/SF / 드라마 / 만화 e북",
     "rating": "all",
-    "rank": 31,
+    "rank": 34,
     "rankList": "comic:monthly",
     "releasedAt": "2016-07-31T15:00:00.000Z",
     "updatedAt": "2026-11-05T15:00:00.000Z",
@@ -3476,7 +3576,7 @@
     "cover": "https://img.ridicdn.net/cover/4239000510/large#1",
     "category": "해외 순정 / 만화 e북",
     "rating": "all",
-    "rank": 32,
+    "rank": 35,
     "rankList": "comic:monthly",
     "releasedAt": "2026-06-25T15:00:00.000Z",
     "updatedAt": "2026-11-12T15:00:00.000Z",
@@ -3499,39 +3599,6 @@
   {
     "source": "ridi",
     "region": "KR",
-    "id": "1019100618",
-    "url": "https://ridibooks.com/books/1019100618",
-    "title": "노아 선배는 친구 1권",
-    "seriesTitle": "노아 선배는 친구",
-    "authors": [
-      "아키야마 엔마"
-    ],
-    "cover": "https://img.ridicdn.net/cover/1019124704/large#1",
-    "category": "해외 순정 / 만화 e북",
-    "rating": "all",
-    "rank": 33,
-    "rankList": "comic:monthly",
-    "releasedAt": "2025-01-15T15:00:00.000Z",
-    "updatedAt": "2026-10-28T15:00:00.000Z",
-    "price": {
-      "currency": "KRW",
-      "current": 4050,
-      "regular": 4500,
-      "discountRate": 10,
-      "unit": "volume",
-      "seriesTotal": {
-        "current": 40500,
-        "regular": 45000,
-        "count": 10
-      },
-      "rentalTotal": null
-    },
-    "promo": null,
-    "titleKey": "노아선배는친구"
-  },
-  {
-    "source": "ridi",
-    "region": "KR",
     "id": "806009105",
     "url": "https://ridibooks.com/books/806009105",
     "title": "여성향 게임의 히로인으로 최강 서바이벌 1권",
@@ -3544,7 +3611,7 @@
     "cover": "https://img.ridicdn.net/cover/806019016/large#1",
     "category": "해외 순정 / 판타지/SF / 만화 e북",
     "rating": "all",
-    "rank": 34,
+    "rank": 36,
     "rankList": "comic:monthly",
     "releasedAt": "2022-07-03T15:00:00.000Z",
     "updatedAt": "2026-11-16T15:00:00.000Z",
@@ -3570,6 +3637,39 @@
   {
     "source": "ridi",
     "region": "KR",
+    "id": "1019100618",
+    "url": "https://ridibooks.com/books/1019100618",
+    "title": "노아 선배는 친구 1권",
+    "seriesTitle": "노아 선배는 친구",
+    "authors": [
+      "아키야마 엔마"
+    ],
+    "cover": "https://img.ridicdn.net/cover/1019124704/large#1",
+    "category": "해외 순정 / 만화 e북",
+    "rating": "all",
+    "rank": 37,
+    "rankList": "comic:monthly",
+    "releasedAt": "2025-01-15T15:00:00.000Z",
+    "updatedAt": "2026-10-28T15:00:00.000Z",
+    "price": {
+      "currency": "KRW",
+      "current": 4050,
+      "regular": 4500,
+      "discountRate": 10,
+      "unit": "volume",
+      "seriesTotal": {
+        "current": 40500,
+        "regular": 45000,
+        "count": 10
+      },
+      "rentalTotal": null
+    },
+    "promo": null,
+    "titleKey": "노아선배는친구"
+  },
+  {
+    "source": "ridi",
+    "region": "KR",
     "id": "1690002642",
     "url": "https://ridibooks.com/books/1690002642",
     "title": "[코믹] 죽어서 되돌아간 마법학교 생활을, 옛 연인과 프롤로그부터 1권",
@@ -3581,7 +3681,7 @@
     "cover": "https://img.ridicdn.net/cover/1690005140/large#1",
     "category": "해외 순정 / 학원 / 만화 e북",
     "rating": "all",
-    "rank": 35,
+    "rank": 38,
     "rankList": "comic:monthly",
     "releasedAt": "2024-04-29T15:00:00.000Z",
     "updatedAt": "2026-09-30T15:00:00.000Z",
@@ -3604,45 +3704,6 @@
   {
     "source": "ridi",
     "region": "KR",
-    "id": "1690000556",
-    "url": "https://ridibooks.com/books/1690000556",
-    "title": "보이는 여고생 1권",
-    "seriesTitle": "보이는 여고생",
-    "authors": [
-      "이즈미 토모키"
-    ],
-    "cover": "https://img.ridicdn.net/cover/1690005167/large#1",
-    "category": "공포/추리 / 판타지/SF / 만화 e북",
-    "rating": "all",
-    "rank": 36,
-    "rankList": "comic:monthly",
-    "releasedAt": "2020-04-07T15:00:00.000Z",
-    "updatedAt": "2026-10-26T15:00:00.000Z",
-    "price": {
-      "currency": "KRW",
-      "current": 3150,
-      "regular": 3500,
-      "discountRate": 10,
-      "unit": "volume",
-      "seriesTotal": {
-        "current": 48150,
-        "regular": 53500,
-        "count": 13
-      },
-      "rentalTotal": {
-        "current": 25000,
-        "regular": 25000
-      }
-    },
-    "promo": {
-      "freeEpisodes": 1,
-      "text": null
-    },
-    "titleKey": "보이는여고생"
-  },
-  {
-    "source": "ridi",
-    "region": "KR",
     "id": "1019120849",
     "url": "https://ridibooks.com/books/1019120849",
     "title": "누나의 친구 1권",
@@ -3653,7 +3714,7 @@
     "cover": "https://img.ridicdn.net/cover/1019124657/large#1",
     "category": "해외 순정 / 만화 e북",
     "rating": "all",
-    "rank": 37,
+    "rank": 39,
     "rankList": "comic:monthly",
     "releasedAt": "2026-07-22T15:00:00.000Z",
     "updatedAt": "2026-10-28T15:00:00.000Z",
@@ -3672,74 +3733,6 @@
     },
     "promo": null,
     "titleKey": "누나의친구"
-  },
-  {
-    "source": "ridi",
-    "region": "KR",
-    "id": "777189337",
-    "url": "https://ridibooks.com/books/777189337",
-    "title": "성녀님의 역하렘에 끼지 못한 기사님에게 열렬하게 구애받고 있는 건 1권",
-    "seriesTitle": "성녀님의 역하렘에 끼지 못한 기사님에게 열렬하게 구애받고 있는 건",
-    "authors": [
-      "나나츠키 타미카",
-      "크레인"
-    ],
-    "cover": "https://img.ridicdn.net/cover/777189338/large#1",
-    "category": "해외 순정 / 드라마 / 만화 e북",
-    "rating": "all",
-    "rank": 38,
-    "rankList": "comic:monthly",
-    "releasedAt": "2026-09-06T15:00:00.000Z",
-    "updatedAt": "2026-09-06T15:00:00.000Z",
-    "price": {
-      "currency": "KRW",
-      "current": 3000,
-      "regular": 3000,
-      "discountRate": 0,
-      "unit": "volume",
-      "seriesTotal": {
-        "current": 6000,
-        "regular": 6000,
-        "count": 2
-      },
-      "rentalTotal": null
-    },
-    "promo": null,
-    "titleKey": "성녀님의역하렘에끼지못한기사님에게열렬하게구애받고있는건"
-  },
-  {
-    "source": "ridi",
-    "region": "KR",
-    "id": "1019008154",
-    "url": "https://ridibooks.com/books/1019008154",
-    "title": "원펀맨 1권",
-    "seriesTitle": "원펀맨",
-    "authors": [
-      "무라타 유스케",
-      "ONE"
-    ],
-    "cover": "https://img.ridicdn.net/cover/1019126096/large#1",
-    "category": "액션 / 판타지/SF / 만화 e북",
-    "rating": "all",
-    "rank": 39,
-    "rankList": "comic:monthly",
-    "releasedAt": "2017-04-30T15:00:00.000Z",
-    "updatedAt": "2026-11-25T15:00:00.000Z",
-    "price": {
-      "currency": "KRW",
-      "current": 2700,
-      "regular": 3000,
-      "discountRate": 10,
-      "unit": "volume",
-      "seriesTotal": {
-        "current": 97200,
-        "regular": 108000,
-        "count": 36
-      },
-      "rentalTotal": null
-    },
-    "promo": null,
-    "titleKey": "원펀맨"
   },
   {
     "source": "ridi",
@@ -3778,6 +3771,73 @@
   {
     "source": "ridi",
     "region": "KR",
+    "id": "777189337",
+    "url": "https://ridibooks.com/books/777189337",
+    "title": "성녀님의 역하렘에 끼지 못한 기사님에게 열렬하게 구애받고 있는 건 1권",
+    "seriesTitle": "성녀님의 역하렘에 끼지 못한 기사님에게 열렬하게 구애받고 있는 건",
+    "authors": [
+      "나나츠키 타미카",
+      "크레인"
+    ],
+    "cover": "https://img.ridicdn.net/cover/777189338/large#1",
+    "category": "해외 순정 / 드라마 / 만화 e북",
+    "rating": "all",
+    "rank": 41,
+    "rankList": "comic:monthly",
+    "releasedAt": "2026-09-06T15:00:00.000Z",
+    "updatedAt": "2026-09-06T15:00:00.000Z",
+    "price": {
+      "currency": "KRW",
+      "current": 3000,
+      "regular": 3000,
+      "discountRate": 0,
+      "unit": "volume",
+      "seriesTotal": {
+        "current": 6000,
+        "regular": 6000,
+        "count": 2
+      },
+      "rentalTotal": null
+    },
+    "promo": null,
+    "titleKey": "성녀님의역하렘에끼지못한기사님에게열렬하게구애받고있는건"
+  },
+  {
+    "source": "ridi",
+    "region": "KR",
+    "id": "777119948",
+    "url": "https://ridibooks.com/books/777119948",
+    "title": "히카루가 죽은 여름 1권",
+    "seriesTitle": "히카루가 죽은 여름",
+    "authors": [
+      "모쿠모쿠렌"
+    ],
+    "cover": "https://img.ridicdn.net/cover/777196545/large#1",
+    "category": "드라마 / 공포/추리 / 만화 e북",
+    "rating": "all",
+    "rank": 42,
+    "rankList": "comic:monthly",
+    "releasedAt": "2023-05-18T15:00:00.000Z",
+    "updatedAt": "2026-11-25T15:00:00.000Z",
+    "price": {
+      "currency": "KRW",
+      "current": 3420,
+      "regular": 3800,
+      "discountRate": 10,
+      "unit": "volume",
+      "seriesTotal": {
+        "current": 31320,
+        "regular": 34800,
+        "count": 9
+      },
+      "rentalTotal": null
+    },
+    "promo": null,
+    "titleKey": "히카루가죽은여름"
+  },
+  {
+    "source": "ridi",
+    "region": "KR",
     "id": "297083368",
     "url": "https://ridibooks.com/books/297083368",
     "title": "외톨이에는 익숙하니까요. 약혼자 방치 중! 1권",
@@ -3789,7 +3849,7 @@
     "cover": "https://img.ridicdn.net/cover/297089206/large#1",
     "category": "해외 순정 / 만화 e북",
     "rating": "all",
-    "rank": 41,
+    "rank": 43,
     "rankList": "comic:monthly",
     "releasedAt": "2025-08-28T15:00:00.000Z",
     "updatedAt": "2026-05-03T15:00:00.000Z",
@@ -3812,39 +3872,6 @@
   {
     "source": "ridi",
     "region": "KR",
-    "id": "297076235",
-    "url": "https://ridibooks.com/books/297076235",
-    "title": "이 세계의 공략집을 주워버렸습니다 1권",
-    "seriesTitle": "이 세계의 공략집을 주워버렸습니다",
-    "authors": [
-      "앗치 아이"
-    ],
-    "cover": "https://img.ridicdn.net/cover/297094021/large#1",
-    "category": "해외 순정 / 판타지/SF / 만화 e북",
-    "rating": "all",
-    "rank": 42,
-    "rankList": "comic:monthly",
-    "releasedAt": "2024-12-11T15:00:00.000Z",
-    "updatedAt": "2026-11-25T15:00:00.000Z",
-    "price": {
-      "currency": "KRW",
-      "current": 4950,
-      "regular": 5500,
-      "discountRate": 10,
-      "unit": "volume",
-      "seriesTotal": {
-        "current": 14850,
-        "regular": 16500,
-        "count": 3
-      },
-      "rentalTotal": null
-    },
-    "promo": null,
-    "titleKey": "이세계의공략집을주워버렸습니다"
-  },
-  {
-    "source": "ridi",
-    "region": "KR",
     "id": "297087502",
     "url": "https://ridibooks.com/books/297087502",
     "title": "무력한 성녀와 무능한 왕녀 1권",
@@ -3855,7 +3882,7 @@
     "cover": "https://img.ridicdn.net/cover/297093416/large#1",
     "category": "GL / 판타지/SF / 만화 e북",
     "rating": "all",
-    "rank": 43,
+    "rank": 44,
     "rankList": "comic:monthly",
     "releasedAt": "2026-02-02T15:00:00.000Z",
     "updatedAt": "2026-10-29T15:00:00.000Z",
@@ -3890,7 +3917,7 @@
     "cover": "https://img.ridicdn.net/cover/297093871/large#1",
     "category": "해외 순정 / 판타지/SF / 만화 e북",
     "rating": "all",
-    "rank": 44,
+    "rank": 45,
     "rankList": "comic:monthly",
     "releasedAt": "2024-01-01T15:00:00.000Z",
     "updatedAt": "2026-11-19T15:00:00.000Z",
@@ -3919,36 +3946,76 @@
   {
     "source": "ridi",
     "region": "KR",
-    "id": "297093156",
-    "url": "https://ridibooks.com/books/297093156",
-    "title": "벼랑 끝의 영애는 흑기사님을 반하게 하고 싶어 1권",
-    "seriesTitle": "벼랑 끝의 영애는 흑기사님을 반하게 하고 싶어",
+    "id": "1690000556",
+    "url": "https://ridibooks.com/books/1690000556",
+    "title": "보이는 여고생 1권",
+    "seriesTitle": "보이는 여고생",
     "authors": [
-      "소메치메",
-      "스오우"
+      "이즈미 토모키"
     ],
-    "cover": "https://img.ridicdn.net/cover/297093157/large#1",
-    "category": "GL / 판타지/SF / 만화 e북",
+    "cover": "https://img.ridicdn.net/cover/1690005167/large#1",
+    "category": "공포/추리 / 판타지/SF / 만화 e북",
     "rating": "all",
-    "rank": 45,
+    "rank": 46,
     "rankList": "comic:monthly",
-    "releasedAt": "2026-10-19T15:00:00.000Z",
-    "updatedAt": "2026-10-19T15:00:00.000Z",
+    "releasedAt": "2020-04-07T15:00:00.000Z",
+    "updatedAt": "2026-10-26T15:00:00.000Z",
     "price": {
       "currency": "KRW",
-      "current": 4200,
-      "regular": 4200,
-      "discountRate": 0,
+      "current": 3150,
+      "regular": 3500,
+      "discountRate": 10,
       "unit": "volume",
       "seriesTotal": {
-        "current": 8400,
-        "regular": 8400,
-        "count": 2
+        "current": 48150,
+        "regular": 53500,
+        "count": 13
+      },
+      "rentalTotal": {
+        "current": 25000,
+        "regular": 25000
+      }
+    },
+    "promo": {
+      "freeEpisodes": 1,
+      "text": null
+    },
+    "titleKey": "보이는여고생"
+  },
+  {
+    "source": "ridi",
+    "region": "KR",
+    "id": "297081697",
+    "url": "https://ridibooks.com/books/297081697",
+    "title": "[코믹] 악역 영애의 긍지 1권",
+    "seriesTitle": "[코믹] 악역 영애의 긍지",
+    "authors": [
+      "스텔라기 스즈카",
+      "메리 도",
+      "쿠가 후나"
+    ],
+    "cover": "https://img.ridicdn.net/cover/297094056/large#1",
+    "category": "해외 순정 / 만화 e북",
+    "rating": "all",
+    "rank": 47,
+    "rankList": "comic:monthly",
+    "releasedAt": "2025-07-08T15:00:00.000Z",
+    "updatedAt": "2026-11-26T15:00:00.000Z",
+    "price": {
+      "currency": "KRW",
+      "current": 3150,
+      "regular": 3500,
+      "discountRate": 10,
+      "unit": "volume",
+      "seriesTotal": {
+        "current": 12600,
+        "regular": 14000,
+        "count": 4
       },
       "rentalTotal": null
     },
     "promo": null,
-    "titleKey": "벼랑끝의영애는흑기사님을반하게하고싶어"
+    "titleKey": "악역영애의긍지"
   },
   {
     "source": "ridi",
@@ -3963,7 +4030,7 @@
     "cover": "https://img.ridicdn.net/cover/4129000089/large#1",
     "category": "드라마 / 만화 e북",
     "rating": "all",
-    "rank": 46,
+    "rank": 48,
     "rankList": "comic:monthly",
     "releasedAt": "2024-10-01T15:00:00.000Z",
     "updatedAt": "2026-11-09T15:00:00.000Z",
@@ -3986,102 +4053,36 @@
   {
     "source": "ridi",
     "region": "KR",
-    "id": "297071776",
-    "url": "https://ridibooks.com/books/297071776",
-    "title": "지친 직장인은 악역 영애님을 모시고 싶어 1권",
-    "seriesTitle": "지친 직장인은 악역 영애님을 모시고 싶어",
+    "id": "297093156",
+    "url": "https://ridibooks.com/books/297093156",
+    "title": "벼랑 끝의 영애는 흑기사님을 반하게 하고 싶어 1권",
+    "seriesTitle": "벼랑 끝의 영애는 흑기사님을 반하게 하고 싶어",
     "authors": [
-      "네코타로"
+      "소메치메",
+      "스오우"
     ],
-    "cover": "https://img.ridicdn.net/cover/297093278/large#1",
+    "cover": "https://img.ridicdn.net/cover/297093157/large#1",
     "category": "GL / 판타지/SF / 만화 e북",
-    "rating": "all",
-    "rank": 47,
-    "rankList": "comic:monthly",
-    "releasedAt": "2024-07-04T15:00:00.000Z",
-    "updatedAt": "2026-10-22T15:00:00.000Z",
-    "price": {
-      "currency": "KRW",
-      "current": 3500,
-      "regular": 3500,
-      "discountRate": 0,
-      "unit": "volume",
-      "seriesTotal": {
-        "current": 17500,
-        "regular": 17500,
-        "count": 5
-      },
-      "rentalTotal": null
-    },
-    "promo": null,
-    "titleKey": "지친직장인은악역영애님을모시고싶어"
-  },
-  {
-    "source": "ridi",
-    "region": "KR",
-    "id": "297078920",
-    "url": "https://ridibooks.com/books/297078920",
-    "title": "봇치 더 록! 외전 히로이 키쿠리의 과음일기 1권",
-    "seriesTitle": "봇치 더 록! 외전 히로이 키쿠리의 과음일기",
-    "authors": [
-      "쿠미쵸",
-      "하마지 아키"
-    ],
-    "cover": "https://img.ridicdn.net/cover/297093478/large#1",
-    "category": "코믹 / 만화 e북",
-    "rating": "all",
-    "rank": 48,
-    "rankList": "comic:monthly",
-    "releasedAt": "2025-04-03T15:00:00.000Z",
-    "updatedAt": "2026-10-29T15:00:00.000Z",
-    "price": {
-      "currency": "KRW",
-      "current": 4050,
-      "regular": 4500,
-      "discountRate": 10,
-      "unit": "volume",
-      "seriesTotal": {
-        "current": 24300,
-        "regular": 27000,
-        "count": 6
-      },
-      "rentalTotal": null
-    },
-    "promo": null,
-    "titleKey": "봇치더록외전히로이키쿠리의과음일기"
-  },
-  {
-    "source": "ridi",
-    "region": "KR",
-    "id": "297019410",
-    "url": "https://ridibooks.com/books/297019410",
-    "title": "최애가 부도칸에 가 준다면 난 죽어도 좋아 1권",
-    "seriesTitle": "최애가 부도칸에 가 준다면 난 죽어도 좋아",
-    "authors": [
-      "히라오 아우리"
-    ],
-    "cover": "https://img.ridicdn.net/cover/297019410/large#1",
-    "category": "GL / 코믹 / 만화 e북",
     "rating": "all",
     "rank": 49,
     "rankList": "comic:monthly",
-    "releasedAt": "2017-12-21T15:00:00.000Z",
-    "updatedAt": "2026-10-22T15:00:00.000Z",
+    "releasedAt": "2026-10-19T15:00:00.000Z",
+    "updatedAt": "2026-10-19T15:00:00.000Z",
     "price": {
       "currency": "KRW",
-      "current": 3000,
-      "regular": 3000,
+      "current": 4200,
+      "regular": 4200,
       "discountRate": 0,
       "unit": "volume",
       "seriesTotal": {
-        "current": 36000,
-        "regular": 36000,
-        "count": 12
+        "current": 8400,
+        "regular": 8400,
+        "count": 2
       },
       "rentalTotal": null
     },
     "promo": null,
-    "titleKey": "최애가부도칸에가준다면난죽어도좋아"
+    "titleKey": "벼랑끝의영애는흑기사님을반하게하고싶어"
   },
   {
     "source": "ridi",
@@ -4126,37 +4127,70 @@
   {
     "source": "ridi",
     "region": "KR",
-    "id": "845043897",
-    "url": "https://ridibooks.com/books/845043897",
-    "title": "[코믹] 앨버트가의 영애는 몰락을 소망합니다. 1권",
-    "seriesTitle": "[코믹] 앨버트가의 영애는 몰락을 소망합니다.",
+    "id": "297078920",
+    "url": "https://ridibooks.com/books/297078920",
+    "title": "봇치 더 록! 외전 히로이 키쿠리의 과음일기 1권",
+    "seriesTitle": "봇치 더 록! 외전 히로이 키쿠리의 과음일기",
     "authors": [
-      "사츠키 츠카사",
-      "Saki",
-      "후타바 하즈키"
+      "쿠미쵸",
+      "하마지 아키"
     ],
-    "cover": "https://img.ridicdn.net/cover/845058460/large#1",
-    "category": "해외 순정 / 판타지/SF / 만화 e북",
+    "cover": "https://img.ridicdn.net/cover/297093478/large#1",
+    "category": "코믹 / 만화 e북",
     "rating": "all",
     "rank": 51,
     "rankList": "comic:monthly",
-    "releasedAt": "2024-04-29T15:00:00.000Z",
-    "updatedAt": "2026-10-27T15:00:00.000Z",
+    "releasedAt": "2025-04-03T15:00:00.000Z",
+    "updatedAt": "2026-10-29T15:00:00.000Z",
     "price": {
       "currency": "KRW",
-      "current": 3600,
-      "regular": 3600,
-      "discountRate": 0,
+      "current": 4050,
+      "regular": 4500,
+      "discountRate": 10,
       "unit": "volume",
       "seriesTotal": {
-        "current": 28800,
-        "regular": 28800,
-        "count": 8
+        "current": 24300,
+        "regular": 27000,
+        "count": 6
       },
       "rentalTotal": null
     },
     "promo": null,
-    "titleKey": "앨버트가의영애는몰락을소망합니다"
+    "titleKey": "봇치더록외전히로이키쿠리의과음일기"
+  },
+  {
+    "source": "ridi",
+    "region": "KR",
+    "id": "1019114283",
+    "url": "https://ridibooks.com/books/1019114283",
+    "title": "더 이상 관심이 없다며 이혼당한 영애의 의외로 즐거운 새로운 생활 1권",
+    "seriesTitle": "더 이상 관심이 없다며 이혼당한 영애의 의외로 즐거운 새로운 생활",
+    "authors": [
+      "사비노 부치",
+      "이즈미 쿄우카"
+    ],
+    "cover": "https://img.ridicdn.net/cover/1019126122/large#1",
+    "category": "해외 순정 / 판타지/SF / 만화 e북",
+    "rating": "all",
+    "rank": 52,
+    "rankList": "comic:monthly",
+    "releasedAt": "2026-02-25T15:00:00.000Z",
+    "updatedAt": "2026-11-25T15:00:00.000Z",
+    "price": {
+      "currency": "KRW",
+      "current": 4500,
+      "regular": 4500,
+      "discountRate": 0,
+      "unit": "volume",
+      "seriesTotal": {
+        "current": 22500,
+        "regular": 22500,
+        "count": 5
+      },
+      "rentalTotal": null
+    },
+    "promo": null,
+    "titleKey": "더이상관심이없다며이혼당한영애의의외로즐거운새로운생활"
   },
   {
     "source": "ridi",
@@ -4171,7 +4205,7 @@
     "cover": "https://img.ridicdn.net/cover/505112601/large#1",
     "category": "해외 순정 / 만화 e북",
     "rating": "all",
-    "rank": 52,
+    "rank": 53,
     "rankList": "comic:monthly",
     "releasedAt": "2023-08-13T15:00:00.000Z",
     "updatedAt": "2026-11-12T15:00:00.000Z",
@@ -4206,7 +4240,7 @@
     "cover": "https://img.ridicdn.net/cover/845058782/large#1",
     "category": "해외 순정 / 판타지/SF / 만화 e북",
     "rating": "all",
-    "rank": 53,
+    "rank": 54,
     "rankList": "comic:monthly",
     "releasedAt": "2023-01-31T15:00:00.000Z",
     "updatedAt": "2026-11-18T15:00:00.000Z",
@@ -4229,6 +4263,39 @@
   {
     "source": "ridi",
     "region": "KR",
+    "id": "297019410",
+    "url": "https://ridibooks.com/books/297019410",
+    "title": "최애가 부도칸에 가 준다면 난 죽어도 좋아 1권",
+    "seriesTitle": "최애가 부도칸에 가 준다면 난 죽어도 좋아",
+    "authors": [
+      "히라오 아우리"
+    ],
+    "cover": "https://img.ridicdn.net/cover/297019410/large#1",
+    "category": "GL / 코믹 / 만화 e북",
+    "rating": "all",
+    "rank": 55,
+    "rankList": "comic:monthly",
+    "releasedAt": "2017-12-21T15:00:00.000Z",
+    "updatedAt": "2026-10-22T15:00:00.000Z",
+    "price": {
+      "currency": "KRW",
+      "current": 3000,
+      "regular": 3000,
+      "discountRate": 0,
+      "unit": "volume",
+      "seriesTotal": {
+        "current": 36000,
+        "regular": 36000,
+        "count": 12
+      },
+      "rentalTotal": null
+    },
+    "promo": null,
+    "titleKey": "최애가부도칸에가준다면난죽어도좋아"
+  },
+  {
+    "source": "ridi",
+    "region": "KR",
     "id": "297060716",
     "url": "https://ridibooks.com/books/297060716",
     "title": "요괴 학교의 선생님이 되었습니다! 1권",
@@ -4239,7 +4306,7 @@
     "cover": "https://img.ridicdn.net/cover/297093912/large#1",
     "category": "코믹 / 만화 e북",
     "rating": "all",
-    "rank": 54,
+    "rank": 56,
     "rankList": "comic:monthly",
     "releasedAt": "2023-08-01T15:00:00.000Z",
     "updatedAt": "2026-11-19T15:00:00.000Z",
@@ -4268,35 +4335,35 @@
   {
     "source": "ridi",
     "region": "KR",
-    "id": "1019121124",
-    "url": "https://ridibooks.com/books/1019121124",
-    "title": "옆자리 녀석이 그런 눈으로 쳐다본다 1권",
-    "seriesTitle": "옆자리 녀석이 그런 눈으로 쳐다본다",
+    "id": "297071776",
+    "url": "https://ridibooks.com/books/297071776",
+    "title": "지친 직장인은 악역 영애님을 모시고 싶어 1권",
+    "seriesTitle": "지친 직장인은 악역 영애님을 모시고 싶어",
     "authors": [
-      "mmk"
+      "네코타로"
     ],
-    "cover": "https://img.ridicdn.net/cover/1019123425/large#1",
-    "category": "해외 순정 / 만화 e북",
+    "cover": "https://img.ridicdn.net/cover/297093278/large#1",
+    "category": "GL / 판타지/SF / 만화 e북",
     "rating": "all",
-    "rank": 55,
+    "rank": 57,
     "rankList": "comic:monthly",
-    "releasedAt": "2026-08-26T15:00:00.000Z",
-    "updatedAt": "2026-09-22T15:00:00.000Z",
+    "releasedAt": "2024-07-04T15:00:00.000Z",
+    "updatedAt": "2026-10-22T15:00:00.000Z",
     "price": {
       "currency": "KRW",
-      "current": 4800,
-      "regular": 4800,
+      "current": 3500,
+      "regular": 3500,
       "discountRate": 0,
       "unit": "volume",
       "seriesTotal": {
-        "current": 19200,
-        "regular": 19200,
-        "count": 4
+        "current": 17500,
+        "regular": 17500,
+        "count": 5
       },
       "rentalTotal": null
     },
     "promo": null,
-    "titleKey": "옆자리녀석이그런눈으로쳐다본다"
+    "titleKey": "지친직장인은악역영애님을모시고싶어"
   },
   {
     "source": "ridi",
@@ -4312,7 +4379,7 @@
     "cover": "https://img.ridicdn.net/cover/777196280/large#1",
     "category": "GL / 학원 / 만화 e북",
     "rating": "all",
-    "rank": 56,
+    "rank": 58,
     "rankList": "comic:monthly",
     "releasedAt": "2026-11-10T15:00:00.000Z",
     "updatedAt": "2026-11-10T15:00:00.000Z",
@@ -4335,6 +4402,39 @@
   {
     "source": "ridi",
     "region": "KR",
+    "id": "1019121124",
+    "url": "https://ridibooks.com/books/1019121124",
+    "title": "옆자리 녀석이 그런 눈으로 쳐다본다 1권",
+    "seriesTitle": "옆자리 녀석이 그런 눈으로 쳐다본다",
+    "authors": [
+      "mmk"
+    ],
+    "cover": "https://img.ridicdn.net/cover/1019123425/large#1",
+    "category": "해외 순정 / 만화 e북",
+    "rating": "all",
+    "rank": 59,
+    "rankList": "comic:monthly",
+    "releasedAt": "2026-08-26T15:00:00.000Z",
+    "updatedAt": "2026-09-22T15:00:00.000Z",
+    "price": {
+      "currency": "KRW",
+      "current": 4800,
+      "regular": 4800,
+      "discountRate": 0,
+      "unit": "volume",
+      "seriesTotal": {
+        "current": 19200,
+        "regular": 19200,
+        "count": 4
+      },
+      "rentalTotal": null
+    },
+    "promo": null,
+    "titleKey": "옆자리녀석이그런눈으로쳐다본다"
+  },
+  {
+    "source": "ridi",
+    "region": "KR",
     "id": "2066006306",
     "url": "https://ridibooks.com/books/2066006306",
     "title": "학생회에도 구멍은 있다! 1권",
@@ -4345,7 +4445,7 @@
     "cover": "https://img.ridicdn.net/cover/2066009214/large#1",
     "category": "학원 / 코믹 / 만화 e북",
     "rating": "all",
-    "rank": 57,
+    "rank": 60,
     "rankList": "comic:monthly",
     "releasedAt": "2023-10-12T15:00:00.000Z",
     "updatedAt": "2026-08-13T15:00:00.000Z",
@@ -4367,105 +4467,5 @@
     },
     "promo": null,
     "titleKey": "학생회에도구멍은있다"
-  },
-  {
-    "source": "ridi",
-    "region": "KR",
-    "id": "505062803",
-    "url": "https://ridibooks.com/books/505062803",
-    "title": "메달리스트 1권",
-    "seriesTitle": "메달리스트",
-    "authors": [
-      "츠루마 이카다"
-    ],
-    "cover": "https://img.ridicdn.net/cover/505110755/large#1",
-    "category": "스포츠 / 드라마 / 만화 e북",
-    "rating": "all",
-    "rank": 58,
-    "rankList": "comic:monthly",
-    "releasedAt": "2022-08-29T15:00:00.000Z",
-    "updatedAt": "2026-09-22T15:00:00.000Z",
-    "price": {
-      "currency": "KRW",
-      "current": 3800,
-      "regular": 3800,
-      "discountRate": 0,
-      "unit": "volume",
-      "seriesTotal": {
-        "current": 53200,
-        "regular": 53200,
-        "count": 14
-      },
-      "rentalTotal": null
-    },
-    "promo": null,
-    "titleKey": "메달리스트"
-  },
-  {
-    "source": "ridi",
-    "region": "KR",
-    "id": "4414000094",
-    "url": "https://ridibooks.com/books/4414000094",
-    "title": "영애는 여유를 소망한다. 1권",
-    "seriesTitle": "영애는 여유를 소망한다.",
-    "authors": [
-      "카지야마 미카",
-      "미츠키 베니"
-    ],
-    "cover": "https://img.ridicdn.net/cover/4414000124/large#1",
-    "category": "해외 순정 / 판타지/SF / 만화 e북",
-    "rating": "all",
-    "rank": 59,
-    "rankList": "comic:monthly",
-    "releasedAt": "2025-11-11T15:00:00.000Z",
-    "updatedAt": "2026-11-09T15:00:00.000Z",
-    "price": {
-      "currency": "KRW",
-      "current": 3420,
-      "regular": 3800,
-      "discountRate": 10,
-      "unit": "volume",
-      "seriesTotal": {
-        "current": 13680,
-        "regular": 15200,
-        "count": 4
-      },
-      "rentalTotal": null
-    },
-    "promo": null,
-    "titleKey": "영애는여유를소망한다"
-  },
-  {
-    "source": "ridi",
-    "region": "KR",
-    "id": "505109965",
-    "url": "https://ridibooks.com/books/505109965",
-    "title": "악역 영식, 좋아하는 사람을 돈으로 사다 1권",
-    "seriesTitle": "악역 영식, 좋아하는 사람을 돈으로 사다",
-    "authors": [
-      "시시도 마메조"
-    ],
-    "cover": "https://img.ridicdn.net/cover/505112210/large#1",
-    "category": "해외 순정 / 만화 e북",
-    "rating": "all",
-    "rank": 60,
-    "rankList": "comic:monthly",
-    "releasedAt": "2026-09-06T15:00:00.000Z",
-    "updatedAt": "2026-10-28T15:00:00.000Z",
-    "price": {
-      "currency": "KRW",
-      "current": 7000,
-      "regular": 7000,
-      "discountRate": 0,
-      "unit": "volume",
-      "seriesTotal": {
-        "current": 14000,
-        "regular": 14000,
-        "count": 2
-      },
-      "rentalTotal": null
-    },
-    "promo": null,
-    "titleKey": "악역영식좋아하는사람을돈으로사다"
   }
 ]

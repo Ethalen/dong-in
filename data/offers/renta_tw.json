@@ -68,7 +68,7 @@
     "cover": "https://cover.myrenta.com/529421.jpg",
     "category": "少女漫畫",
     "rating": "all",
-    "rank": 4,
+    "rank": 3,
     "rankList": "month",
     "releasedAt": "2022-08-01T00:00:00.000Z",
     "updatedAt": "2026-10-06T00:00:00.000Z",
@@ -299,7 +299,7 @@
     "cover": "https://cover.myrenta.com/458761.jpg",
     "category": "少年漫畫",
     "rating": "all",
-    "rank": 15,
+    "rank": 14,
     "rankList": "month",
     "releasedAt": "2021-08-12T00:00:00.000Z",
     "updatedAt": "2026-04-16T00:00:00.000Z",
@@ -327,7 +327,7 @@
     "cover": "https://cover.myrenta.com/1529961.jpg",
     "category": "少女漫畫",
     "rating": "all",
-    "rank": 16,
+    "rank": 15,
     "rankList": "month",
     "releasedAt": "2026-01-28T00:00:00.000Z",
     "updatedAt": "2026-10-01T00:00:00.000Z",
@@ -432,64 +432,6 @@
   {
     "source": "renta_tw",
     "region": "TW",
-    "id": "341091",
-    "url": "https://tw.myrenta.com/item/341091",
-    "title": "大小姐渴望悠閒度日。",
-    "seriesTitle": "大小姐渴望悠閒度日。",
-    "authors": [
-      "三月べに",
-      "梶山ミカ"
-    ],
-    "cover": "https://cover.myrenta.com/825441.jpg",
-    "category": "少女漫畫",
-    "rating": "all",
-    "rank": 20,
-    "rankList": "month",
-    "releasedAt": "2024-06-12T00:00:00.000Z",
-    "updatedAt": "2026-10-28T00:00:00.000Z",
-    "price": {
-      "currency": "TWD",
-      "current": 100,
-      "regular": 100,
-      "discountRate": 0,
-      "unit": "volume",
-      "volume": 5
-    },
-    "promo": null,
-    "titleKey": "大小姐渴望悠閒度日"
-  },
-  {
-    "source": "renta_tw",
-    "region": "TW",
-    "id": "290091",
-    "url": "https://tw.myrenta.com/item/290091",
-    "title": "最後可以再拜託您一件事嗎？",
-    "seriesTitle": "最後可以再拜託您一件事嗎？",
-    "authors": [
-      "鳳ナナ",
-      "ほおのきソラ"
-    ],
-    "cover": "https://cover.myrenta.com/754791.jpg",
-    "category": "少女漫畫",
-    "rating": "all",
-    "rank": 22,
-    "rankList": "month",
-    "releasedAt": "2024-04-02T00:00:00.000Z",
-    "updatedAt": "2026-10-23T00:00:00.000Z",
-    "price": {
-      "currency": "TWD",
-      "current": 115,
-      "regular": 115,
-      "discountRate": 0,
-      "unit": "volume",
-      "volume": 9
-    },
-    "promo": null,
-    "titleKey": "最後可以再拜託您一件事嗎"
-  },
-  {
-    "source": "renta_tw",
-    "region": "TW",
     "id": "945021",
     "url": "https://tw.myrenta.com/item/945021",
     "title": "戀上換裝娃娃",
@@ -500,7 +442,7 @@
     "cover": "https://cover.myrenta.com/1786941.jpg",
     "category": "少年漫畫",
     "rating": "all",
-    "rank": 23,
+    "rank": 21,
     "rankList": "month",
     "releasedAt": "2026-08-20T00:00:00.000Z",
     "updatedAt": "2026-11-05T00:00:00.000Z",
@@ -518,6 +460,64 @@
   {
     "source": "renta_tw",
     "region": "TW",
+    "id": "55022",
+    "url": "https://tw.myrenta.com/item/55022",
+    "title": "一對一的甜點課程",
+    "seriesTitle": "一對一的甜點課程",
+    "authors": [
+      "富絵",
+      "姫月鏡香"
+    ],
+    "cover": "https://cover.myrenta.com/396942.jpg",
+    "category": "少女漫畫",
+    "rating": "all",
+    "rank": 22,
+    "rankList": "month",
+    "releasedAt": "2025-09-08T00:00:00.000Z",
+    "updatedAt": "2026-11-23T00:00:00.000Z",
+    "price": {
+      "currency": "TWD",
+      "current": 40,
+      "regular": 40,
+      "discountRate": 0,
+      "unit": "episode",
+      "volume": 7
+    },
+    "promo": null,
+    "titleKey": "一對一的甜點課程"
+  },
+  {
+    "source": "renta_tw",
+    "region": "TW",
+    "id": "290091",
+    "url": "https://tw.myrenta.com/item/290091",
+    "title": "最後可以再拜託您一件事嗎？",
+    "seriesTitle": "最後可以再拜託您一件事嗎？",
+    "authors": [
+      "鳳ナナ",
+      "ほおのきソラ"
+    ],
+    "cover": "https://cover.myrenta.com/754791.jpg",
+    "category": "少女漫畫",
+    "rating": "all",
+    "rank": 23,
+    "rankList": "month",
+    "releasedAt": "2024-04-02T00:00:00.000Z",
+    "updatedAt": "2026-10-23T00:00:00.000Z",
+    "price": {
+      "currency": "TWD",
+      "current": 115,
+      "regular": 115,
+      "discountRate": 0,
+      "unit": "volume",
+      "volume": 9
+    },
+    "promo": null,
+    "titleKey": "最後可以再拜託您一件事嗎"
+  },
+  {
+    "source": "renta_tw",
+    "region": "TW",
     "id": "44602",
     "url": "https://tw.myrenta.com/item/44602",
     "title": "奉子離婚 身為無色人種的我會盡早生下孩子，讓你從我身邊解脫！",
@@ -529,7 +529,7 @@
     "cover": "https://cover.myrenta.com/262912.jpg",
     "category": "少女漫畫",
     "rating": "all",
-    "rank": 7,
+    "rank": 8,
     "rankList": "week",
     "releasedAt": "2022-11-29T00:00:00.000Z",
     "updatedAt": "2026-11-15T00:00:00.000Z",
@@ -557,7 +557,7 @@
     "cover": "https://cover.myrenta.com/978771.jpg",
     "category": "青年漫畫",
     "rating": "all",
-    "rank": 8,
+    "rank": 9,
     "rankList": "week",
     "releasedAt": "2024-10-18T00:00:00.000Z",
     "updatedAt": "2026-10-20T00:00:00.000Z",
@@ -585,7 +585,7 @@
     "cover": "https://cover.myrenta.com/1608341.jpg",
     "category": "少年漫畫",
     "rating": "all",
-    "rank": 9,
+    "rank": 10,
     "rankList": "week",
     "releasedAt": "2026-04-16T00:00:00.000Z",
     "updatedAt": "2026-04-16T00:00:00.000Z",
@@ -631,6 +631,34 @@
   {
     "source": "renta_tw",
     "region": "TW",
+    "id": "114711",
+    "url": "https://tw.myrenta.com/item/114711",
+    "title": "SKIP‧BEAT！─華麗的挑戰─",
+    "seriesTitle": "SKIP‧BEAT！─華麗的挑戰─",
+    "authors": [
+      "仲村佳樹"
+    ],
+    "cover": "https://cover.myrenta.com/205511.jpg",
+    "category": "少女漫畫",
+    "rating": "all",
+    "rank": 14,
+    "rankList": "week",
+    "releasedAt": "2019-07-11T00:00:00.000Z",
+    "updatedAt": "2026-07-16T00:00:00.000Z",
+    "price": {
+      "currency": "TWD",
+      "current": 80,
+      "regular": 80,
+      "discountRate": 0,
+      "unit": "volume",
+      "volume": 52
+    },
+    "promo": null,
+    "titleKey": "skipbeat華麗的挑戰"
+  },
+  {
+    "source": "renta_tw",
+    "region": "TW",
     "id": "221791",
     "url": "https://tw.myrenta.com/item/221791",
     "title": "你認真要結這種婚嗎？",
@@ -659,63 +687,6 @@
   {
     "source": "renta_tw",
     "region": "TW",
-    "id": "662191",
-    "url": "https://tw.myrenta.com/item/662191",
-    "title": "魔女之女艾莉莎與王子的戀愛",
-    "seriesTitle": "魔女之女艾莉莎與王子的戀愛",
-    "authors": [
-      "Fukahara Nina"
-    ],
-    "cover": "https://cover.myrenta.com/1339731.jpg",
-    "category": "少女漫畫",
-    "rating": "all",
-    "rank": 17,
-    "rankList": "week",
-    "releasedAt": "2025-07-07T00:00:00.000Z",
-    "updatedAt": "2026-10-22T00:00:00.000Z",
-    "price": {
-      "currency": "TWD",
-      "current": 39,
-      "regular": 39,
-      "discountRate": 0,
-      "unit": "episode",
-      "volume": 15
-    },
-    "promo": null,
-    "titleKey": "魔女之女艾莉莎與王子的戀愛"
-  },
-  {
-    "source": "renta_tw",
-    "region": "TW",
-    "id": "55022",
-    "url": "https://tw.myrenta.com/item/55022",
-    "title": "一對一的甜點課程",
-    "seriesTitle": "一對一的甜點課程",
-    "authors": [
-      "富絵",
-      "姫月鏡香"
-    ],
-    "cover": "https://cover.myrenta.com/396942.jpg",
-    "category": "少女漫畫",
-    "rating": "all",
-    "rank": 19,
-    "rankList": "week",
-    "releasedAt": "2025-09-08T00:00:00.000Z",
-    "updatedAt": "2026-11-23T00:00:00.000Z",
-    "price": {
-      "currency": "TWD",
-      "current": 40,
-      "regular": 40,
-      "discountRate": 0,
-      "unit": "episode",
-      "volume": 7
-    },
-    "promo": null,
-    "titleKey": "一對一的甜點課程"
-  },
-  {
-    "source": "renta_tw",
-    "region": "TW",
     "id": "53982",
     "url": "https://tw.myrenta.com/item/53982",
     "title": "這種渣男王子我不要了～離開你才發現嶄新的人生就近在眼前～",
@@ -727,7 +698,7 @@
     "cover": "https://cover.myrenta.com/383572.jpg",
     "category": "少女漫畫",
     "rating": "all",
-    "rank": 21,
+    "rank": 20,
     "rankList": "week",
     "releasedAt": "2025-02-07T00:00:00.000Z",
     "updatedAt": "2026-11-22T00:00:00.000Z",
@@ -741,5 +712,62 @@
     },
     "promo": null,
     "titleKey": "這種渣男王子我不要了離開你才發現嶄新的人生就近在眼前"
+  },
+  {
+    "source": "renta_tw",
+    "region": "TW",
+    "id": "52392",
+    "url": "https://tw.myrenta.com/item/52392",
+    "title": "男人運Ｅ級的我擅自被異世界的墮落帥邪神娶進門疼愛了",
+    "seriesTitle": "男人運Ｅ級的我擅自被異世界的墮落帥邪神娶進門疼愛了",
+    "authors": [
+      "悦若えつこ"
+    ],
+    "cover": "https://cover.myrenta.com/365662.jpg",
+    "category": "少女漫畫",
+    "rating": "all",
+    "rank": 22,
+    "rankList": "week",
+    "releasedAt": "2024-08-12T00:00:00.000Z",
+    "updatedAt": "2026-01-22T00:00:00.000Z",
+    "price": {
+      "currency": "TWD",
+      "current": 40,
+      "regular": 40,
+      "discountRate": 0,
+      "unit": "episode",
+      "volume": 21
+    },
+    "promo": null,
+    "titleKey": "男人運e級的我擅自被異世界的墮落帥邪神娶進門疼愛了"
+  },
+  {
+    "source": "renta_tw",
+    "region": "TW",
+    "id": "55062",
+    "url": "https://tw.myrenta.com/item/55062",
+    "title": "懷胎契約新娘～被執著社長買下與他孕育愛苗～",
+    "seriesTitle": "懷胎契約新娘～被執著社長買下與他孕育愛苗～",
+    "authors": [
+      "秋月綾",
+      "砂川雨路"
+    ],
+    "cover": "https://cover.myrenta.com/397132.jpg",
+    "category": "少女漫畫",
+    "rating": "all",
+    "rank": 24,
+    "rankList": "week",
+    "releasedAt": "2025-09-22T00:00:00.000Z",
+    "updatedAt": "2026-11-25T00:00:00.000Z",
+    "price": {
+      "currency": "TWD",
+      "current": 40,
+      "regular": 40,
+      "discountRate": 0,
+      "unit": "episode",
+      "volume": 8
+    },
+    "promo": null,
+    "titleKey": "懷胎契約新娘被執著社長買下與他孕育愛苗"
   }
 ]
