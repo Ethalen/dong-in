@@ -67,7 +67,102 @@
           "waitFreeHours": 3,
           "freeEpisodes": 0,
           "allFree": false,
-          "views": 90954
+          "views": 90983
+        }
+      }
+    ]
+  },
+  {
+    "key": "전남편의삼촌과해피엔딩",
+    "region": "KR",
+    "title": "전남편의 삼촌과 해피엔딩",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011739949371269/images/tall.webp?updated=1775194445561&width=440",
+    "authors": [
+      "크라운"
+    ],
+    "category": "romance",
+    "releasedAt": "2025-02-28T15:00:00.000Z",
+    "updatedAt": "2026-03-26T15:01:03.000Z",
+    "sources": [
+      "lezhin",
+      "ridi",
+      "kakaopage"
+    ],
+    "multiStore": true,
+    "bestRank": 1,
+    "offers": [
+      {
+        "source": "lezhin",
+        "url": "https://www.lezhin.com/ko/comic/happyending_uncle",
+        "title": "전남편의 삼촌과 해피엔딩",
+        "rank": 1,
+        "rankList": "realtime:all",
+        "releasedAt": "2025-02-28T15:00:00.000Z",
+        "updatedAt": "2026-03-26T15:00:00.000Z",
+        "price": {
+          "currency": "COIN",
+          "current": 2,
+          "regular": 2,
+          "discountRate": 0,
+          "unit": "episode"
+        },
+        "promo": {
+          "freeEpisodes": 3,
+          "completed": true,
+          "text": null
+        }
+      },
+      {
+        "source": "ridi",
+        "url": "https://ridibooks.com/books/1434020896",
+        "title": "전남편의 삼촌과 해피엔딩 1화",
+        "rank": null,
+        "rankList": "lookup",
+        "releasedAt": "2025-02-28T15:00:00.000Z",
+        "updatedAt": "2026-03-26T15:00:00.000Z",
+        "price": {
+          "currency": "KRW",
+          "current": 400,
+          "regular": 400,
+          "discountRate": 0,
+          "unit": "episode",
+          "seriesTotal": {
+            "current": 32400,
+            "regular": 32400,
+            "count": 81
+          },
+          "rentalTotal": {
+            "current": 15600,
+            "regular": 15600
+          }
+        },
+        "promo": {
+          "freeEpisodes": 3,
+          "waitFree": false
+        }
+      },
+      {
+        "source": "kakaopage",
+        "url": "https://page.kakao.com/content/66156254",
+        "title": "전남편의 삼촌과 해피엔딩",
+        "rank": null,
+        "rankList": "lookup",
+        "releasedAt": null,
+        "updatedAt": "2026-03-26T15:01:03.000Z",
+        "price": {
+          "currency": "TICKET",
+          "current": null,
+          "regular": null,
+          "discountRate": 0,
+          "unit": "episode",
+          "ageGrade": 15
+        },
+        "promo": {
+          "waitFree": false,
+          "waitFreeHours": 24,
+          "freeEpisodes": 3,
+          "allFree": false,
+          "views": 39238
         }
       }
     ]
@@ -137,7 +232,7 @@
           "waitFreeHours": 3,
           "freeEpisodes": 1,
           "allFree": false,
-          "views": 270307
+          "views": 270311
         }
       }
     ]
@@ -211,7 +306,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 1,
           "allFree": false,
-          "views": 149913
+          "views": 149916
         }
       }
     ]
@@ -278,7 +373,7 @@
           "waitFreeHours": 72,
           "freeEpisodes": 1,
           "allFree": false,
-          "views": 1969085
+          "views": 1969388
         }
       }
     ]
@@ -352,103 +447,78 @@
           "waitFreeHours": 24,
           "freeEpisodes": 1,
           "allFree": false,
-          "views": 238194
+          "views": 238319
         }
       }
     ]
   },
   {
-    "key": "대충연애하다가",
+    "key": "상놈",
     "region": "KR",
-    "title": "대충 연애하다가",
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011794268632296/images/tall.webp?updated=1795743657307&width=440",
+    "title": "상놈 [개정판]",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011792565432630/images/tall.webp?updated=1794543711827&width=440",
     "authors": [
-      "더덕이",
-      "주바"
+      "레드피치스튜디오",
+      "김단"
     ],
-    "category": "romance",
-    "releasedAt": "2026-11-30T15:00:00.000Z",
-    "updatedAt": "2026-11-30T15:00:00.000Z",
+    "category": "bl",
+    "releasedAt": "2025-09-28T15:00:00.000Z",
+    "updatedAt": "2026-11-20T15:00:00.000Z",
     "sources": [
       "lezhin",
-      "ridi",
-      "kakaopage"
+      "ridi"
     ],
     "multiStore": true,
     "bestRank": 7,
     "offers": [
       {
         "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/casual_dating",
-        "title": "대충 연애하다가",
+        "url": "https://www.lezhin.com/ko/comic/lowborn_15",
+        "title": "상놈 [개정판]",
         "rank": 7,
-        "rankList": "realtime:all",
-        "releasedAt": "2026-11-30T15:00:00.000Z",
-        "updatedAt": "2026-11-30T15:00:00.000Z",
+        "rankList": "realtime:new",
+        "releasedAt": "2026-11-20T15:00:00.000Z",
+        "updatedAt": "2026-11-20T15:00:00.000Z",
         "price": {
           "currency": "COIN",
-          "current": 2,
-          "regular": 2,
+          "current": 4,
+          "regular": 4,
           "discountRate": 0,
           "unit": "episode"
         },
         "promo": {
-          "freeEpisodes": 3,
+          "freeEpisodes": 1,
           "completed": true,
-          "text": "[3 → 2코인] 파격할인 이벤트! (12/10 목요일 정오까지)"
+          "text": null
         }
       },
       {
         "source": "ridi",
-        "url": "https://ridibooks.com/books/1483043963",
-        "title": "대충 연애하다가 1화",
+        "url": "https://ridibooks.com/books/4883001028",
+        "title": "상놈 [개정판] 1화 - 도련님의 비밀",
         "rank": null,
         "rankList": "lookup",
-        "releasedAt": "2026-11-30T15:00:00.000Z",
-        "updatedAt": "2026-11-30T15:00:00.000Z",
+        "releasedAt": "2025-09-28T15:00:00.000Z",
+        "updatedAt": "2026-02-20T15:00:00.000Z",
         "price": {
           "currency": "KRW",
-          "current": 500,
-          "regular": 500,
+          "current": 600,
+          "regular": 600,
           "discountRate": 0,
           "unit": "episode",
           "seriesTotal": {
-            "current": 25000,
-            "regular": 25000,
-            "count": 50
+            "current": 18600,
+            "regular": 18600,
+            "count": 31
           },
           "rentalTotal": {
-            "current": 9400,
-            "regular": 9400
+            "current": 9000,
+            "regular": 9000
           }
         },
         "promo": {
-          "freeEpisodes": 3,
+          "freeEpisodes": 1,
           "waitFree": false
-        }
-      },
-      {
-        "source": "kakaopage",
-        "url": "https://page.kakao.com/content/60383351",
-        "title": "대충 연애하다가",
-        "rank": null,
-        "rankList": "lookup",
-        "releasedAt": null,
-        "updatedAt": "2023-09-22T13:00:10.000Z",
-        "price": {
-          "currency": "TICKET",
-          "current": null,
-          "regular": null,
-          "discountRate": 0,
-          "unit": "episode",
-          "ageGrade": 0
-        },
-        "promo": {
-          "waitFree": true,
-          "waitFreeHours": 24,
-          "freeEpisodes": 3,
-          "allFree": false,
-          "views": 1368642
         }
       }
     ]
@@ -521,7 +591,79 @@
           "waitFreeHours": 24,
           "freeEpisodes": 2,
           "allFree": false,
-          "views": 736647
+          "views": 736742
+        }
+      }
+    ]
+  },
+  {
+    "key": "엑스프렌드",
+    "region": "KR",
+    "title": "엑스 프렌드 [개정판]",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011792477351190/images/tall.webp?updated=1793877234889&width=440",
+    "authors": [
+      "따따이",
+      "볘르",
+      "아스테리아"
+    ],
+    "category": "romance",
+    "releasedAt": "2026-11-09T15:00:00.000Z",
+    "updatedAt": "2026-11-09T15:00:00.000Z",
+    "sources": [
+      "lezhin",
+      "ridi"
+    ],
+    "multiStore": true,
+    "bestRank": 8,
+    "offers": [
+      {
+        "source": "lezhin",
+        "url": "https://www.lezhin.com/ko/comic/x_friend_15",
+        "title": "엑스 프렌드 [개정판]",
+        "rank": 8,
+        "rankList": "realtime:new",
+        "releasedAt": "2026-11-09T15:00:00.000Z",
+        "updatedAt": "2026-11-09T15:00:00.000Z",
+        "price": {
+          "currency": "COIN",
+          "current": 3,
+          "regular": 3,
+          "discountRate": 0,
+          "unit": "episode"
+        },
+        "promo": {
+          "freeEpisodes": 2,
+          "completed": true,
+          "text": null
+        }
+      },
+      {
+        "source": "ridi",
+        "url": "https://ridibooks.com/books/4343003846",
+        "title": "엑스 프렌드 [개정판] 프롤로그",
+        "rank": null,
+        "rankList": "lookup",
+        "releasedAt": "2026-11-09T15:00:00.000Z",
+        "updatedAt": "2026-11-09T15:00:00.000Z",
+        "price": {
+          "currency": "KRW",
+          "current": 0,
+          "regular": 0,
+          "discountRate": 0,
+          "unit": "episode",
+          "seriesTotal": {
+            "current": 4500,
+            "regular": 4500,
+            "count": 10
+          },
+          "rentalTotal": {
+            "current": 2400,
+            "regular": 2400
+          }
+        },
+        "promo": {
+          "freeEpisodes": 2,
+          "waitFree": false
         }
       }
     ]
@@ -590,72 +732,8 @@
           "waitFreeHours": 24,
           "freeEpisodes": 1,
           "allFree": false,
-          "views": 4501
+          "views": 4505
         }
-      }
-    ]
-  },
-  {
-    "key": "흑집사",
-    "region": "KR",
-    "title": "흑집사",
-    "cover": "https://ccdn.lezhin.com/v2/comics/6649704469364736/images/tall.webp?updated=1794893700155&width=440",
-    "authors": [
-      "토보소 야나"
-    ],
-    "category": "fantasy",
-    "releasedAt": "2015-07-29T15:00:00.000Z",
-    "updatedAt": "2026-11-22T15:00:00.000Z",
-    "sources": [
-      "ridi",
-      "lezhin"
-    ],
-    "multiStore": true,
-    "bestRank": 9,
-    "offers": [
-      {
-        "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/black_butler",
-        "title": "흑집사",
-        "rank": 9,
-        "rankList": "realtime:all",
-        "releasedAt": "2017-12-05T15:00:00.000Z",
-        "updatedAt": "2026-11-22T15:00:00.000Z",
-        "price": {
-          "currency": "COIN",
-          "current": 5,
-          "regular": 5,
-          "discountRate": 0,
-          "unit": "episode"
-        },
-        "promo": {
-          "freeEpisodes": 1,
-          "completed": false,
-          "text": null
-        }
-      },
-      {
-        "source": "ridi",
-        "url": "https://ridibooks.com/books/505004410",
-        "title": "흑집사 1권",
-        "rank": 48,
-        "rankList": "comic:monthly",
-        "releasedAt": "2015-07-29T15:00:00.000Z",
-        "updatedAt": "2026-11-22T15:00:00.000Z",
-        "price": {
-          "currency": "KRW",
-          "current": 3800,
-          "regular": 3800,
-          "discountRate": 0,
-          "unit": "volume",
-          "seriesTotal": {
-            "current": 133000,
-            "regular": 133000,
-            "count": 35
-          },
-          "rentalTotal": null
-        },
-        "promo": null
       }
     ]
   },
@@ -725,7 +803,173 @@
           "waitFreeHours": 48,
           "freeEpisodes": 1,
           "allFree": false,
-          "views": 7605313
+          "views": 7606618
+        }
+      }
+    ]
+  },
+  {
+    "key": "호우주의보",
+    "region": "KR",
+    "title": "호우주의보",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011792660685735/images/tall.webp?updated=1794307456458&width=440",
+    "authors": [
+      "203"
+    ],
+    "category": "bl",
+    "releasedAt": "2025-09-15T15:00:00.000Z",
+    "updatedAt": "2026-11-10T15:00:00.000Z",
+    "sources": [
+      "lezhin",
+      "ridi"
+    ],
+    "multiStore": true,
+    "bestRank": 10,
+    "offers": [
+      {
+        "source": "lezhin",
+        "url": "https://www.lezhin.com/ko/comic/heavy_rain",
+        "title": "호우주의보",
+        "rank": 10,
+        "rankList": "realtime:new",
+        "releasedAt": "2026-11-10T15:00:00.000Z",
+        "updatedAt": "2026-11-10T15:00:00.000Z",
+        "price": {
+          "currency": "COIN",
+          "current": 3,
+          "regular": 3,
+          "discountRate": 0,
+          "unit": "episode"
+        },
+        "promo": {
+          "freeEpisodes": 3,
+          "completed": true,
+          "text": null
+        }
+      },
+      {
+        "source": "ridi",
+        "url": "https://ridibooks.com/books/3885041402",
+        "title": "호우주의보 1화",
+        "rank": null,
+        "rankList": "lookup",
+        "releasedAt": "2025-09-15T15:00:00.000Z",
+        "updatedAt": "2026-03-16T15:00:00.000Z",
+        "price": {
+          "currency": "KRW",
+          "current": 600,
+          "regular": 600,
+          "discountRate": 0,
+          "unit": "episode",
+          "seriesTotal": {
+            "current": 18000,
+            "regular": 18000,
+            "count": 31
+          },
+          "rentalTotal": {
+            "current": 8100,
+            "regular": 8100
+          }
+        },
+        "promo": {
+          "freeEpisodes": 4,
+          "waitFree": false
+        }
+      }
+    ]
+  },
+  {
+    "key": "매달려도소용없어",
+    "region": "KR",
+    "title": "매달려도 소용없어",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011794897651172/images/tall.webp?updated=1795052848725&width=440",
+    "authors": [
+      "마루코믹스",
+      "캔디소다"
+    ],
+    "category": "fantasy",
+    "releasedAt": "2021-03-25T15:00:00.000Z",
+    "updatedAt": "2026-11-23T15:00:00.000Z",
+    "sources": [
+      "lezhin",
+      "ridi",
+      "kakaopage"
+    ],
+    "multiStore": true,
+    "bestRank": 11,
+    "offers": [
+      {
+        "source": "lezhin",
+        "url": "https://www.lezhin.com/ko/comic/no_use_begging",
+        "title": "매달려도 소용없어",
+        "rank": 11,
+        "rankList": "realtime:new",
+        "releasedAt": "2026-11-23T15:00:00.000Z",
+        "updatedAt": "2026-11-23T15:00:00.000Z",
+        "price": {
+          "currency": "COIN",
+          "current": 2,
+          "regular": 2,
+          "discountRate": 0,
+          "unit": "episode"
+        },
+        "promo": {
+          "freeEpisodes": 3,
+          "completed": true,
+          "text": "[3 → 2코인] 파격할인 이벤트! (12/3 목요일 정오까지)"
+        }
+      },
+      {
+        "source": "ridi",
+        "url": "https://ridibooks.com/books/4343003858",
+        "title": "매달려도 소용없어 1화",
+        "rank": null,
+        "rankList": "lookup",
+        "releasedAt": "2021-03-25T15:00:00.000Z",
+        "updatedAt": "2026-11-23T15:00:00.000Z",
+        "price": {
+          "currency": "KRW",
+          "current": 500,
+          "regular": 500,
+          "discountRate": 0,
+          "unit": "episode",
+          "seriesTotal": {
+            "current": 85500,
+            "regular": 85500,
+            "count": 171
+          },
+          "rentalTotal": {
+            "current": 50400,
+            "regular": 50400
+          }
+        },
+        "promo": {
+          "freeEpisodes": 3,
+          "waitFree": true
+        }
+      },
+      {
+        "source": "kakaopage",
+        "url": "https://page.kakao.com/content/56908497",
+        "title": "매달려도 소용없어",
+        "rank": null,
+        "rankList": "lookup",
+        "releasedAt": null,
+        "updatedAt": "2024-07-18T13:00:34.000Z",
+        "price": {
+          "currency": "TICKET",
+          "current": null,
+          "regular": null,
+          "discountRate": 0,
+          "unit": "episode",
+          "ageGrade": 0
+        },
+        "promo": {
+          "waitFree": true,
+          "waitFreeHours": 72,
+          "freeEpisodes": 4,
+          "allFree": false,
+          "views": 14609206
         }
       }
     ]
@@ -793,7 +1037,77 @@
           "waitFreeHours": 3,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 107559
+          "views": 107801
+        }
+      }
+    ]
+  },
+  {
+    "key": "너에게초콜릿",
+    "region": "KR",
+    "title": "너에게 초콜릿",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011793087423890/images/tall.webp?updated=1793702794467&width=440",
+    "authors": [
+      "나카노 미야코"
+    ],
+    "category": "bl",
+    "releasedAt": "2026-11-05T15:00:00.000Z",
+    "updatedAt": "2026-11-08T15:00:00.000Z",
+    "sources": [
+      "lezhin",
+      "ridi"
+    ],
+    "multiStore": true,
+    "bestRank": 12,
+    "offers": [
+      {
+        "source": "lezhin",
+        "url": "https://www.lezhin.com/ko/comic/kimini_choco",
+        "title": "너에게 초콜릿",
+        "rank": 12,
+        "rankList": "realtime:new",
+        "releasedAt": "2026-11-08T15:00:00.000Z",
+        "updatedAt": "2026-11-08T15:00:00.000Z",
+        "price": {
+          "currency": "COIN",
+          "current": 4,
+          "regular": 4,
+          "discountRate": 0,
+          "unit": "episode"
+        },
+        "promo": {
+          "freeEpisodes": 1,
+          "completed": false,
+          "text": null
+        }
+      },
+      {
+        "source": "ridi",
+        "url": "https://ridibooks.com/books/6160003093",
+        "title": "너에게 초콜릿 1화",
+        "rank": null,
+        "rankList": "lookup",
+        "releasedAt": "2026-11-05T15:00:00.000Z",
+        "updatedAt": "2026-11-05T15:00:00.000Z",
+        "price": {
+          "currency": "KRW",
+          "current": 500,
+          "regular": 500,
+          "discountRate": 0,
+          "unit": "episode",
+          "seriesTotal": {
+            "current": 7500,
+            "regular": 7500,
+            "count": 15
+          },
+          "rentalTotal": {
+            "current": 4200,
+            "regular": 4200
+          }
+        },
+        "promo": {
+          "freeEpisodes": 1,
+          "waitFree": false
         }
       }
     ]
@@ -863,7 +1177,93 @@
           "waitFreeHours": 24,
           "freeEpisodes": 8,
           "allFree": false,
-          "views": 389613
+          "views": 393741
+        }
+      }
+    ]
+  },
+  {
+    "key": "아오키주모쿠작품집방황하는밤의양들이여",
+    "region": "KR",
+    "title": "아오키 주모쿠 작품집 「방황하는 밤의 양들이여」",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011794897962196/images/tall.webp?updated=1795668328512&width=440",
+    "authors": [
+      "아오키 주모쿠",
+      "HUSH(허쉬)"
+    ],
+    "category": "drama",
+    "releasedAt": "2026-10-18T15:00:00.000Z",
+    "updatedAt": "2026-11-28T15:00:00.000Z",
+    "sources": [
+      "lezhin",
+      "ridi",
+      "kakaopage"
+    ],
+    "multiStore": true,
+    "bestRank": 13,
+    "offers": [
+      {
+        "source": "lezhin",
+        "url": "https://www.lezhin.com/ko/comic/wandering_sheep_",
+        "title": "아오키 주모쿠 작품집 「방황하는 밤의 양들이여」",
+        "rank": 13,
+        "rankList": "realtime:new",
+        "releasedAt": "2026-11-28T15:00:00.000Z",
+        "updatedAt": "2026-11-28T15:00:00.000Z",
+        "price": {
+          "currency": "COIN",
+          "current": 31,
+          "regular": 31,
+          "discountRate": 0,
+          "unit": "episode"
+        },
+        "promo": {
+          "freeEpisodes": 1,
+          "completed": true,
+          "text": null
+        }
+      },
+      {
+        "source": "ridi",
+        "url": "https://ridibooks.com/books/777192853",
+        "title": "아오키 주모쿠 작품집 「방황하는 밤의 양들이여」",
+        "rank": null,
+        "rankList": "lookup",
+        "releasedAt": "2026-10-18T15:00:00.000Z",
+        "updatedAt": "2026-10-18T15:00:00.000Z",
+        "price": {
+          "currency": "KRW",
+          "current": 3000,
+          "regular": 3000,
+          "discountRate": 0,
+          "unit": "volume",
+          "seriesTotal": null,
+          "rentalTotal": null
+        },
+        "promo": null
+      },
+      {
+        "source": "kakaopage",
+        "url": "https://page.kakao.com/content/71077269",
+        "title": "아오키 주모쿠 작품집 「방황하는 밤의 양들이여」 [단행본]",
+        "rank": null,
+        "rankList": "lookup",
+        "releasedAt": null,
+        "updatedAt": "2026-11-19T15:01:03.000Z",
+        "price": {
+          "currency": "TICKET",
+          "current": null,
+          "regular": null,
+          "discountRate": 0,
+          "unit": "episode",
+          "ageGrade": 15
+        },
+        "promo": {
+          "waitFree": false,
+          "waitFreeHours": 24,
+          "freeEpisodes": 0,
+          "allFree": false,
+          "views": 1
         }
       }
     ]
@@ -931,7 +1331,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 1,
           "allFree": false,
-          "views": 16780
+          "views": 16781
         }
       }
     ]
@@ -998,72 +1398,8 @@
           "waitFreeHours": 24,
           "freeEpisodes": 1,
           "allFree": false,
-          "views": 4588
+          "views": 4615
         }
-      }
-    ]
-  },
-  {
-    "key": "사이좋은부부이야기",
-    "region": "KR",
-    "title": "사이좋은 부부 이야기 [단행본]",
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011793091283753/images/tall.webp?updated=1793886577588&width=440",
-    "authors": [
-      "사이소우"
-    ],
-    "category": "romance",
-    "releasedAt": "2026-11-11T15:00:00.000Z",
-    "updatedAt": "2026-11-12T15:00:00.000Z",
-    "sources": [
-      "lezhin",
-      "ridi"
-    ],
-    "multiStore": true,
-    "bestRank": 15,
-    "offers": [
-      {
-        "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/saijoheun_bubu",
-        "title": "사이좋은 부부 이야기 [단행본]",
-        "rank": 15,
-        "rankList": "realtime:new",
-        "releasedAt": "2026-11-11T15:00:00.000Z",
-        "updatedAt": "2026-11-11T15:00:00.000Z",
-        "price": {
-          "currency": "COIN",
-          "current": 7,
-          "regular": 7,
-          "discountRate": 0,
-          "unit": "episode"
-        },
-        "promo": {
-          "freeEpisodes": 1,
-          "completed": true,
-          "text": null
-        }
-      },
-      {
-        "source": "ridi",
-        "url": "https://ridibooks.com/books/6160003112",
-        "title": "사이좋은 부부 이야기 1권",
-        "rank": null,
-        "rankList": "lookup",
-        "releasedAt": "2026-11-12T15:00:00.000Z",
-        "updatedAt": "2026-11-12T15:00:00.000Z",
-        "price": {
-          "currency": "KRW",
-          "current": 1000,
-          "regular": 1000,
-          "discountRate": 0,
-          "unit": "volume",
-          "seriesTotal": {
-            "current": 4000,
-            "regular": 4000,
-            "count": 4
-          },
-          "rentalTotal": null
-        },
-        "promo": null
       }
     ]
   },
@@ -1136,24 +1472,23 @@
           "waitFreeHours": 72,
           "freeEpisodes": 8,
           "allFree": false,
-          "views": 3767879
+          "views": 3768154
         }
       }
     ]
   },
   {
-    "key": "필요없는성녀와독살군사독을정화할수있는기적의성녀는저뿐인것같아요",
+    "key": "너의돈이보여",
     "region": "KR",
-    "title": "필요 없는 성녀와 독살 군사 ~독을 정화할 수 있는 기적의 성녀는 저뿐인 것 같아요~",
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011794274232990/images/tall.webp?updated=1795069652794&width=440",
+    "title": "너의 돈이 보여",
+    "cover": "https://ccdn.lezhin.com/v2/comics/6732978288328704/images/tall.webp?updated=1793613035664&width=440",
     "authors": [
-      "카스미 미미",
-      "푸니짱",
-      "AK COMICS"
+      "S리아",
+      "민국23"
     ],
     "category": "romance",
-    "releasedAt": "2026-08-02T15:00:00.000Z",
-    "updatedAt": "2026-11-23T15:00:00.000Z",
+    "releasedAt": "2015-08-13T15:00:00.000Z",
+    "updatedAt": "2026-11-05T15:00:00.000Z",
     "sources": [
       "lezhin",
       "ridi",
@@ -1164,56 +1499,62 @@
     "offers": [
       {
         "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/poison_saint",
-        "title": "필요 없는 성녀와 독살 군사 ~독을 정화할 수 있는 기적의 성녀는 저뿐인 것 같아요~",
+        "url": "https://www.lezhin.com/ko/comic/moneylover",
+        "title": "너의 돈이 보여",
         "rank": 16,
         "rankList": "realtime:new",
-        "releasedAt": "2026-11-23T15:00:00.000Z",
-        "updatedAt": "2026-11-23T15:00:00.000Z",
+        "releasedAt": "2015-08-13T15:00:00.000Z",
+        "updatedAt": "2026-11-05T15:00:00.000Z",
         "price": {
           "currency": "COIN",
-          "current": 5,
-          "regular": 5,
+          "current": 2,
+          "regular": 2,
           "discountRate": 0,
           "unit": "episode"
         },
         "promo": {
-          "freeEpisodes": 1,
+          "freeEpisodes": 3,
           "completed": false,
-          "text": null
+          "text": "04화부터 75화까지 24시간마다 1화 무료"
         }
       },
       {
         "source": "ridi",
-        "url": "https://ridibooks.com/books/806018541",
-        "title": "필요 없는 성녀와 독살 군사 ~독을 정화할 수 있는 기적의 성녀는 저뿐인 것 같아요~ 1권",
+        "url": "https://ridibooks.com/books/4419002868",
+        "title": "너의 돈이 보여 1화",
         "rank": null,
         "rankList": "lookup",
-        "releasedAt": "2026-08-02T15:00:00.000Z",
-        "updatedAt": "2026-08-02T15:00:00.000Z",
+        "releasedAt": "2015-08-13T15:00:00.000Z",
+        "updatedAt": "2015-08-13T15:00:00.000Z",
         "price": {
           "currency": "KRW",
-          "current": 4500,
-          "regular": 4500,
+          "current": 400,
+          "regular": 400,
           "discountRate": 0,
-          "unit": "volume",
+          "unit": "episode",
           "seriesTotal": {
-            "current": 4500,
-            "regular": 4500,
-            "count": 1
+            "current": 32800,
+            "regular": 32800,
+            "count": 82
           },
-          "rentalTotal": null
+          "rentalTotal": {
+            "current": 15800,
+            "regular": 15800
+          }
         },
-        "promo": null
+        "promo": {
+          "freeEpisodes": 3,
+          "waitFree": false
+        }
       },
       {
         "source": "kakaopage",
-        "url": "https://page.kakao.com/content/70077657",
-        "title": "필요 없는 성녀와 독살 군사 ~독을 정화할 수 있는 기적의 성녀는 저뿐인 것 같아요~ ",
+        "url": "https://page.kakao.com/content/55612964",
+        "title": "너의 돈이 보여",
         "rank": null,
         "rankList": "lookup",
         "releasedAt": null,
-        "updatedAt": "2026-07-31T07:30:54.000Z",
+        "updatedAt": "2020-10-17T13:31:36.000Z",
         "price": {
           "currency": "TICKET",
           "current": null,
@@ -1223,11 +1564,11 @@
           "ageGrade": 15
         },
         "promo": {
-          "waitFree": false,
+          "waitFree": true,
           "waitFreeHours": 24,
-          "freeEpisodes": 0,
+          "freeEpisodes": 3,
           "allFree": false,
-          "views": 80
+          "views": 891344
         }
       }
     ]
@@ -1300,71 +1641,68 @@
     ]
   },
   {
-    "key": "호우주의보",
+    "key": "최강자공작님의하나뿐인손녀딸입니다",
     "region": "KR",
-    "title": "호우주의보",
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011792660685735/images/tall.webp?updated=1794307456458&width=440",
+    "title": "최강자 공작님의 하나뿐인 손녀딸입니다 [연재]",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011787555407404/images/tall.webp?updated=1788398380912&width=440",
     "authors": [
-      "203"
+      "미나",
+      "캐진",
+      "김노랑"
     ],
-    "category": "bl",
-    "releasedAt": "2025-09-15T15:00:00.000Z",
-    "updatedAt": "2026-11-10T15:00:00.000Z",
+    "category": "romance",
+    "releasedAt": "2026-09-07T15:00:00.000Z",
+    "updatedAt": "2026-11-30T15:00:00.000Z",
     "sources": [
       "lezhin",
-      "ridi"
+      "kakaopage"
     ],
     "multiStore": true,
     "bestRank": 17,
     "offers": [
       {
         "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/heavy_rain",
-        "title": "호우주의보",
+        "url": "https://www.lezhin.com/ko/comic/duke_granddaughter",
+        "title": "최강자 공작님의 하나뿐인 손녀딸입니다 [연재]",
         "rank": 17,
-        "rankList": "realtime:new",
-        "releasedAt": "2026-11-10T15:00:00.000Z",
-        "updatedAt": "2026-11-10T15:00:00.000Z",
+        "rankList": "realtime:all",
+        "releasedAt": "2026-09-07T15:00:00.000Z",
+        "updatedAt": "2026-11-30T15:00:00.000Z",
         "price": {
           "currency": "COIN",
-          "current": 3,
-          "regular": 3,
+          "current": 2,
+          "regular": 2,
           "discountRate": 0,
           "unit": "episode"
         },
         "promo": {
-          "freeEpisodes": 3,
-          "completed": true,
-          "text": null
+          "freeEpisodes": 2,
+          "completed": false,
+          "text": "[3 → 2코인] 파격할인 이벤트! (12/3 목요일 정오까지)"
         }
       },
       {
-        "source": "ridi",
-        "url": "https://ridibooks.com/books/3885041402",
-        "title": "호우주의보 1화",
+        "source": "kakaopage",
+        "url": "https://page.kakao.com/content/70796043",
+        "title": "최강자 공작님의 하나뿐인 손녀딸입니다",
         "rank": null,
         "rankList": "lookup",
-        "releasedAt": "2025-09-15T15:00:00.000Z",
-        "updatedAt": "2026-03-16T15:00:00.000Z",
+        "releasedAt": null,
+        "updatedAt": "2026-11-30T13:01:04.000Z",
         "price": {
-          "currency": "KRW",
-          "current": 600,
-          "regular": 600,
+          "currency": "TICKET",
+          "current": null,
+          "regular": null,
           "discountRate": 0,
           "unit": "episode",
-          "seriesTotal": {
-            "current": 18000,
-            "regular": 18000,
-            "count": 31
-          },
-          "rentalTotal": {
-            "current": 8100,
-            "regular": 8100
-          }
+          "ageGrade": 0
         },
         "promo": {
-          "freeEpisodes": 4,
-          "waitFree": false
+          "waitFree": false,
+          "waitFreeHours": 24,
+          "freeEpisodes": 2,
+          "allFree": false,
+          "views": 4301
         }
       }
     ]
@@ -1431,7 +1769,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 1,
           "allFree": false,
-          "views": 102325
+          "views": 102355
         }
       }
     ]
@@ -1453,13 +1791,13 @@
       "ridi"
     ],
     "multiStore": true,
-    "bestRank": 19,
+    "bestRank": 18,
     "offers": [
       {
         "source": "lezhin",
         "url": "https://www.lezhin.com/ko/comic/summer_dense_15",
         "title": "여름의 밀도 [개정판]",
-        "rank": 19,
+        "rank": 18,
         "rankList": "realtime:new",
         "releasedAt": "2026-11-06T15:00:00.000Z",
         "updatedAt": "2026-11-06T15:00:00.000Z",
@@ -1511,20 +1849,42 @@
     "key": "블루피리어드",
     "region": "KR",
     "title": "블루 피리어드",
-    "cover": "https://img.ridicdn.net/cover/3010025018/large#1",
+    "cover": "https://ccdn.lezhin.com/v2/comics/4508394857037824/images/tall.webp?updated=1555050227565&width=440",
     "authors": [
       "야마구치 츠바사"
     ],
-    "category": "드라마 / 학원 / 만화 e북",
+    "category": "drama",
     "releasedAt": "2018-09-20T15:00:00.000Z",
     "updatedAt": "2026-11-29T15:01:05.000Z",
     "sources": [
       "ridi",
+      "lezhin",
       "kakaopage"
     ],
     "multiStore": true,
-    "bestRank": 20,
+    "bestRank": 19,
     "offers": [
+      {
+        "source": "lezhin",
+        "url": "https://www.lezhin.com/ko/comic/blue_period",
+        "title": "블루 피리어드",
+        "rank": 19,
+        "rankList": "realtime:all",
+        "releasedAt": "2019-04-11T15:00:00.000Z",
+        "updatedAt": "2026-11-29T15:00:00.000Z",
+        "price": {
+          "currency": "COIN",
+          "current": 4,
+          "regular": 4,
+          "discountRate": 0,
+          "unit": "episode"
+        },
+        "promo": {
+          "freeEpisodes": 1,
+          "completed": false,
+          "text": null
+        }
+      },
       {
         "source": "ridi",
         "url": "https://ridibooks.com/books/3010000310",
@@ -1572,60 +1932,60 @@
           "waitFreeHours": 3,
           "freeEpisodes": 2,
           "allFree": false,
-          "views": 1085203
+          "views": 1087281
         }
       }
     ]
   },
   {
-    "key": "생각보다훨씬좋아해",
+    "key": "음란한옆집오빠",
     "region": "KR",
-    "title": "생각보다 훨씬 좋아해!",
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011793342105073/images/tall.webp?updated=1795493307215&width=440",
+    "title": "음란한 옆집오빠 [개정판]",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011795488777107/images/tall.webp?updated=1795744355446&width=440",
     "authors": [
-      "람밀",
-      "예마로"
+      "우아한 유령",
+      "쓰라린",
+      "양과람"
     ],
     "category": "romance",
-    "releasedAt": "2024-02-26T15:00:00.000Z",
-    "updatedAt": "2026-11-25T15:00:00.000Z",
+    "releasedAt": "2026-11-30T15:00:00.000Z",
+    "updatedAt": "2026-11-30T15:00:00.000Z",
     "sources": [
       "lezhin",
-      "ridi",
-      "kakaopage"
+      "ridi"
     ],
     "multiStore": true,
     "bestRank": 20,
     "offers": [
       {
         "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/more_than_",
-        "title": "생각보다 훨씬 좋아해!",
+        "url": "https://www.lezhin.com/ko/comic/lewd_neighbor_15",
+        "title": "음란한 옆집오빠 [개정판]",
         "rank": 20,
         "rankList": "realtime:all",
-        "releasedAt": "2026-11-25T15:00:00.000Z",
-        "updatedAt": "2026-11-25T15:00:00.000Z",
+        "releasedAt": "2026-11-30T15:00:00.000Z",
+        "updatedAt": "2026-11-30T15:00:00.000Z",
         "price": {
           "currency": "COIN",
-          "current": 2,
-          "regular": 2,
+          "current": 4,
+          "regular": 4,
           "discountRate": 0,
           "unit": "episode"
         },
         "promo": {
           "freeEpisodes": 3,
           "completed": true,
-          "text": "[3 → 2코인] 파격할인 이벤트! (12/3 목요일 정오까지)"
+          "text": "이벤트! 3화 무료 (12/10 목요일 정오까지)"
         }
       },
       {
         "source": "ridi",
-        "url": "https://ridibooks.com/books/5078002339",
-        "title": "생각보다 훨씬 좋아해! 1화",
+        "url": "https://ridibooks.com/books/1561019160",
+        "title": "음란한 옆집오빠 [개정판] 1화",
         "rank": null,
         "rankList": "lookup",
-        "releasedAt": "2024-02-26T15:00:00.000Z",
-        "updatedAt": "2025-05-19T15:00:00.000Z",
+        "releasedAt": "2026-11-30T15:00:00.000Z",
+        "updatedAt": "2026-11-30T15:00:00.000Z",
         "price": {
           "currency": "KRW",
           "current": 500,
@@ -1633,42 +1993,18 @@
           "discountRate": 0,
           "unit": "episode",
           "seriesTotal": {
-            "current": 40000,
-            "regular": 40000,
-            "count": 80
+            "current": 12500,
+            "regular": 12500,
+            "count": 25
           },
           "rentalTotal": {
-            "current": 15400,
-            "regular": 15400
+            "current": 7200,
+            "regular": 7200
           }
         },
         "promo": {
-          "freeEpisodes": 3,
-          "waitFree": true
-        }
-      },
-      {
-        "source": "kakaopage",
-        "url": "https://page.kakao.com/content/63604804",
-        "title": "생각보다 훨씬 좋아해!",
-        "rank": null,
-        "rankList": "lookup",
-        "releasedAt": null,
-        "updatedAt": "2025-05-19T13:00:24.000Z",
-        "price": {
-          "currency": "TICKET",
-          "current": null,
-          "regular": null,
-          "discountRate": 0,
-          "unit": "episode",
-          "ageGrade": 0
-        },
-        "promo": {
-          "waitFree": true,
-          "waitFreeHours": 24,
-          "freeEpisodes": 3,
-          "allFree": false,
-          "views": 979200
+          "freeEpisodes": 1,
+          "waitFree": false
         }
       }
     ]
@@ -1740,150 +2076,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 1,
           "allFree": false,
-          "views": 41518
-        }
-      }
-    ]
-  },
-  {
-    "key": "음란한옆집오빠",
-    "region": "KR",
-    "title": "음란한 옆집오빠 [개정판]",
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011795488777107/images/tall.webp?updated=1795744355446&width=440",
-    "authors": [
-      "우아한 유령",
-      "쓰라린",
-      "양과람"
-    ],
-    "category": "romance",
-    "releasedAt": "2026-11-30T15:00:00.000Z",
-    "updatedAt": "2026-11-30T15:00:00.000Z",
-    "sources": [
-      "lezhin",
-      "ridi"
-    ],
-    "multiStore": true,
-    "bestRank": 21,
-    "offers": [
-      {
-        "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/lewd_neighbor_15",
-        "title": "음란한 옆집오빠 [개정판]",
-        "rank": 21,
-        "rankList": "realtime:all",
-        "releasedAt": "2026-11-30T15:00:00.000Z",
-        "updatedAt": "2026-11-30T15:00:00.000Z",
-        "price": {
-          "currency": "COIN",
-          "current": 4,
-          "regular": 4,
-          "discountRate": 0,
-          "unit": "episode"
-        },
-        "promo": {
-          "freeEpisodes": 3,
-          "completed": true,
-          "text": "이벤트! 3화 무료 (12/10 목요일 정오까지)"
-        }
-      },
-      {
-        "source": "ridi",
-        "url": "https://ridibooks.com/books/1561019160",
-        "title": "음란한 옆집오빠 [개정판] 1화",
-        "rank": null,
-        "rankList": "lookup",
-        "releasedAt": "2026-11-30T15:00:00.000Z",
-        "updatedAt": "2026-11-30T15:00:00.000Z",
-        "price": {
-          "currency": "KRW",
-          "current": 500,
-          "regular": 500,
-          "discountRate": 0,
-          "unit": "episode",
-          "seriesTotal": {
-            "current": 12500,
-            "regular": 12500,
-            "count": 25
-          },
-          "rentalTotal": {
-            "current": 7200,
-            "regular": 7200
-          }
-        },
-        "promo": {
-          "freeEpisodes": 1,
-          "waitFree": false
-        }
-      }
-    ]
-  },
-  {
-    "key": "상놈",
-    "region": "KR",
-    "title": "상놈 [개정판]",
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011792565432630/images/tall.webp?updated=1794543711827&width=440",
-    "authors": [
-      "레드피치스튜디오",
-      "김단"
-    ],
-    "category": "bl",
-    "releasedAt": "2025-09-28T15:00:00.000Z",
-    "updatedAt": "2026-11-20T15:00:00.000Z",
-    "sources": [
-      "lezhin",
-      "ridi"
-    ],
-    "multiStore": true,
-    "bestRank": 22,
-    "offers": [
-      {
-        "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/lowborn_15",
-        "title": "상놈 [개정판]",
-        "rank": 22,
-        "rankList": "realtime:all",
-        "releasedAt": "2026-11-20T15:00:00.000Z",
-        "updatedAt": "2026-11-20T15:00:00.000Z",
-        "price": {
-          "currency": "COIN",
-          "current": 4,
-          "regular": 4,
-          "discountRate": 0,
-          "unit": "episode"
-        },
-        "promo": {
-          "freeEpisodes": 1,
-          "completed": true,
-          "text": null
-        }
-      },
-      {
-        "source": "ridi",
-        "url": "https://ridibooks.com/books/4883001028",
-        "title": "상놈 [개정판] 1화 - 도련님의 비밀",
-        "rank": null,
-        "rankList": "lookup",
-        "releasedAt": "2025-09-28T15:00:00.000Z",
-        "updatedAt": "2026-02-20T15:00:00.000Z",
-        "price": {
-          "currency": "KRW",
-          "current": 600,
-          "regular": 600,
-          "discountRate": 0,
-          "unit": "episode",
-          "seriesTotal": {
-            "current": 18600,
-            "regular": 18600,
-            "count": 31
-          },
-          "rentalTotal": {
-            "current": 9000,
-            "regular": 9000
-          }
-        },
-        "promo": {
-          "freeEpisodes": 1,
-          "waitFree": false
+          "views": 41519
         }
       }
     ]
@@ -1907,13 +2100,13 @@
       "ridi"
     ],
     "multiStore": true,
-    "bestRank": 22,
+    "bestRank": 21,
     "offers": [
       {
         "source": "lezhin",
         "url": "https://www.lezhin.com/ko/comic/playmate_15",
         "title": "플레이메이트(PLAYMATE) [개정판]",
-        "rank": 22,
+        "rank": 21,
         "rankList": "realtime:new",
         "releasedAt": "2026-11-06T15:00:00.000Z",
         "updatedAt": "2026-11-27T15:00:00.000Z",
@@ -2024,58 +2217,62 @@
           "waitFreeHours": 3,
           "freeEpisodes": 2,
           "allFree": false,
-          "views": 96149
+          "views": 96962
         }
       }
     ]
   },
   {
-    "key": "너에게초콜릿",
+    "key": "계약남편에게서집착남의싹이보인다",
     "region": "KR",
-    "title": "너에게 초콜릿",
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011793087423890/images/tall.webp?updated=1793702794467&width=440",
+    "title": "계약 남편에게서 집착남의 싹이 보인다",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011793250453817/images/tall.webp?updated=1794321201336&width=440",
     "authors": [
-      "나카노 미야코"
+      "길영",
+      "초록이슬",
+      "로랑",
+      "은영경"
     ],
-    "category": "bl",
-    "releasedAt": "2026-11-05T15:00:00.000Z",
-    "updatedAt": "2026-11-08T15:00:00.000Z",
+    "category": "romance",
+    "releasedAt": "2025-04-14T15:00:00.000Z",
+    "updatedAt": "2026-11-18T15:00:00.000Z",
     "sources": [
       "lezhin",
-      "ridi"
+      "ridi",
+      "kakaopage"
     ],
     "multiStore": true,
     "bestRank": 23,
     "offers": [
       {
         "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/kimini_choco",
-        "title": "너에게 초콜릿",
+        "url": "https://www.lezhin.com/ko/comic/contract_husband_ssak",
+        "title": "계약 남편에게서 집착남의 싹이 보인다",
         "rank": 23,
         "rankList": "realtime:new",
-        "releasedAt": "2026-11-08T15:00:00.000Z",
-        "updatedAt": "2026-11-08T15:00:00.000Z",
+        "releasedAt": "2026-11-18T15:00:00.000Z",
+        "updatedAt": "2026-11-18T15:00:00.000Z",
         "price": {
           "currency": "COIN",
-          "current": 4,
-          "regular": 4,
+          "current": 3,
+          "regular": 3,
           "discountRate": 0,
           "unit": "episode"
         },
         "promo": {
-          "freeEpisodes": 1,
-          "completed": false,
+          "freeEpisodes": 3,
+          "completed": true,
           "text": null
         }
       },
       {
         "source": "ridi",
-        "url": "https://ridibooks.com/books/6160003093",
-        "title": "너에게 초콜릿 1화",
+        "url": "https://ridibooks.com/books/5078004267",
+        "title": "계약 남편에게서 집착남의 싹이 보인다 1화",
         "rank": null,
         "rankList": "lookup",
-        "releasedAt": "2026-11-05T15:00:00.000Z",
-        "updatedAt": "2026-11-05T15:00:00.000Z",
+        "releasedAt": "2025-04-14T15:00:00.000Z",
+        "updatedAt": "2025-06-02T15:00:00.000Z",
         "price": {
           "currency": "KRW",
           "current": 500,
@@ -2083,18 +2280,42 @@
           "discountRate": 0,
           "unit": "episode",
           "seriesTotal": {
-            "current": 7500,
-            "regular": 7500,
-            "count": 15
+            "current": 28000,
+            "regular": 28000,
+            "count": 56
           },
           "rentalTotal": {
-            "current": 4200,
-            "regular": 4200
+            "current": 10600,
+            "regular": 10600
           }
         },
         "promo": {
-          "freeEpisodes": 1,
-          "waitFree": false
+          "freeEpisodes": 3,
+          "waitFree": true
+        }
+      },
+      {
+        "source": "kakaopage",
+        "url": "https://page.kakao.com/content/70076217",
+        "title": "계약 남편에게서 집착남의 싹이 보인다",
+        "rank": null,
+        "rankList": "lookup",
+        "releasedAt": null,
+        "updatedAt": "2026-08-13T13:01:03.000Z",
+        "price": {
+          "currency": "TICKET",
+          "current": null,
+          "regular": null,
+          "discountRate": 0,
+          "unit": "episode",
+          "ageGrade": 15
+        },
+        "promo": {
+          "waitFree": false,
+          "waitFreeHours": 24,
+          "freeEpisodes": 3,
+          "allFree": false,
+          "views": 4070
         }
       }
     ]
@@ -2168,7 +2389,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 367863
+          "views": 368114
         }
       }
     ]
@@ -2242,611 +2463,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 1,
           "allFree": false,
-          "views": 4819
-        }
-      }
-    ]
-  },
-  {
-    "key": "배달처누님이너무무섭다",
-    "region": "KR",
-    "title": "배달처 누님이 너무 무섭다",
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011759146622752/images/tall.webp?updated=1768894523980&width=440",
-    "authors": [
-      "요리마 리요",
-      "에이템포코믹스"
-    ],
-    "category": "drama",
-    "releasedAt": "2025-09-09T15:00:00.000Z",
-    "updatedAt": "2026-11-29T15:00:00.000Z",
-    "sources": [
-      "lezhin",
-      "ridi",
-      "kakaopage"
-    ],
-    "multiStore": true,
-    "bestRank": 24,
-    "offers": [
-      {
-        "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/delivery_noona",
-        "title": "배달처 누님이 너무 무섭다",
-        "rank": 24,
-        "rankList": "realtime:all",
-        "releasedAt": "2025-10-12T15:00:00.000Z",
-        "updatedAt": "2026-11-29T15:00:00.000Z",
-        "price": {
-          "currency": "COIN",
-          "current": 6,
-          "regular": 6,
-          "discountRate": 0,
-          "unit": "episode"
-        },
-        "promo": {
-          "freeEpisodes": 1,
-          "completed": false,
-          "text": null
-        }
-      },
-      {
-        "source": "ridi",
-        "url": "https://ridibooks.com/books/2901016263",
-        "title": "배달처 누님이 너무 무섭다 1권",
-        "rank": null,
-        "rankList": "lookup",
-        "releasedAt": "2025-09-09T15:00:00.000Z",
-        "updatedAt": "2026-10-28T15:00:00.000Z",
-        "price": {
-          "currency": "KRW",
-          "current": 4000,
-          "regular": 4000,
-          "discountRate": 0,
-          "unit": "volume",
-          "seriesTotal": {
-            "current": 16000,
-            "regular": 16000,
-            "count": 4
-          },
-          "rentalTotal": {
-            "current": 8000,
-            "regular": 8000
-          }
-        },
-        "promo": null
-      },
-      {
-        "source": "kakaopage",
-        "url": "https://page.kakao.com/content/69279006",
-        "title": "배달처 누님이 너무 무섭다",
-        "rank": null,
-        "rankList": "lookup",
-        "releasedAt": null,
-        "updatedAt": "2026-06-08T01:01:03.000Z",
-        "price": {
-          "currency": "TICKET",
-          "current": null,
-          "regular": null,
-          "discountRate": 0,
-          "unit": "episode",
-          "ageGrade": 15
-        },
-        "promo": {
-          "waitFree": false,
-          "waitFreeHours": 24,
-          "freeEpisodes": 1,
-          "allFree": false,
-          "views": 14024
-        }
-      }
-    ]
-  },
-  {
-    "key": "주제를모르는신데렐라",
-    "region": "KR",
-    "title": "주제를 모르는 신데렐라",
-    "cover": "https://img.ridicdn.net/cover/845058536/large#1",
-    "authors": [
-      "오노"
-    ],
-    "category": "해외 순정 / 만화 e북",
-    "releasedAt": "2026-11-04T15:00:00.000Z",
-    "updatedAt": "2026-11-04T15:01:03.000Z",
-    "sources": [
-      "ridi",
-      "kakaopage"
-    ],
-    "multiStore": true,
-    "bestRank": 25,
-    "offers": [
-      {
-        "source": "ridi",
-        "url": "https://ridibooks.com/books/845058535",
-        "title": "주제를 모르는 신데렐라 1권",
-        "rank": 25,
-        "rankList": "comic:monthly",
-        "releasedAt": "2026-11-04T15:00:00.000Z",
-        "updatedAt": "2026-11-04T15:00:00.000Z",
-        "price": {
-          "currency": "KRW",
-          "current": 3600,
-          "regular": 4000,
-          "discountRate": 10,
-          "unit": "volume",
-          "seriesTotal": {
-            "current": 7200,
-            "regular": 8000,
-            "count": 2
-          },
-          "rentalTotal": null
-        },
-        "promo": null
-      },
-      {
-        "source": "kakaopage",
-        "url": "https://page.kakao.com/content/71236755",
-        "title": "주제를 모르는 신데렐라",
-        "rank": null,
-        "rankList": "lookup",
-        "releasedAt": null,
-        "updatedAt": "2026-11-04T15:01:03.000Z",
-        "price": {
-          "currency": "TICKET",
-          "current": null,
-          "regular": null,
-          "discountRate": 0,
-          "unit": "episode",
-          "ageGrade": 0
-        },
-        "promo": {
-          "waitFree": false,
-          "waitFreeHours": 24,
-          "freeEpisodes": 1,
-          "allFree": false,
-          "views": 565
-        }
-      }
-    ]
-  },
-  {
-    "key": "계약남편에게서집착남의싹이보인다",
-    "region": "KR",
-    "title": "계약 남편에게서 집착남의 싹이 보인다",
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011793250453817/images/tall.webp?updated=1794321201336&width=440",
-    "authors": [
-      "길영",
-      "초록이슬",
-      "로랑",
-      "은영경"
-    ],
-    "category": "romance",
-    "releasedAt": "2025-04-14T15:00:00.000Z",
-    "updatedAt": "2026-11-18T15:00:00.000Z",
-    "sources": [
-      "lezhin",
-      "ridi",
-      "kakaopage"
-    ],
-    "multiStore": true,
-    "bestRank": 25,
-    "offers": [
-      {
-        "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/contract_husband_ssak",
-        "title": "계약 남편에게서 집착남의 싹이 보인다",
-        "rank": 25,
-        "rankList": "realtime:new",
-        "releasedAt": "2026-11-18T15:00:00.000Z",
-        "updatedAt": "2026-11-18T15:00:00.000Z",
-        "price": {
-          "currency": "COIN",
-          "current": 3,
-          "regular": 3,
-          "discountRate": 0,
-          "unit": "episode"
-        },
-        "promo": {
-          "freeEpisodes": 3,
-          "completed": true,
-          "text": null
-        }
-      },
-      {
-        "source": "ridi",
-        "url": "https://ridibooks.com/books/5078004267",
-        "title": "계약 남편에게서 집착남의 싹이 보인다 1화",
-        "rank": null,
-        "rankList": "lookup",
-        "releasedAt": "2025-04-14T15:00:00.000Z",
-        "updatedAt": "2025-06-02T15:00:00.000Z",
-        "price": {
-          "currency": "KRW",
-          "current": 500,
-          "regular": 500,
-          "discountRate": 0,
-          "unit": "episode",
-          "seriesTotal": {
-            "current": 28000,
-            "regular": 28000,
-            "count": 56
-          },
-          "rentalTotal": {
-            "current": 10600,
-            "regular": 10600
-          }
-        },
-        "promo": {
-          "freeEpisodes": 3,
-          "waitFree": true
-        }
-      },
-      {
-        "source": "kakaopage",
-        "url": "https://page.kakao.com/content/70076217",
-        "title": "계약 남편에게서 집착남의 싹이 보인다",
-        "rank": null,
-        "rankList": "lookup",
-        "releasedAt": null,
-        "updatedAt": "2026-08-13T13:01:03.000Z",
-        "price": {
-          "currency": "TICKET",
-          "current": null,
-          "regular": null,
-          "discountRate": 0,
-          "unit": "episode",
-          "ageGrade": 15
-        },
-        "promo": {
-          "waitFree": false,
-          "waitFreeHours": 24,
-          "freeEpisodes": 3,
-          "allFree": false,
-          "views": 4069
-        }
-      }
-    ]
-  },
-  {
-    "key": "두근두근공략기",
-    "region": "KR",
-    "title": "두근두근 공략기",
-    "cover": "https://img.ridicdn.net/cover/505096916/large#1",
-    "authors": [
-      "퓨키"
-    ],
-    "category": "로판 / 웹툰",
-    "releasedAt": "2025-07-31T15:00:00.000Z",
-    "updatedAt": "2026-11-16T15:00:00.000Z",
-    "sources": [
-      "ridi",
-      "kakaopage"
-    ],
-    "multiStore": true,
-    "bestRank": 26,
-    "offers": [
-      {
-        "source": "ridi",
-        "url": "https://ridibooks.com/books/505096916",
-        "title": "두근두근 공략기 1화",
-        "rank": 26,
-        "rankList": "webtoon:monthly",
-        "releasedAt": "2025-07-31T15:00:00.000Z",
-        "updatedAt": "2026-11-16T15:00:00.000Z",
-        "price": {
-          "currency": "KRW",
-          "current": 500,
-          "regular": 500,
-          "discountRate": 0,
-          "unit": "episode",
-          "seriesTotal": {
-            "current": 77500,
-            "regular": 77500,
-            "count": 156
-          },
-          "rentalTotal": {
-            "current": 40500,
-            "regular": 40500
-          }
-        },
-        "promo": {
-          "freeEpisodes": 21,
-          "text": null
-        }
-      },
-      {
-        "source": "kakaopage",
-        "url": "https://page.kakao.com/content/67329072",
-        "title": "두근두근 공략기",
-        "rank": null,
-        "rankList": "lookup",
-        "releasedAt": null,
-        "updatedAt": "2026-11-16T13:01:03.000Z",
-        "price": {
-          "currency": "TICKET",
-          "current": null,
-          "regular": null,
-          "discountRate": 0,
-          "unit": "episode",
-          "ageGrade": 0
-        },
-        "promo": {
-          "waitFree": true,
-          "waitFreeHours": 24,
-          "freeEpisodes": 21,
-          "allFree": false,
-          "views": 1059763
-        }
-      }
-    ]
-  },
-  {
-    "key": "그는모든것을알고있다",
-    "region": "KR",
-    "title": "그는 모든 것을 알고 있다",
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011791345344768/images/tall.webp?updated=1793884044773&width=440",
-    "authors": [
-      "쿠바"
-    ],
-    "category": "bl",
-    "releasedAt": "2026-09-15T15:00:00.000Z",
-    "updatedAt": "2026-11-10T15:00:00.000Z",
-    "sources": [
-      "lezhin",
-      "ridi"
-    ],
-    "multiStore": true,
-    "bestRank": 26,
-    "offers": [
-      {
-        "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/he_know_all_1",
-        "title": "그는 모든 것을 알고 있다",
-        "rank": 26,
-        "rankList": "realtime:new",
-        "releasedAt": "2026-11-10T15:00:00.000Z",
-        "updatedAt": "2026-11-10T15:00:00.000Z",
-        "price": {
-          "currency": "COIN",
-          "current": 6,
-          "regular": 6,
-          "discountRate": 0,
-          "unit": "episode"
-        },
-        "promo": {
-          "freeEpisodes": 1,
-          "completed": true,
-          "text": null
-        }
-      },
-      {
-        "source": "ridi",
-        "url": "https://ridibooks.com/books/4948002209",
-        "title": "그는 모든 것을 알고 있다",
-        "rank": null,
-        "rankList": "lookup",
-        "releasedAt": "2026-09-15T15:00:00.000Z",
-        "updatedAt": "2026-09-15T15:00:00.000Z",
-        "price": {
-          "currency": "KRW",
-          "current": 4500,
-          "regular": 4500,
-          "discountRate": 0,
-          "unit": "volume",
-          "seriesTotal": null,
-          "rentalTotal": null
-        },
-        "promo": null
-      }
-    ]
-  },
-  {
-    "key": "역살",
-    "region": "KR",
-    "title": "역살 [개정판][연재]",
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011758600588694/images/tall.webp?updated=1761122295280&width=440",
-    "authors": [
-      "킨고",
-      "당밀"
-    ],
-    "category": "bl",
-    "releasedAt": "2025-09-17T15:00:00.000Z",
-    "updatedAt": "2026-05-06T15:00:00.000Z",
-    "sources": [
-      "lezhin",
-      "ridi"
-    ],
-    "multiStore": true,
-    "bestRank": 27,
-    "offers": [
-      {
-        "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/yeoksal_15",
-        "title": "역살 [개정판][연재]",
-        "rank": 27,
-        "rankList": "realtime:all",
-        "releasedAt": "2025-10-22T15:00:00.000Z",
-        "updatedAt": "2026-05-06T15:00:00.000Z",
-        "price": {
-          "currency": "COIN",
-          "current": 3,
-          "regular": 3,
-          "discountRate": 0,
-          "unit": "episode"
-        },
-        "promo": {
-          "freeEpisodes": 2,
-          "completed": false,
-          "text": null
-        }
-      },
-      {
-        "source": "ridi",
-        "url": "https://ridibooks.com/books/5103000358",
-        "title": "역살 [개정판] 1화",
-        "rank": null,
-        "rankList": "lookup",
-        "releasedAt": "2025-09-17T15:00:00.000Z",
-        "updatedAt": "2026-05-06T15:00:00.000Z",
-        "price": {
-          "currency": "KRW",
-          "current": 500,
-          "regular": 500,
-          "discountRate": 0,
-          "unit": "episode",
-          "seriesTotal": {
-            "current": 19000,
-            "regular": 19000,
-            "count": 38
-          },
-          "rentalTotal": {
-            "current": 10800,
-            "regular": 10800
-          }
-        },
-        "promo": {
-          "freeEpisodes": 2,
-          "waitFree": false
-        }
-      }
-    ]
-  },
-  {
-    "key": "독연의신부",
-    "region": "KR",
-    "title": "독연의 신부",
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011794835999519/images/tall.webp?updated=1795070968532&width=440",
-    "authors": [
-      "후지모토 로쿠"
-    ],
-    "category": "romance",
-    "releasedAt": "2026-09-10T15:00:00.000Z",
-    "updatedAt": "2026-11-24T15:00:00.000Z",
-    "sources": [
-      "lezhin",
-      "ridi"
-    ],
-    "multiStore": true,
-    "bestRank": 29,
-    "offers": [
-      {
-        "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/poison_bride",
-        "title": "독연의 신부",
-        "rank": 29,
-        "rankList": "realtime:new",
-        "releasedAt": "2026-11-24T15:00:00.000Z",
-        "updatedAt": "2026-11-24T15:00:00.000Z",
-        "price": {
-          "currency": "COIN",
-          "current": 2,
-          "regular": 2,
-          "discountRate": 0,
-          "unit": "episode"
-        },
-        "promo": {
-          "freeEpisodes": 1,
-          "completed": false,
-          "text": "[3 → 2코인] 파격할인 이벤트! (12/2 수요일 정오까지)"
-        }
-      },
-      {
-        "source": "ridi",
-        "url": "https://ridibooks.com/books/840081332",
-        "title": "독연의 신부 1화",
-        "rank": null,
-        "rankList": "lookup",
-        "releasedAt": "2026-09-10T15:00:00.000Z",
-        "updatedAt": "2026-09-10T15:00:00.000Z",
-        "price": {
-          "currency": "KRW",
-          "current": 400,
-          "regular": 400,
-          "discountRate": 0,
-          "unit": "episode",
-          "seriesTotal": {
-            "current": 4000,
-            "regular": 4000,
-            "count": 10
-          },
-          "rentalTotal": {
-            "current": 1800,
-            "regular": 1800
-          }
-        },
-        "promo": {
-          "freeEpisodes": 1,
-          "waitFree": false
-        }
-      }
-    ]
-  },
-  {
-    "key": "날버린황제의집착은거절합니다",
-    "region": "KR",
-    "title": "날 버린 황제의 집착은 거절합니다",
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011793165833805/images/tall.webp?updated=1794321203714&width=440",
-    "authors": [
-      "다지",
-      "연못",
-      "푸뿌"
-    ],
-    "category": "romance",
-    "releasedAt": "2024-06-13T15:00:00.000Z",
-    "updatedAt": "2026-11-18T15:00:00.000Z",
-    "sources": [
-      "lezhin",
-      "ridi"
-    ],
-    "multiStore": true,
-    "bestRank": 30,
-    "offers": [
-      {
-        "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/emperor_obsession",
-        "title": "날 버린 황제의 집착은 거절합니다",
-        "rank": 30,
-        "rankList": "realtime:new",
-        "releasedAt": "2026-11-18T15:00:00.000Z",
-        "updatedAt": "2026-11-18T15:00:00.000Z",
-        "price": {
-          "currency": "COIN",
-          "current": 3,
-          "regular": 3,
-          "discountRate": 0,
-          "unit": "episode"
-        },
-        "promo": {
-          "freeEpisodes": 3,
-          "completed": true,
-          "text": null
-        }
-      },
-      {
-        "source": "ridi",
-        "url": "https://ridibooks.com/books/5078002742",
-        "title": "날 버린 황제의 집착은 거절합니다 1화",
-        "rank": null,
-        "rankList": "lookup",
-        "releasedAt": "2024-06-13T15:00:00.000Z",
-        "updatedAt": "2025-03-14T15:00:00.000Z",
-        "price": {
-          "currency": "KRW",
-          "current": 500,
-          "regular": 500,
-          "discountRate": 0,
-          "unit": "episode",
-          "seriesTotal": {
-            "current": 34000,
-            "regular": 34000,
-            "count": 68
-          },
-          "rentalTotal": {
-            "current": 19500,
-            "regular": 19500
-          }
-        },
-        "promo": {
-          "freeEpisodes": 3,
-          "waitFree": true
+          "views": 4823
         }
       }
     ]
@@ -2870,13 +2487,13 @@
       "ridi"
     ],
     "multiStore": true,
-    "bestRank": 31,
+    "bestRank": 25,
     "offers": [
       {
         "source": "lezhin",
         "url": "https://www.lezhin.com/ko/comic/buddy_guide_15",
         "title": "남사친 탐구생활 [개정판][연재]",
-        "rank": 31,
+        "rank": 25,
         "rankList": "realtime:all",
         "releasedAt": "2026-11-30T15:00:00.000Z",
         "updatedAt": "2026-11-30T15:00:00.000Z",
@@ -2925,250 +2542,35 @@
     ]
   },
   {
-    "key": "수영은음파음파",
+    "key": "그는모든것을알고있다",
     "region": "KR",
-    "title": "수영은 음파음파",
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011792045188710/images/tall.webp?updated=1794320921720&width=440",
+    "title": "그는 모든 것을 알고 있다",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011791345344768/images/tall.webp?updated=1793884044773&width=440",
     "authors": [
-      "씨유숨"
-    ],
-    "category": "drama",
-    "releasedAt": "2024-05-27T15:00:00.000Z",
-    "updatedAt": "2026-11-18T15:00:00.000Z",
-    "sources": [
-      "lezhin",
-      "ridi"
-    ],
-    "multiStore": true,
-    "bestRank": 31,
-    "offers": [
-      {
-        "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/eumpa_eumpa",
-        "title": "수영은 음파음파",
-        "rank": 31,
-        "rankList": "realtime:new",
-        "releasedAt": "2026-11-18T15:00:00.000Z",
-        "updatedAt": "2026-11-18T15:00:00.000Z",
-        "price": {
-          "currency": "COIN",
-          "current": 2,
-          "regular": 2,
-          "discountRate": 0,
-          "unit": "episode"
-        },
-        "promo": {
-          "freeEpisodes": 5,
-          "completed": true,
-          "text": null
-        }
-      },
-      {
-        "source": "ridi",
-        "url": "https://ridibooks.com/books/3498024462",
-        "title": "수영은 음파음파 1화",
-        "rank": null,
-        "rankList": "lookup",
-        "releasedAt": "2024-05-27T15:00:00.000Z",
-        "updatedAt": "2024-05-27T15:00:00.000Z",
-        "price": {
-          "currency": "KRW",
-          "current": 300,
-          "regular": 300,
-          "discountRate": 0,
-          "unit": "episode",
-          "seriesTotal": {
-            "current": 11700,
-            "regular": 11700,
-            "count": 40
-          },
-          "rentalTotal": {
-            "current": 3500,
-            "regular": 3500
-          }
-        },
-        "promo": {
-          "freeEpisodes": 5,
-          "waitFree": true
-        }
-      }
-    ]
-  },
-  {
-    "key": "용의꼬리를문생쥐",
-    "region": "KR",
-    "title": "용의 꼬리를 문 생쥐",
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011768294119376/images/tall.webp?updated=1789364650940&width=440",
-    "authors": [
-      "SAKI",
-      "Yoshikichi",
-      "Masumi",
-      "303행성"
-    ],
-    "category": "romance",
-    "releasedAt": "2026-01-23T15:00:00.000Z",
-    "updatedAt": "2026-09-07T15:00:00.000Z",
-    "sources": [
-      "lezhin",
-      "ridi"
-    ],
-    "multiStore": true,
-    "bestRank": 32,
-    "offers": [
-      {
-        "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/bite_dragon_tail",
-        "title": "용의 꼬리를 문 생쥐",
-        "rank": 32,
-        "rankList": "realtime:all",
-        "releasedAt": "2026-01-23T15:00:00.000Z",
-        "updatedAt": "2026-09-07T15:00:00.000Z",
-        "price": {
-          "currency": "COIN",
-          "current": 4,
-          "regular": 4,
-          "discountRate": 0,
-          "unit": "episode"
-        },
-        "promo": {
-          "freeEpisodes": 3,
-          "completed": true,
-          "text": null
-        }
-      },
-      {
-        "source": "ridi",
-        "url": "https://ridibooks.com/books/4403014886",
-        "title": "용의 꼬리를 문 생쥐 1화",
-        "rank": null,
-        "rankList": "lookup",
-        "releasedAt": "2026-06-08T15:00:00.000Z",
-        "updatedAt": "2026-09-07T15:00:00.000Z",
-        "price": {
-          "currency": "KRW",
-          "current": 500,
-          "regular": 500,
-          "discountRate": 0,
-          "unit": "episode",
-          "seriesTotal": {
-            "current": 60000,
-            "regular": 60000,
-            "count": 120
-          },
-          "rentalTotal": {
-            "current": 23400,
-            "regular": 23400
-          }
-        },
-        "promo": {
-          "freeEpisodes": 3,
-          "waitFree": true
-        }
-      }
-    ]
-  },
-  {
-    "key": "엑스프렌드",
-    "region": "KR",
-    "title": "엑스 프렌드 [개정판]",
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011792477351190/images/tall.webp?updated=1793877234889&width=440",
-    "authors": [
-      "따따이",
-      "볘르",
-      "아스테리아"
-    ],
-    "category": "romance",
-    "releasedAt": "2026-11-09T15:00:00.000Z",
-    "updatedAt": "2026-11-09T15:00:00.000Z",
-    "sources": [
-      "lezhin",
-      "ridi"
-    ],
-    "multiStore": true,
-    "bestRank": 32,
-    "offers": [
-      {
-        "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/x_friend_15",
-        "title": "엑스 프렌드 [개정판]",
-        "rank": 32,
-        "rankList": "realtime:new",
-        "releasedAt": "2026-11-09T15:00:00.000Z",
-        "updatedAt": "2026-11-09T15:00:00.000Z",
-        "price": {
-          "currency": "COIN",
-          "current": 3,
-          "regular": 3,
-          "discountRate": 0,
-          "unit": "episode"
-        },
-        "promo": {
-          "freeEpisodes": 2,
-          "completed": true,
-          "text": null
-        }
-      },
-      {
-        "source": "ridi",
-        "url": "https://ridibooks.com/books/4343003846",
-        "title": "엑스 프렌드 [개정판] 프롤로그",
-        "rank": null,
-        "rankList": "lookup",
-        "releasedAt": "2026-11-09T15:00:00.000Z",
-        "updatedAt": "2026-11-09T15:00:00.000Z",
-        "price": {
-          "currency": "KRW",
-          "current": 0,
-          "regular": 0,
-          "discountRate": 0,
-          "unit": "episode",
-          "seriesTotal": {
-            "current": 4500,
-            "regular": 4500,
-            "count": 10
-          },
-          "rentalTotal": {
-            "current": 2400,
-            "regular": 2400
-          }
-        },
-        "promo": {
-          "freeEpisodes": 2,
-          "waitFree": false
-        }
-      }
-    ]
-  },
-  {
-    "key": "친구이상달링",
-    "region": "KR",
-    "title": "친구 이상 달링 [단행본]",
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011793086724913/images/tall.webp?updated=1793702710959&width=440",
-    "authors": [
-      "카사하라 스라무"
+      "쿠바"
     ],
     "category": "bl",
-    "releasedAt": "2026-11-05T15:00:00.000Z",
-    "updatedAt": "2026-11-08T15:00:00.000Z",
+    "releasedAt": "2026-09-15T15:00:00.000Z",
+    "updatedAt": "2026-11-10T15:00:00.000Z",
     "sources": [
       "lezhin",
       "ridi"
     ],
     "multiStore": true,
-    "bestRank": 33,
+    "bestRank": 25,
     "offers": [
       {
         "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/more_than_friends_darling",
-        "title": "친구 이상 달링 [단행본]",
-        "rank": 33,
+        "url": "https://www.lezhin.com/ko/comic/he_know_all_1",
+        "title": "그는 모든 것을 알고 있다",
+        "rank": 25,
         "rankList": "realtime:new",
-        "releasedAt": "2026-11-08T15:00:00.000Z",
-        "updatedAt": "2026-11-08T15:00:00.000Z",
+        "releasedAt": "2026-11-10T15:00:00.000Z",
+        "updatedAt": "2026-11-10T15:00:00.000Z",
         "price": {
           "currency": "COIN",
-          "current": 16,
-          "regular": 16,
+          "current": 6,
+          "regular": 6,
           "discountRate": 0,
           "unit": "episode"
         },
@@ -3180,16 +2582,16 @@
       },
       {
         "source": "ridi",
-        "url": "https://ridibooks.com/books/6160003092",
-        "title": "친구 이상 달링",
+        "url": "https://ridibooks.com/books/4948002209",
+        "title": "그는 모든 것을 알고 있다",
         "rank": null,
         "rankList": "lookup",
-        "releasedAt": "2026-11-05T15:00:00.000Z",
-        "updatedAt": "2026-11-05T15:00:00.000Z",
+        "releasedAt": "2026-09-15T15:00:00.000Z",
+        "updatedAt": "2026-09-15T15:00:00.000Z",
         "price": {
           "currency": "KRW",
-          "current": 2400,
-          "regular": 2400,
+          "current": 4500,
+          "regular": 4500,
           "discountRate": 0,
           "unit": "volume",
           "seriesTotal": null,
@@ -3200,144 +2602,209 @@
     ]
   },
   {
-    "key": "몸캠bj의이중생활",
+    "key": "배달처누님이너무무섭다",
     "region": "KR",
-    "title": "몸캠 BJ의 이중생활 [연재]",
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011776929129080/images/tall.webp?updated=1778237268630&width=440",
+    "title": "배달처 누님이 너무 무섭다",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011759146622752/images/tall.webp?updated=1768894523980&width=440",
     "authors": [
-      "Lasso",
-      "스튜디오계동",
-      "스튜디오 계동"
+      "요리마 리요",
+      "에이템포코믹스"
     ],
-    "category": "bl",
-    "releasedAt": "2026-05-08T15:00:00.000Z",
+    "category": "drama",
+    "releasedAt": "2025-09-09T15:00:00.000Z",
     "updatedAt": "2026-11-29T15:00:00.000Z",
     "sources": [
       "lezhin",
       "ridi"
     ],
     "multiStore": true,
-    "bestRank": 36,
+    "bestRank": 26,
     "offers": [
       {
         "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/momcam_bj",
-        "title": "몸캠 BJ의 이중생활 [연재]",
-        "rank": 36,
+        "url": "https://www.lezhin.com/ko/comic/delivery_noona",
+        "title": "배달처 누님이 너무 무섭다",
+        "rank": 26,
         "rankList": "realtime:all",
-        "releasedAt": "2026-05-08T15:00:00.000Z",
+        "releasedAt": "2025-10-12T15:00:00.000Z",
         "updatedAt": "2026-11-29T15:00:00.000Z",
         "price": {
           "currency": "COIN",
-          "current": 2,
-          "regular": 2,
+          "current": 6,
+          "regular": 6,
           "discountRate": 0,
           "unit": "episode"
         },
         "promo": {
-          "freeEpisodes": 3,
+          "freeEpisodes": 1,
           "completed": false,
           "text": null
         }
       },
       {
         "source": "ridi",
-        "url": "https://ridibooks.com/books/3000016990",
-        "title": "몸캠 BJ의 이중생활 1화",
+        "url": "https://ridibooks.com/books/2901016263",
+        "title": "배달처 누님이 너무 무섭다 1권",
         "rank": null,
         "rankList": "lookup",
-        "releasedAt": "2026-06-08T15:00:00.000Z",
-        "updatedAt": "2026-11-29T15:00:00.000Z",
+        "releasedAt": "2025-09-09T15:00:00.000Z",
+        "updatedAt": "2026-10-28T15:00:00.000Z",
         "price": {
           "currency": "KRW",
-          "current": 400,
-          "regular": 400,
+          "current": 4000,
+          "regular": 4000,
           "discountRate": 0,
-          "unit": "episode",
+          "unit": "volume",
           "seriesTotal": {
-            "current": 16400,
-            "regular": 16400,
-            "count": 41
+            "current": 16000,
+            "regular": 16000,
+            "count": 4
           },
           "rentalTotal": {
-            "current": 7600,
-            "regular": 7600
+            "current": 8000,
+            "regular": 8000
           }
         },
-        "promo": {
-          "freeEpisodes": 3,
-          "waitFree": true
-        }
+        "promo": null
       }
     ]
   },
   {
-    "key": "너랑하는나쁜짓",
+    "key": "아싸고등학생인저라도모험자가되면인싸가될수있습니까",
     "region": "KR",
-    "title": "너랑 하는 나쁜 짓 [개정판]",
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011766040357966/images/tall.webp?updated=1772689805295&width=440",
+    "title": "아싸 고등학생인 저라도 모험자가 되면 인싸가 될 수 있습니까?",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011784528606963/images/tall.webp?updated=1784531582999&width=440",
     "authors": [
-      "효무라",
-      "방울",
-      "가현"
+      "사기야마 렌",
+      "hai",
+      "햣킨",
+      "마나부"
     ],
-    "category": "romance",
-    "releasedAt": "2025-12-28T15:00:00.000Z",
-    "updatedAt": "2026-02-26T15:00:00.000Z",
+    "category": "school",
+    "releasedAt": "2026-02-23T15:00:00.000Z",
+    "updatedAt": "2026-07-20T15:00:00.000Z",
     "sources": [
       "lezhin",
       "ridi"
     ],
     "multiStore": true,
-    "bestRank": 39,
+    "bestRank": 27,
     "offers": [
       {
         "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/bad_thing_with_u_all",
-        "title": "너랑 하는 나쁜 짓 [개정판]",
-        "rank": 39,
+        "url": "https://www.lezhin.com/ko/comic/insider_adventurer",
+        "title": "아싸 고등학생인 저라도 모험자가 되면 인싸가 될 수 있습니까?",
+        "rank": 27,
         "rankList": "realtime:all",
-        "releasedAt": "2025-12-28T15:00:00.000Z",
-        "updatedAt": "2026-02-26T15:00:00.000Z",
+        "releasedAt": "2026-07-20T15:00:00.000Z",
+        "updatedAt": "2026-07-20T15:00:00.000Z",
         "price": {
           "currency": "COIN",
-          "current": 3,
-          "regular": 3,
+          "current": 4,
+          "regular": 4,
           "discountRate": 0,
           "unit": "episode"
         },
         "promo": {
-          "freeEpisodes": 1,
-          "completed": true,
+          "freeEpisodes": 2,
+          "completed": false,
           "text": null
         }
       },
       {
         "source": "ridi",
-        "url": "https://ridibooks.com/books/4343003323",
-        "title": "너랑 하는 나쁜 짓 [개정판] 1화",
+        "url": "https://ridibooks.com/books/6052002300",
+        "title": "아싸 고등학생인 저라도 모험자가 되면 인싸가 될 수 있습니까? 1권",
         "rank": null,
         "rankList": "lookup",
-        "releasedAt": "2026-01-29T15:00:00.000Z",
-        "updatedAt": "2026-02-26T15:00:00.000Z",
+        "releasedAt": "2026-02-23T15:00:00.000Z",
+        "updatedAt": "2026-03-08T15:00:00.000Z",
         "price": {
           "currency": "KRW",
-          "current": 500,
-          "regular": 500,
+          "current": 3500,
+          "regular": 3500,
+          "discountRate": 0,
+          "unit": "volume",
+          "seriesTotal": {
+            "current": 17500,
+            "regular": 17500,
+            "count": 5
+          },
+          "rentalTotal": {
+            "current": 9000,
+            "regular": 9000
+          }
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
+    "key": "영원한계약",
+    "region": "KR",
+    "title": "영원한 계약 [연재]",
+    "cover": "https://ccdn.lezhin.com/v2/comics/5321419002281984/images/tall.webp?updated=1794897801403&width=440",
+    "authors": [
+      "해진",
+      "앤드비"
+    ],
+    "category": "bl",
+    "releasedAt": "2021-11-30T15:00:00.000Z",
+    "updatedAt": "2026-11-24T15:00:00.000Z",
+    "sources": [
+      "lezhin",
+      "ridi"
+    ],
+    "multiStore": true,
+    "bestRank": 38,
+    "offers": [
+      {
+        "source": "lezhin",
+        "url": "https://www.lezhin.com/ko/comic/eternal_contract",
+        "title": "영원한 계약 [연재]",
+        "rank": 38,
+        "rankList": "realtime:all",
+        "releasedAt": "2021-11-30T15:00:00.000Z",
+        "updatedAt": "2026-11-24T15:00:00.000Z",
+        "price": {
+          "currency": "COIN",
+          "current": 5,
+          "regular": 5,
+          "discountRate": 0,
+          "unit": "episode"
+        },
+        "promo": {
+          "freeEpisodes": 4,
+          "completed": false,
+          "text": null
+        }
+      },
+      {
+        "source": "ridi",
+        "url": "https://ridibooks.com/books/505055033",
+        "title": "영원한 계약 프롤로그",
+        "rank": null,
+        "rankList": "lookup",
+        "releasedAt": "2021-11-30T15:00:00.000Z",
+        "updatedAt": "2026-11-24T15:00:00.000Z",
+        "price": {
+          "currency": "KRW",
+          "current": 600,
+          "regular": 600,
           "discountRate": 0,
           "unit": "episode",
           "seriesTotal": {
-            "current": 9500,
-            "regular": 9500,
-            "count": 19
+            "current": 84600,
+            "regular": 84600,
+            "count": 141
           },
           "rentalTotal": {
-            "current": 5400,
-            "regular": 5400
+            "current": 41100,
+            "regular": 41100
           }
         },
         "promo": {
-          "freeEpisodes": 1,
+          "freeEpisodes": 4,
           "waitFree": false
         }
       }
@@ -3432,47 +2899,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 62,
           "allFree": false,
-          "views": 227379900
-        }
-      }
-    ]
-  },
-  {
-    "key": "히어로즈플랜비",
-    "region": "KR",
-    "title": "히어로즈 플랜비",
-    "cover": "https://ccdn.lezhin.com/v2/comics/312/images/tall.webp?updated=1785903931460&width=440",
-    "authors": [
-      "인디고"
-    ],
-    "category": "action",
-    "releasedAt": "2014-11-05T15:00:00.000Z",
-    "updatedAt": "2026-02-12T15:00:00.000Z",
-    "sources": [
-      "lezhin"
-    ],
-    "multiStore": false,
-    "bestRank": 1,
-    "offers": [
-      {
-        "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/planb",
-        "title": "히어로즈 플랜비",
-        "rank": 1,
-        "rankList": "realtime:all",
-        "releasedAt": "2014-11-05T15:00:00.000Z",
-        "updatedAt": "2026-02-12T15:00:00.000Z",
-        "price": {
-          "currency": "COIN",
-          "current": 2,
-          "regular": 2,
-          "discountRate": 0,
-          "unit": "episode"
-        },
-        "promo": {
-          "freeEpisodes": 10,
-          "completed": true,
-          "text": null
+          "views": 227453466
         }
       }
     ]
@@ -3567,7 +2994,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 2600082
+          "views": 2606779
         }
       }
     ]
@@ -3701,49 +3128,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 4,
           "allFree": false,
-          "views": 32170709
-        }
-      }
-    ]
-  },
-  {
-    "key": "오류탐구영역",
-    "region": "KR",
-    "title": "오류탐구영역",
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011737621132804/images/tall.webp?updated=1796027619921&width=440",
-    "authors": [
-      "사자",
-      "진월",
-      "망고곰"
-    ],
-    "category": "bl",
-    "releasedAt": "2025-02-06T15:00:00.000Z",
-    "updatedAt": "2026-11-26T15:00:00.000Z",
-    "sources": [
-      "lezhin"
-    ],
-    "multiStore": false,
-    "bestRank": 3,
-    "offers": [
-      {
-        "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/error_zone",
-        "title": "오류탐구영역",
-        "rank": 3,
-        "rankList": "realtime:all",
-        "releasedAt": "2025-02-06T15:00:00.000Z",
-        "updatedAt": "2026-11-26T15:00:00.000Z",
-        "price": {
-          "currency": "COIN",
-          "current": 3,
-          "regular": 3,
-          "discountRate": 0,
-          "unit": "episode"
-        },
-        "promo": {
-          "freeEpisodes": 1,
-          "completed": false,
-          "text": null
+          "views": 32187636
         }
       }
     ]
@@ -3838,7 +3223,7 @@
           "waitFreeHours": 3,
           "freeEpisodes": 4,
           "allFree": false,
-          "views": 114530905
+          "views": 114587206
         }
       }
     ]
@@ -3974,7 +3359,47 @@
           "waitFreeHours": 24,
           "freeEpisodes": 4,
           "allFree": false,
-          "views": 303173488
+          "views": 303205874
+        }
+      }
+    ]
+  },
+  {
+    "key": "금요정의금요극장",
+    "region": "KR",
+    "title": "금요정의 금요극장",
+    "cover": "https://ccdn.lezhin.com/v2/comics/5376382661361664/images/tall.webp?updated=1791875168979&width=440",
+    "authors": [
+      "금요정"
+    ],
+    "category": "gag",
+    "releasedAt": "2022-06-09T15:00:00.000Z",
+    "updatedAt": "2026-03-19T15:00:00.000Z",
+    "sources": [
+      "lezhin"
+    ],
+    "multiStore": false,
+    "bestRank": 5,
+    "offers": [
+      {
+        "source": "lezhin",
+        "url": "https://www.lezhin.com/ko/comic/goldpixinema",
+        "title": "금요정의 금요극장",
+        "rank": 5,
+        "rankList": "realtime:all",
+        "releasedAt": "2022-06-09T15:00:00.000Z",
+        "updatedAt": "2026-03-19T15:00:00.000Z",
+        "price": {
+          "currency": "COIN",
+          "current": 2,
+          "regular": 2,
+          "discountRate": 0,
+          "unit": "episode"
+        },
+        "promo": {
+          "freeEpisodes": 53,
+          "completed": true,
+          "text": null
         }
       }
     ]
@@ -4106,6 +3531,47 @@
           "freeEpisodes": 21,
           "completed": true,
           "text": null
+        }
+      }
+    ]
+  },
+  {
+    "key": "대리만족",
+    "region": "KR",
+    "title": "대리 만족 [개정판]",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011793261084489/images/tall.webp?updated=1795052163508&width=440",
+    "authors": [
+      "레드피치스튜디오",
+      "오대리"
+    ],
+    "category": "romance",
+    "releasedAt": "2026-11-21T15:00:00.000Z",
+    "updatedAt": "2026-11-21T15:00:00.000Z",
+    "sources": [
+      "lezhin"
+    ],
+    "multiStore": false,
+    "bestRank": 6,
+    "offers": [
+      {
+        "source": "lezhin",
+        "url": "https://www.lezhin.com/ko/comic/daeri_manjok_15",
+        "title": "대리 만족 [개정판]",
+        "rank": 6,
+        "rankList": "realtime:new",
+        "releasedAt": "2026-11-21T15:00:00.000Z",
+        "updatedAt": "2026-11-21T15:00:00.000Z",
+        "price": {
+          "currency": "COIN",
+          "current": 3,
+          "regular": 3,
+          "discountRate": 0,
+          "unit": "episode"
+        },
+        "promo": {
+          "freeEpisodes": 1,
+          "completed": true,
+          "text": "[4 → 3코인] 파격할인 이벤트! (12/6 일요일 정오까지)"
         }
       }
     ]
@@ -4248,22 +3714,22 @@
           "waitFreeHours": 24,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 1880577
+          "views": 1886801
         }
       }
     ]
   },
   {
-    "key": "불멸의날들",
+    "key": "거북이는잠자는토끼를지나칠수없어",
     "region": "KR",
-    "title": "불멸의 날들",
-    "cover": "https://ccdn.lezhin.com/v2/comics/5308438415671296/images/tall.webp?updated=1776994538655&width=440",
+    "title": "거북이는 잠자는 토끼를 지나칠 수 없어!",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011777435659027/images/tall.webp?updated=1786607865952&width=440",
     "authors": [
-      "허긴개"
+      "MOSEI"
     ],
-    "category": "action",
-    "releasedAt": "2016-10-07T15:00:00.000Z",
-    "updatedAt": "2026-09-25T15:00:00.000Z",
+    "category": "fantasy",
+    "releasedAt": "2026-05-14T15:00:00.000Z",
+    "updatedAt": "2026-11-26T15:00:00.000Z",
     "sources": [
       "lezhin"
     ],
@@ -4272,12 +3738,12 @@
     "offers": [
       {
         "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/ImmortalDays",
-        "title": "불멸의 날들",
+        "url": "https://www.lezhin.com/ko/comic/cantskiprabbit",
+        "title": "거북이는 잠자는 토끼를 지나칠 수 없어!",
         "rank": 8,
         "rankList": "realtime:all",
-        "releasedAt": "2016-10-07T15:00:00.000Z",
-        "updatedAt": "2026-09-25T15:00:00.000Z",
+        "releasedAt": "2026-05-14T15:00:00.000Z",
+        "updatedAt": "2026-11-26T15:00:00.000Z",
         "price": {
           "currency": "COIN",
           "current": 3,
@@ -4286,9 +3752,9 @@
           "unit": "episode"
         },
         "promo": {
-          "freeEpisodes": 258,
+          "freeEpisodes": 3,
           "completed": false,
-          "text": "이벤트! 258화 무료 (12/7 월요일 정오까지)"
+          "text": "이벤트! 3화 무료 (12/7 월요일 정오까지)"
         }
       }
     ]
@@ -4383,7 +3849,91 @@
           "waitFreeHours": 24,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 14915612
+          "views": 14928605
+        }
+      }
+    ]
+  },
+  {
+    "key": "게임은살인이다",
+    "region": "KR",
+    "title": "게임은 살인이다",
+    "cover": "https://ccdn.lezhin.com/v2/comics/4948172147064832/images/tall.webp?updated=1757656336282&width=440",
+    "authors": [
+      "우왕이",
+      "핫핑크"
+    ],
+    "category": "fantasy",
+    "releasedAt": "2023-10-06T15:00:00.000Z",
+    "updatedAt": "2026-11-27T15:00:00.000Z",
+    "sources": [
+      "lezhin"
+    ],
+    "multiStore": false,
+    "bestRank": 9,
+    "offers": [
+      {
+        "source": "lezhin",
+        "url": "https://www.lezhin.com/ko/comic/gamesal",
+        "title": "게임은 살인이다",
+        "rank": 9,
+        "rankList": "realtime:all",
+        "releasedAt": "2023-10-06T15:00:00.000Z",
+        "updatedAt": "2026-11-27T15:00:00.000Z",
+        "price": {
+          "currency": "COIN",
+          "current": 2,
+          "regular": 2,
+          "discountRate": 0,
+          "unit": "episode"
+        },
+        "promo": {
+          "freeEpisodes": 5,
+          "completed": false,
+          "text": null
+        }
+      }
+    ]
+  },
+  {
+    "key": "플래이단편선xxl사이즈아저씨",
+    "region": "KR",
+    "title": "[플래이 단편선] XXL 사이즈 아저씨 [개정판]",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011792430133990/images/tall.webp?updated=1794320367519&width=440",
+    "authors": [
+      "오오렌지",
+      "로와_ROWA",
+      "해다금",
+      "플래이툰"
+    ],
+    "category": "romance",
+    "releasedAt": "2026-11-18T15:00:00.000Z",
+    "updatedAt": "2026-11-18T15:00:00.000Z",
+    "sources": [
+      "lezhin"
+    ],
+    "multiStore": false,
+    "bestRank": 9,
+    "offers": [
+      {
+        "source": "lezhin",
+        "url": "https://www.lezhin.com/ko/comic/xxl_size_15",
+        "title": "[플래이 단편선] XXL 사이즈 아저씨 [개정판]",
+        "rank": 9,
+        "rankList": "realtime:new",
+        "releasedAt": "2026-11-18T15:00:00.000Z",
+        "updatedAt": "2026-11-18T15:00:00.000Z",
+        "price": {
+          "currency": "COIN",
+          "current": 3,
+          "regular": 3,
+          "discountRate": 0,
+          "unit": "episode"
+        },
+        "promo": {
+          "freeEpisodes": 1,
+          "completed": true,
+          "text": null
         }
       }
     ]
@@ -4476,7 +4026,47 @@
           "waitFreeHours": 24,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 13271187
+          "views": 13275200
+        }
+      }
+    ]
+  },
+  {
+    "key": "발화",
+    "region": "KR",
+    "title": "발화",
+    "cover": "https://ccdn.lezhin.com/v2/comics/6608868420026368/images/tall.webp?updated=1785487112776&width=440",
+    "authors": [
+      "영재영"
+    ],
+    "category": "drama",
+    "releasedAt": "2024-09-04T15:00:00.000Z",
+    "updatedAt": "2026-11-25T15:00:00.000Z",
+    "sources": [
+      "lezhin"
+    ],
+    "multiStore": false,
+    "bestRank": 10,
+    "offers": [
+      {
+        "source": "lezhin",
+        "url": "https://www.lezhin.com/ko/comic/inflame",
+        "title": "발화",
+        "rank": 10,
+        "rankList": "realtime:all",
+        "releasedAt": "2024-09-04T15:00:00.000Z",
+        "updatedAt": "2026-11-25T15:00:00.000Z",
+        "price": {
+          "currency": "COIN",
+          "current": 2,
+          "regular": 2,
+          "discountRate": 0,
+          "unit": "episode"
+        },
+        "promo": {
+          "freeEpisodes": 6,
+          "completed": false,
+          "text": null
         }
       }
     ]
@@ -4612,48 +4202,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 4,
           "allFree": false,
-          "views": 100045878
-        }
-      }
-    ]
-  },
-  {
-    "key": "게임은살인이다",
-    "region": "KR",
-    "title": "게임은 살인이다",
-    "cover": "https://ccdn.lezhin.com/v2/comics/4948172147064832/images/tall.webp?updated=1757656336282&width=440",
-    "authors": [
-      "우왕이",
-      "핫핑크"
-    ],
-    "category": "fantasy",
-    "releasedAt": "2023-10-06T15:00:00.000Z",
-    "updatedAt": "2026-11-27T15:00:00.000Z",
-    "sources": [
-      "lezhin"
-    ],
-    "multiStore": false,
-    "bestRank": 11,
-    "offers": [
-      {
-        "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/gamesal",
-        "title": "게임은 살인이다",
-        "rank": 11,
-        "rankList": "realtime:all",
-        "releasedAt": "2023-10-06T15:00:00.000Z",
-        "updatedAt": "2026-11-27T15:00:00.000Z",
-        "price": {
-          "currency": "COIN",
-          "current": 2,
-          "regular": 2,
-          "discountRate": 0,
-          "unit": "episode"
-        },
-        "promo": {
-          "freeEpisodes": 5,
-          "completed": false,
-          "text": null
+          "views": 100059467
         }
       }
     ]
@@ -4749,7 +4298,49 @@
           "waitFreeHours": 24,
           "freeEpisodes": 5,
           "allFree": false,
-          "views": 1385482
+          "views": 1395348
+        }
+      }
+    ]
+  },
+  {
+    "key": "오류탐구영역",
+    "region": "KR",
+    "title": "오류탐구영역",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011737621132804/images/tall.webp?updated=1796027619921&width=440",
+    "authors": [
+      "사자",
+      "진월",
+      "망고곰"
+    ],
+    "category": "bl",
+    "releasedAt": "2025-02-06T15:00:00.000Z",
+    "updatedAt": "2026-11-26T15:00:00.000Z",
+    "sources": [
+      "lezhin"
+    ],
+    "multiStore": false,
+    "bestRank": 12,
+    "offers": [
+      {
+        "source": "lezhin",
+        "url": "https://www.lezhin.com/ko/comic/error_zone",
+        "title": "오류탐구영역",
+        "rank": 12,
+        "rankList": "realtime:all",
+        "releasedAt": "2025-02-06T15:00:00.000Z",
+        "updatedAt": "2026-11-26T15:00:00.000Z",
+        "price": {
+          "currency": "COIN",
+          "current": 3,
+          "regular": 3,
+          "discountRate": 0,
+          "unit": "episode"
+        },
+        "promo": {
+          "freeEpisodes": 1,
+          "completed": false,
+          "text": null
         }
       }
     ]
@@ -4844,22 +4435,22 @@
           "waitFreeHours": 24,
           "freeEpisodes": 4,
           "allFree": false,
-          "views": 110886737
+          "views": 110901391
         }
       }
     ]
   },
   {
-    "key": "거북이는잠자는토끼를지나칠수없어",
+    "key": "지상낙원의부적응자",
     "region": "KR",
-    "title": "거북이는 잠자는 토끼를 지나칠 수 없어!",
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011777435659027/images/tall.webp?updated=1786607865952&width=440",
+    "title": "지상낙원의 부적응자",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011785139197610/images/tall.webp?updated=1785396104313&width=440",
     "authors": [
-      "MOSEI"
+      "정원사"
     ],
-    "category": "fantasy",
-    "releasedAt": "2026-05-14T15:00:00.000Z",
-    "updatedAt": "2026-11-26T15:00:00.000Z",
+    "category": "bl",
+    "releasedAt": "2026-08-14T15:00:00.000Z",
+    "updatedAt": "2026-11-27T15:00:00.000Z",
     "sources": [
       "lezhin"
     ],
@@ -4868,12 +4459,12 @@
     "offers": [
       {
         "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/cantskiprabbit",
-        "title": "거북이는 잠자는 토끼를 지나칠 수 없어!",
+        "url": "https://www.lezhin.com/ko/comic/misfit_in_paradise",
+        "title": "지상낙원의 부적응자",
         "rank": 13,
         "rankList": "realtime:all",
-        "releasedAt": "2026-05-14T15:00:00.000Z",
-        "updatedAt": "2026-11-26T15:00:00.000Z",
+        "releasedAt": "2026-08-14T15:00:00.000Z",
+        "updatedAt": "2026-11-27T15:00:00.000Z",
         "price": {
           "currency": "COIN",
           "current": 3,
@@ -4882,9 +4473,9 @@
           "unit": "episode"
         },
         "promo": {
-          "freeEpisodes": 3,
+          "freeEpisodes": 1,
           "completed": false,
-          "text": "이벤트! 3화 무료 (12/7 월요일 정오까지)"
+          "text": null
         }
       }
     ]
@@ -4979,63 +4570,23 @@
           "waitFreeHours": 24,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 6742659
+          "views": 6746935
         }
       }
     ]
   },
   {
-    "key": "천지해",
+    "key": "결혼시차",
     "region": "KR",
-    "title": "천지해",
-    "cover": "https://ccdn.lezhin.com/v2/comics/59/images/tall.webp?updated=1762862966152&width=440",
+    "title": "결혼시차 [개정판]",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011790062669091/images/tall.webp?updated=1793598375328&width=440",
     "authors": [
-      "핑푸"
-    ],
-    "category": "fantasy",
-    "releasedAt": "2013-07-05T15:00:00.000Z",
-    "updatedAt": "2026-09-12T15:00:00.000Z",
-    "sources": [
-      "lezhin"
-    ],
-    "multiStore": false,
-    "bestRank": 14,
-    "offers": [
-      {
-        "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/cheonjihae",
-        "title": "천지해",
-        "rank": 14,
-        "rankList": "realtime:all",
-        "releasedAt": "2013-07-05T15:00:00.000Z",
-        "updatedAt": "2026-09-12T15:00:00.000Z",
-        "price": {
-          "currency": "COIN",
-          "current": 2,
-          "regular": 2,
-          "discountRate": 0,
-          "unit": "episode"
-        },
-        "promo": {
-          "freeEpisodes": 23,
-          "completed": true,
-          "text": null
-        }
-      }
-    ]
-  },
-  {
-    "key": "자궁연애",
-    "region": "KR",
-    "title": "자궁 연애",
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011794998654403/images/tall.webp?updated=1795051574776&width=440",
-    "authors": [
-      "사사에 노리코",
-      "마나부"
+      "차밥",
+      "마호가니"
     ],
     "category": "romance",
-    "releasedAt": "2026-11-19T15:00:00.000Z",
-    "updatedAt": "2026-11-19T15:00:00.000Z",
+    "releasedAt": "2026-11-02T15:00:00.000Z",
+    "updatedAt": "2026-11-02T15:00:00.000Z",
     "sources": [
       "lezhin"
     ],
@@ -5044,16 +4595,16 @@
     "offers": [
       {
         "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/womb_romance",
-        "title": "자궁 연애",
+        "url": "https://www.lezhin.com/ko/comic/marriage_jet_lag_15",
+        "title": "결혼시차 [개정판]",
         "rank": 14,
         "rankList": "realtime:new",
-        "releasedAt": "2026-11-19T15:00:00.000Z",
-        "updatedAt": "2026-11-19T15:00:00.000Z",
+        "releasedAt": "2026-11-02T15:00:00.000Z",
+        "updatedAt": "2026-11-02T15:00:00.000Z",
         "price": {
           "currency": "COIN",
-          "current": 4,
-          "regular": 4,
+          "current": 3,
+          "regular": 3,
           "discountRate": 0,
           "unit": "episode"
         },
@@ -5155,7 +4706,88 @@
           "waitFreeHours": 24,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 61253223
+          "views": 61265066
+        }
+      }
+    ]
+  },
+  {
+    "key": "원룸조교님",
+    "region": "KR",
+    "title": "원룸 조교님 [개정판]",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011781499120795/images/tall.webp?updated=1782804264502&width=440",
+    "authors": [
+      "지붕"
+    ],
+    "category": "bl",
+    "releasedAt": "2026-06-30T15:00:00.000Z",
+    "updatedAt": "2026-06-30T15:00:00.000Z",
+    "sources": [
+      "lezhin"
+    ],
+    "multiStore": false,
+    "bestRank": 15,
+    "offers": [
+      {
+        "source": "lezhin",
+        "url": "https://www.lezhin.com/ko/comic/jogyonim_all",
+        "title": "원룸 조교님 [개정판]",
+        "rank": 15,
+        "rankList": "realtime:all",
+        "releasedAt": "2026-06-30T15:00:00.000Z",
+        "updatedAt": "2026-06-30T15:00:00.000Z",
+        "price": {
+          "currency": "COIN",
+          "current": 3,
+          "regular": 3,
+          "discountRate": 0,
+          "unit": "episode"
+        },
+        "promo": {
+          "freeEpisodes": 1,
+          "completed": false,
+          "text": null
+        }
+      }
+    ]
+  },
+  {
+    "key": "바보쿠니카를사랑하라",
+    "region": "KR",
+    "title": "바보 쿠니카를 사랑하라",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011795066627465/images/tall.webp?updated=1795514799942&width=440",
+    "authors": [
+      "시바타 켄시로",
+      "리에토"
+    ],
+    "category": "gl",
+    "releasedAt": "2026-11-29T15:00:00.000Z",
+    "updatedAt": "2026-11-29T15:00:00.000Z",
+    "sources": [
+      "lezhin"
+    ],
+    "multiStore": false,
+    "bestRank": 15,
+    "offers": [
+      {
+        "source": "lezhin",
+        "url": "https://www.lezhin.com/ko/comic/love_kunika",
+        "title": "바보 쿠니카를 사랑하라",
+        "rank": 15,
+        "rankList": "realtime:new",
+        "releasedAt": "2026-11-29T15:00:00.000Z",
+        "updatedAt": "2026-11-29T15:00:00.000Z",
+        "price": {
+          "currency": "COIN",
+          "current": 6,
+          "regular": 6,
+          "discountRate": 0,
+          "unit": "episode"
+        },
+        "promo": {
+          "freeEpisodes": 2,
+          "completed": false,
+          "text": "이벤트! 1화 무료 (12/13 일요일까지)"
         }
       }
     ]
@@ -5248,7 +4880,47 @@
           "waitFreeHours": 24,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 1525883
+          "views": 1528173
+        }
+      }
+    ]
+  },
+  {
+    "key": "천지해",
+    "region": "KR",
+    "title": "천지해",
+    "cover": "https://ccdn.lezhin.com/v2/comics/59/images/tall.webp?updated=1762862966152&width=440",
+    "authors": [
+      "핑푸"
+    ],
+    "category": "fantasy",
+    "releasedAt": "2013-07-05T15:00:00.000Z",
+    "updatedAt": "2026-09-12T15:00:00.000Z",
+    "sources": [
+      "lezhin"
+    ],
+    "multiStore": false,
+    "bestRank": 16,
+    "offers": [
+      {
+        "source": "lezhin",
+        "url": "https://www.lezhin.com/ko/comic/cheonjihae",
+        "title": "천지해",
+        "rank": 16,
+        "rankList": "realtime:all",
+        "releasedAt": "2013-07-05T15:00:00.000Z",
+        "updatedAt": "2026-09-12T15:00:00.000Z",
+        "price": {
+          "currency": "COIN",
+          "current": 2,
+          "regular": 2,
+          "discountRate": 0,
+          "unit": "episode"
+        },
+        "promo": {
+          "freeEpisodes": 23,
+          "completed": true,
+          "text": null
         }
       }
     ]
@@ -5343,22 +5015,23 @@
           "waitFreeHours": 3,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 35346351
+          "views": 35372924
         }
       }
     ]
   },
   {
-    "key": "불사의저주",
+    "key": "아주깊은우주에서사랑을담아",
     "region": "KR",
-    "title": "불사의 저주",
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011789965480378/images/tall.webp?updated=1790138963632&width=440",
+    "title": "아주 깊은 우주에서 사랑을 담아",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011787643961376/images/tall.webp?updated=1793359432383&width=440",
     "authors": [
-      "지필"
+      "아시다카 오즈",
+      "릴리"
     ],
-    "category": "drama",
-    "releasedAt": "2026-09-29T15:00:00.000Z",
-    "updatedAt": "2026-09-29T15:00:00.000Z",
+    "category": "gl",
+    "releasedAt": "2026-09-03T15:00:00.000Z",
+    "updatedAt": "2026-11-01T15:00:00.000Z",
     "sources": [
       "lezhin"
     ],
@@ -5367,21 +5040,21 @@
     "offers": [
       {
         "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/curse_of_immortality",
-        "title": "불사의 저주",
+        "url": "https://www.lezhin.com/ko/comic/deep_space_love",
+        "title": "아주 깊은 우주에서 사랑을 담아",
         "rank": 17,
-        "rankList": "realtime:all",
-        "releasedAt": "2026-09-29T15:00:00.000Z",
-        "updatedAt": "2026-09-29T15:00:00.000Z",
+        "rankList": "realtime:new",
+        "releasedAt": "2026-09-03T15:00:00.000Z",
+        "updatedAt": "2026-11-01T15:00:00.000Z",
         "price": {
           "currency": "COIN",
-          "current": 3,
-          "regular": 3,
+          "current": 5,
+          "regular": 5,
           "discountRate": 0,
           "unit": "episode"
         },
         "promo": {
-          "freeEpisodes": 5,
+          "freeEpisodes": 1,
           "completed": false,
           "text": null
         }
@@ -5477,88 +5150,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 4835222
-        }
-      }
-    ]
-  },
-  {
-    "key": "금요정의금요극장",
-    "region": "KR",
-    "title": "금요정의 금요극장",
-    "cover": "https://ccdn.lezhin.com/v2/comics/5376382661361664/images/tall.webp?updated=1791875168979&width=440",
-    "authors": [
-      "금요정"
-    ],
-    "category": "gag",
-    "releasedAt": "2022-06-09T15:00:00.000Z",
-    "updatedAt": "2026-03-19T15:00:00.000Z",
-    "sources": [
-      "lezhin"
-    ],
-    "multiStore": false,
-    "bestRank": 18,
-    "offers": [
-      {
-        "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/goldpixinema",
-        "title": "금요정의 금요극장",
-        "rank": 18,
-        "rankList": "realtime:all",
-        "releasedAt": "2022-06-09T15:00:00.000Z",
-        "updatedAt": "2026-03-19T15:00:00.000Z",
-        "price": {
-          "currency": "COIN",
-          "current": 2,
-          "regular": 2,
-          "discountRate": 0,
-          "unit": "episode"
-        },
-        "promo": {
-          "freeEpisodes": 53,
-          "completed": true,
-          "text": null
-        }
-      }
-    ]
-  },
-  {
-    "key": "아주깊은우주에서사랑을담아",
-    "region": "KR",
-    "title": "아주 깊은 우주에서 사랑을 담아",
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011787643961376/images/tall.webp?updated=1793359432383&width=440",
-    "authors": [
-      "아시다카 오즈",
-      "릴리"
-    ],
-    "category": "gl",
-    "releasedAt": "2026-09-03T15:00:00.000Z",
-    "updatedAt": "2026-11-01T15:00:00.000Z",
-    "sources": [
-      "lezhin"
-    ],
-    "multiStore": false,
-    "bestRank": 18,
-    "offers": [
-      {
-        "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/deep_space_love",
-        "title": "아주 깊은 우주에서 사랑을 담아",
-        "rank": 18,
-        "rankList": "realtime:new",
-        "releasedAt": "2026-09-03T15:00:00.000Z",
-        "updatedAt": "2026-11-01T15:00:00.000Z",
-        "price": {
-          "currency": "COIN",
-          "current": 5,
-          "regular": 5,
-          "discountRate": 0,
-          "unit": "episode"
-        },
-        "promo": {
-          "freeEpisodes": 1,
-          "completed": false,
-          "text": null
+          "views": 4838648
         }
       }
     ]
@@ -5696,22 +5288,23 @@
           "waitFreeHours": 3,
           "freeEpisodes": 6,
           "allFree": false,
-          "views": 123650138
+          "views": 123695409
         }
       }
     ]
   },
   {
-    "key": "오크의포로가된엘프여사령관",
+    "key": "도사견의사정방식",
     "region": "KR",
-    "title": "오크의 포로가 된 엘프 여사령관",
-    "cover": "https://ccdn.lezhin.com/v2/comics/6093218132590592/images/tall.webp?updated=1780029022644&width=440",
+    "title": "도사견의 사정방식 [개정판]",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011793173143003/images/tall.webp?updated=1794217075574&width=440",
     "authors": [
-      "삭둑"
+      "레드피치스튜디오",
+      "계바비"
     ],
-    "category": "fantasy",
-    "releasedAt": "2021-10-27T15:00:00.000Z",
-    "updatedAt": "2026-05-22T15:00:00.000Z",
+    "category": "romance",
+    "releasedAt": "2026-11-14T15:00:00.000Z",
+    "updatedAt": "2026-11-14T15:00:00.000Z",
     "sources": [
       "lezhin"
     ],
@@ -5720,23 +5313,23 @@
     "offers": [
       {
         "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/totokkan",
-        "title": "오크의 포로가 된 엘프 여사령관",
+        "url": "https://www.lezhin.com/ko/comic/tosa_dog_15",
+        "title": "도사견의 사정방식 [개정판]",
         "rank": 19,
-        "rankList": "realtime:all",
-        "releasedAt": "2021-10-27T15:00:00.000Z",
-        "updatedAt": "2026-05-22T15:00:00.000Z",
+        "rankList": "realtime:new",
+        "releasedAt": "2026-11-14T15:00:00.000Z",
+        "updatedAt": "2026-11-14T15:00:00.000Z",
         "price": {
           "currency": "COIN",
-          "current": 3,
-          "regular": 3,
+          "current": 4,
+          "regular": 4,
           "discountRate": 0,
           "unit": "episode"
         },
         "promo": {
-          "freeEpisodes": 11,
+          "freeEpisodes": 1,
           "completed": true,
-          "text": "11화부터 232화까지 24시간마다 1화 무료"
+          "text": null
         }
       }
     ]
@@ -5829,23 +5422,23 @@
           "waitFreeHours": 24,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 1185497
+          "views": 1188391
         }
       }
     ]
   },
   {
-    "key": "대리만족",
+    "key": "아이는가만둬요",
     "region": "KR",
-    "title": "대리 만족 [개정판]",
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011793261084489/images/tall.webp?updated=1795052163508&width=440",
+    "title": "아이는 가만둬요 [개정판]",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011793175704835/images/tall.webp?updated=1794299470250&width=440",
     "authors": [
       "레드피치스튜디오",
-      "오대리"
+      "애디스"
     ],
     "category": "romance",
-    "releasedAt": "2026-11-21T15:00:00.000Z",
-    "updatedAt": "2026-11-21T15:00:00.000Z",
+    "releasedAt": "2026-11-16T15:00:00.000Z",
+    "updatedAt": "2026-11-16T15:00:00.000Z",
     "sources": [
       "lezhin"
     ],
@@ -5854,23 +5447,23 @@
     "offers": [
       {
         "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/daeri_manjok_15",
-        "title": "대리 만족 [개정판]",
+        "url": "https://www.lezhin.com/ko/comic/leave_the_child_15",
+        "title": "아이는 가만둬요 [개정판]",
         "rank": 20,
         "rankList": "realtime:new",
-        "releasedAt": "2026-11-21T15:00:00.000Z",
-        "updatedAt": "2026-11-21T15:00:00.000Z",
+        "releasedAt": "2026-11-16T15:00:00.000Z",
+        "updatedAt": "2026-11-16T15:00:00.000Z",
         "price": {
           "currency": "COIN",
-          "current": 3,
-          "regular": 3,
+          "current": 4,
+          "regular": 4,
           "discountRate": 0,
           "unit": "episode"
         },
         "promo": {
           "freeEpisodes": 1,
           "completed": true,
-          "text": "[4 → 3코인] 파격할인 이벤트! (12/6 일요일 정오까지)"
+          "text": null
         }
       }
     ]
@@ -5963,48 +5556,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 13267369
-        }
-      }
-    ]
-  },
-  {
-    "key": "도사견의사정방식",
-    "region": "KR",
-    "title": "도사견의 사정방식 [개정판]",
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011793173143003/images/tall.webp?updated=1794217075574&width=440",
-    "authors": [
-      "레드피치스튜디오",
-      "계바비"
-    ],
-    "category": "romance",
-    "releasedAt": "2026-11-14T15:00:00.000Z",
-    "updatedAt": "2026-11-14T15:00:00.000Z",
-    "sources": [
-      "lezhin"
-    ],
-    "multiStore": false,
-    "bestRank": 21,
-    "offers": [
-      {
-        "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/tosa_dog_15",
-        "title": "도사견의 사정방식 [개정판]",
-        "rank": 21,
-        "rankList": "realtime:new",
-        "releasedAt": "2026-11-14T15:00:00.000Z",
-        "updatedAt": "2026-11-14T15:00:00.000Z",
-        "price": {
-          "currency": "COIN",
-          "current": 4,
-          "regular": 4,
-          "discountRate": 0,
-          "unit": "episode"
-        },
-        "promo": {
-          "freeEpisodes": 1,
-          "completed": true,
-          "text": null
+          "views": 13273643
         }
       }
     ]
@@ -6101,6 +5653,87 @@
     ]
   },
   {
+    "key": "킬러가사랑에빠졌을때",
+    "region": "KR",
+    "title": "킬러가 사랑에 빠졌을 때",
+    "cover": "https://ccdn.lezhin.com/v2/comics/6181022497832960/images/tall.webp?updated=1777863133632&width=440",
+    "authors": [
+      "에레세모"
+    ],
+    "category": "bl",
+    "releasedAt": "2021-09-02T15:00:00.000Z",
+    "updatedAt": "2026-07-10T15:00:00.000Z",
+    "sources": [
+      "lezhin"
+    ],
+    "multiStore": false,
+    "bestRank": 22,
+    "offers": [
+      {
+        "source": "lezhin",
+        "url": "https://www.lezhin.com/ko/comic/killer",
+        "title": "킬러가 사랑에 빠졌을 때",
+        "rank": 22,
+        "rankList": "realtime:all",
+        "releasedAt": "2021-09-02T15:00:00.000Z",
+        "updatedAt": "2026-07-10T15:00:00.000Z",
+        "price": {
+          "currency": "COIN",
+          "current": 3,
+          "regular": 3,
+          "discountRate": 0,
+          "unit": "episode"
+        },
+        "promo": {
+          "freeEpisodes": 4,
+          "completed": false,
+          "text": null
+        }
+      }
+    ]
+  },
+  {
+    "key": "몬스터앤드고스트",
+    "region": "KR",
+    "title": "몬스터 앤드 고스트",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011794462635293/images/tall.webp?updated=1794470321291&width=440",
+    "authors": [
+      "히메미코",
+      "허니B"
+    ],
+    "category": "bl",
+    "releasedAt": "2026-11-16T15:00:00.000Z",
+    "updatedAt": "2026-11-16T15:00:00.000Z",
+    "sources": [
+      "lezhin"
+    ],
+    "multiStore": false,
+    "bestRank": 22,
+    "offers": [
+      {
+        "source": "lezhin",
+        "url": "https://www.lezhin.com/ko/comic/monster_and_ghost",
+        "title": "몬스터 앤드 고스트",
+        "rank": 22,
+        "rankList": "realtime:new",
+        "releasedAt": "2026-11-16T15:00:00.000Z",
+        "updatedAt": "2026-11-16T15:00:00.000Z",
+        "price": {
+          "currency": "COIN",
+          "current": 3,
+          "regular": 3,
+          "discountRate": 0,
+          "unit": "episode"
+        },
+        "promo": {
+          "freeEpisodes": 1,
+          "completed": false,
+          "text": null
+        }
+      }
+    ]
+  },
+  {
     "key": "러브제로lovezero",
     "region": "KR",
     "title": "러브:제로(Love:Zero) [개정판]",
@@ -6190,7 +5823,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 1288791
+          "views": 1291168
         }
       }
     ]
@@ -6235,23 +5868,22 @@
           "waitFreeHours": 3,
           "freeEpisodes": 4,
           "allFree": false,
-          "views": 26003442
+          "views": 26034972
         }
       }
     ]
   },
   {
-    "key": "몬스터앤드고스트",
+    "key": "천존귀래",
     "region": "KR",
-    "title": "몬스터 앤드 고스트",
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011794462635293/images/tall.webp?updated=1794470321291&width=440",
+    "title": "천존귀래 [연재]",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011782704358840/images/tall.webp?updated=1782716105122&width=440",
     "authors": [
-      "히메미코",
-      "허니B"
+      "iQIYI Comics"
     ],
-    "category": "bl",
-    "releasedAt": "2026-11-16T15:00:00.000Z",
-    "updatedAt": "2026-11-16T15:00:00.000Z",
+    "category": "fantasy",
+    "releasedAt": "2026-07-02T15:00:00.000Z",
+    "updatedAt": "2026-11-26T15:00:00.000Z",
     "sources": [
       "lezhin"
     ],
@@ -6260,22 +5892,63 @@
     "offers": [
       {
         "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/monster_and_ghost",
-        "title": "몬스터 앤드 고스트",
+        "url": "https://www.lezhin.com/ko/comic/cj_gr",
+        "title": "천존귀래 [연재]",
         "rank": 24,
-        "rankList": "realtime:new",
-        "releasedAt": "2026-11-16T15:00:00.000Z",
-        "updatedAt": "2026-11-16T15:00:00.000Z",
+        "rankList": "realtime:all",
+        "releasedAt": "2026-07-02T15:00:00.000Z",
+        "updatedAt": "2026-11-26T15:00:00.000Z",
         "price": {
           "currency": "COIN",
-          "current": 3,
-          "regular": 3,
+          "current": 4,
+          "regular": 4,
+          "discountRate": 0,
+          "unit": "episode"
+        },
+        "promo": {
+          "freeEpisodes": 3,
+          "completed": false,
+          "text": null
+        }
+      }
+    ]
+  },
+  {
+    "key": "자궁연애",
+    "region": "KR",
+    "title": "자궁 연애",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011794998654403/images/tall.webp?updated=1795051574776&width=440",
+    "authors": [
+      "사사에 노리코",
+      "마나부"
+    ],
+    "category": "romance",
+    "releasedAt": "2026-11-19T15:00:00.000Z",
+    "updatedAt": "2026-11-19T15:00:00.000Z",
+    "sources": [
+      "lezhin"
+    ],
+    "multiStore": false,
+    "bestRank": 24,
+    "offers": [
+      {
+        "source": "lezhin",
+        "url": "https://www.lezhin.com/ko/comic/womb_romance",
+        "title": "자궁 연애",
+        "rank": 24,
+        "rankList": "realtime:new",
+        "releasedAt": "2026-11-19T15:00:00.000Z",
+        "updatedAt": "2026-11-19T15:00:00.000Z",
+        "price": {
+          "currency": "COIN",
+          "current": 4,
+          "regular": 4,
           "discountRate": 0,
           "unit": "episode"
         },
         "promo": {
           "freeEpisodes": 1,
-          "completed": false,
+          "completed": true,
           "text": null
         }
       }
@@ -6333,6 +6006,48 @@
     ]
   },
   {
+    "key": "주제를모르는신데렐라",
+    "region": "KR",
+    "title": "주제를 모르는 신데렐라",
+    "cover": "https://img.ridicdn.net/cover/845058536/large#1",
+    "authors": [
+      "오노"
+    ],
+    "category": "해외 순정 / 만화 e북",
+    "releasedAt": "2026-11-04T15:00:00.000Z",
+    "updatedAt": "2026-11-04T15:00:00.000Z",
+    "sources": [
+      "ridi"
+    ],
+    "multiStore": false,
+    "bestRank": 25,
+    "offers": [
+      {
+        "source": "ridi",
+        "url": "https://ridibooks.com/books/845058535",
+        "title": "주제를 모르는 신데렐라 1권",
+        "rank": 25,
+        "rankList": "comic:monthly",
+        "releasedAt": "2026-11-04T15:00:00.000Z",
+        "updatedAt": "2026-11-04T15:00:00.000Z",
+        "price": {
+          "currency": "KRW",
+          "current": 3600,
+          "regular": 4000,
+          "discountRate": 10,
+          "unit": "volume",
+          "seriesTotal": {
+            "current": 7200,
+            "regular": 8000,
+            "count": 2
+          },
+          "rentalTotal": null
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
     "key": "sss급죽어야사는헌터",
     "region": "KR",
     "title": "SSS급 죽어야 사는 헌터",
@@ -6372,7 +6087,55 @@
           "waitFreeHours": 3,
           "freeEpisodes": 11,
           "allFree": false,
-          "views": 120681195
+          "views": 120713322
+        }
+      }
+    ]
+  },
+  {
+    "key": "두근두근공략기",
+    "region": "KR",
+    "title": "두근두근 공략기",
+    "cover": "https://img.ridicdn.net/cover/505096916/large#1",
+    "authors": [
+      "퓨키"
+    ],
+    "category": "로판 / 웹툰",
+    "releasedAt": "2025-07-31T15:00:00.000Z",
+    "updatedAt": "2026-11-16T15:00:00.000Z",
+    "sources": [
+      "ridi"
+    ],
+    "multiStore": false,
+    "bestRank": 26,
+    "offers": [
+      {
+        "source": "ridi",
+        "url": "https://ridibooks.com/books/505096916",
+        "title": "두근두근 공략기 1화",
+        "rank": 26,
+        "rankList": "webtoon:monthly",
+        "releasedAt": "2025-07-31T15:00:00.000Z",
+        "updatedAt": "2026-11-16T15:00:00.000Z",
+        "price": {
+          "currency": "KRW",
+          "current": 500,
+          "regular": 500,
+          "discountRate": 0,
+          "unit": "episode",
+          "seriesTotal": {
+            "current": 77500,
+            "regular": 77500,
+            "count": 156
+          },
+          "rentalTotal": {
+            "current": 40500,
+            "regular": 40500
+          }
+        },
+        "promo": {
+          "freeEpisodes": 21,
+          "text": null
         }
       }
     ]
@@ -6468,47 +6231,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 4,
           "allFree": false,
-          "views": 148334353
-        }
-      }
-    ]
-  },
-  {
-    "key": "킬러가사랑에빠졌을때",
-    "region": "KR",
-    "title": "킬러가 사랑에 빠졌을 때",
-    "cover": "https://ccdn.lezhin.com/v2/comics/6181022497832960/images/tall.webp?updated=1777863133632&width=440",
-    "authors": [
-      "에레세모"
-    ],
-    "category": "bl",
-    "releasedAt": "2021-09-02T15:00:00.000Z",
-    "updatedAt": "2026-07-10T15:00:00.000Z",
-    "sources": [
-      "lezhin"
-    ],
-    "multiStore": false,
-    "bestRank": 26,
-    "offers": [
-      {
-        "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/killer",
-        "title": "킬러가 사랑에 빠졌을 때",
-        "rank": 26,
-        "rankList": "realtime:all",
-        "releasedAt": "2021-09-02T15:00:00.000Z",
-        "updatedAt": "2026-07-10T15:00:00.000Z",
-        "price": {
-          "currency": "COIN",
-          "current": 3,
-          "regular": 3,
-          "discountRate": 0,
-          "unit": "episode"
-        },
-        "promo": {
-          "freeEpisodes": 4,
-          "completed": false,
-          "text": null
+          "views": 148350420
         }
       }
     ]
@@ -6603,47 +6326,6 @@
           "rentalTotal": null
         },
         "promo": null
-      }
-    ]
-  },
-  {
-    "key": "내가좋아한다고하면어떡할래",
-    "region": "KR",
-    "title": "내가 좋아한다고 하면 어떡할래?",
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011793933090990/images/tall.webp?updated=1793952447647&width=440",
-    "authors": [
-      "쿠모소쿠",
-      "BB허니밀크"
-    ],
-    "category": "bl",
-    "releasedAt": "2026-11-12T15:00:00.000Z",
-    "updatedAt": "2026-11-12T15:00:00.000Z",
-    "sources": [
-      "lezhin"
-    ],
-    "multiStore": false,
-    "bestRank": 27,
-    "offers": [
-      {
-        "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/naega_johahanda",
-        "title": "내가 좋아한다고 하면 어떡할래?",
-        "rank": 27,
-        "rankList": "realtime:new",
-        "releasedAt": "2026-11-12T15:00:00.000Z",
-        "updatedAt": "2026-11-12T15:00:00.000Z",
-        "price": {
-          "currency": "COIN",
-          "current": 6,
-          "regular": 6,
-          "discountRate": 0,
-          "unit": "episode"
-        },
-        "promo": {
-          "freeEpisodes": 1,
-          "completed": false,
-          "text": null
-        }
       }
     ]
   },
@@ -6777,25 +6459,22 @@
           "waitFreeHours": 24,
           "freeEpisodes": 4,
           "allFree": false,
-          "views": 81674301
+          "views": 81685382
         }
       }
     ]
   },
   {
-    "key": "플래이단편선xxl사이즈아저씨",
+    "key": "음지탐구보고서",
     "region": "KR",
-    "title": "[플래이 단편선] XXL 사이즈 아저씨 [개정판]",
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011792430133990/images/tall.webp?updated=1794320367519&width=440",
+    "title": "음지탐구보고서",
+    "cover": "https://ccdn.lezhin.com/v2/comics/5596969058500608/images/tall.webp?updated=1786806614440&width=440",
     "authors": [
-      "오오렌지",
-      "로와_ROWA",
-      "해다금",
-      "플래이툰"
+      "양말젤리"
     ],
-    "category": "romance",
-    "releasedAt": "2026-11-18T15:00:00.000Z",
-    "updatedAt": "2026-11-18T15:00:00.000Z",
+    "category": "gag",
+    "releasedAt": "2023-01-28T15:00:00.000Z",
+    "updatedAt": "2026-09-10T15:00:00.000Z",
     "sources": [
       "lezhin"
     ],
@@ -6804,12 +6483,12 @@
     "offers": [
       {
         "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/xxl_size_15",
-        "title": "[플래이 단편선] XXL 사이즈 아저씨 [개정판]",
+        "url": "https://www.lezhin.com/ko/comic/shady_research_report",
+        "title": "음지탐구보고서",
         "rank": 28,
-        "rankList": "realtime:new",
-        "releasedAt": "2026-11-18T15:00:00.000Z",
-        "updatedAt": "2026-11-18T15:00:00.000Z",
+        "rankList": "realtime:all",
+        "releasedAt": "2023-01-28T15:00:00.000Z",
+        "updatedAt": "2026-09-10T15:00:00.000Z",
         "price": {
           "currency": "COIN",
           "current": 3,
@@ -6818,8 +6497,8 @@
           "unit": "episode"
         },
         "promo": {
-          "freeEpisodes": 1,
-          "completed": true,
+          "freeEpisodes": 4,
+          "completed": false,
           "text": null
         }
       }
@@ -6963,22 +6642,22 @@
           "waitFreeHours": 3,
           "freeEpisodes": 20,
           "allFree": false,
-          "views": 27266213
+          "views": 27284888
         }
       }
     ]
   },
   {
-    "key": "이림이야기",
+    "key": "이무슨대자연인가",
     "region": "KR",
-    "title": "이림이야기",
-    "cover": "https://ccdn.lezhin.com/v2/comics/5547609250136064/images/tall.webp?updated=1788936557208&width=440",
+    "title": "이 무슨 대자연인가",
+    "cover": "https://ccdn.lezhin.com/v2/comics/6179963773714432/images/tall.webp?updated=1763451757522&width=440",
     "authors": [
-      "천호냥"
+      "상덕이"
     ],
-    "category": "school",
-    "releasedAt": "2022-06-20T15:00:00.000Z",
-    "updatedAt": "2026-09-15T15:00:00.000Z",
+    "category": "gag",
+    "releasedAt": "2022-08-19T15:00:00.000Z",
+    "updatedAt": "2026-09-11T15:00:00.000Z",
     "sources": [
       "lezhin"
     ],
@@ -6987,12 +6666,12 @@
     "offers": [
       {
         "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/ilimstory",
-        "title": "이림이야기",
+        "url": "https://www.lezhin.com/ko/comic/mothernature",
+        "title": "이 무슨 대자연인가",
         "rank": 29,
         "rankList": "realtime:all",
-        "releasedAt": "2022-06-20T15:00:00.000Z",
-        "updatedAt": "2026-09-15T15:00:00.000Z",
+        "releasedAt": "2022-08-19T15:00:00.000Z",
+        "updatedAt": "2026-09-11T15:00:00.000Z",
         "price": {
           "currency": "COIN",
           "current": 2,
@@ -7001,8 +6680,8 @@
           "unit": "episode"
         },
         "promo": {
-          "freeEpisodes": 16,
-          "completed": true,
+          "freeEpisodes": 8,
+          "completed": false,
           "text": null
         }
       }
@@ -7141,47 +6820,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 4,
           "allFree": false,
-          "views": 88554152
-        }
-      }
-    ]
-  },
-  {
-    "key": "원룸조교님",
-    "region": "KR",
-    "title": "원룸 조교님 [개정판]",
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011781499120795/images/tall.webp?updated=1782804264502&width=440",
-    "authors": [
-      "지붕"
-    ],
-    "category": "bl",
-    "releasedAt": "2026-06-30T15:00:00.000Z",
-    "updatedAt": "2026-06-30T15:00:00.000Z",
-    "sources": [
-      "lezhin"
-    ],
-    "multiStore": false,
-    "bestRank": 30,
-    "offers": [
-      {
-        "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/jogyonim_all",
-        "title": "원룸 조교님 [개정판]",
-        "rank": 30,
-        "rankList": "realtime:all",
-        "releasedAt": "2026-06-30T15:00:00.000Z",
-        "updatedAt": "2026-06-30T15:00:00.000Z",
-        "price": {
-          "currency": "COIN",
-          "current": 3,
-          "regular": 3,
-          "discountRate": 0,
-          "unit": "episode"
-        },
-        "promo": {
-          "freeEpisodes": 1,
-          "completed": false,
-          "text": null
+          "views": 88562181
         }
       }
     ]
@@ -7411,7 +7050,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 17213166
+          "views": 17216613
         }
       }
     ]
@@ -7552,22 +7191,23 @@
           "waitFreeHours": 24,
           "freeEpisodes": 4,
           "allFree": false,
-          "views": 12724269
+          "views": 12730724
         }
       }
     ]
   },
   {
-    "key": "옆자리짝꿍의비밀",
+    "key": "캔디윰윰",
     "region": "KR",
-    "title": "옆자리 짝꿍의 비밀",
-    "cover": "https://ccdn.lezhin.com/v2/comics/6127795410632704/images/tall.webp?updated=1788906126963&width=440",
+    "title": "캔디 윰윰 [개정판]",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011789114351455/images/tall.webp?updated=1792133210917&width=440",
     "authors": [
-      "채군"
+      "오노루",
+      "아르카나"
     ],
-    "category": "school",
-    "releasedAt": "2022-05-20T15:00:00.000Z",
-    "updatedAt": "2026-04-10T15:00:00.000Z",
+    "category": "bl",
+    "releasedAt": "2026-10-14T15:00:00.000Z",
+    "updatedAt": "2026-10-14T15:00:00.000Z",
     "sources": [
       "lezhin"
     ],
@@ -7576,21 +7216,21 @@
     "offers": [
       {
         "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/secretofjjak",
-        "title": "옆자리 짝꿍의 비밀",
+        "url": "https://www.lezhin.com/ko/comic/candy_yumyum_15",
+        "title": "캔디 윰윰 [개정판]",
         "rank": 33,
         "rankList": "realtime:all",
-        "releasedAt": "2022-05-20T15:00:00.000Z",
-        "updatedAt": "2026-04-10T15:00:00.000Z",
+        "releasedAt": "2026-10-14T15:00:00.000Z",
+        "updatedAt": "2026-10-14T15:00:00.000Z",
         "price": {
           "currency": "COIN",
-          "current": 2,
-          "regular": 2,
+          "current": 3,
+          "regular": 3,
           "discountRate": 0,
           "unit": "episode"
         },
         "promo": {
-          "freeEpisodes": 16,
+          "freeEpisodes": 1,
           "completed": true,
           "text": null
         }
@@ -7689,16 +7329,16 @@
     ]
   },
   {
-    "key": "까마귀기사",
+    "key": "이림이야기",
     "region": "KR",
-    "title": "까마귀 기사",
-    "cover": "https://ccdn.lezhin.com/v2/comics/5132794414170112/images/tall.webp?updated=1786523021650&width=440",
+    "title": "이림이야기",
+    "cover": "https://ccdn.lezhin.com/v2/comics/5547609250136064/images/tall.webp?updated=1788936557208&width=440",
     "authors": [
-      "govy"
+      "천호냥"
     ],
-    "category": "fantasy",
-    "releasedAt": "2024-02-09T15:00:00.000Z",
-    "updatedAt": "2026-09-11T15:00:00.000Z",
+    "category": "school",
+    "releasedAt": "2022-06-20T15:00:00.000Z",
+    "updatedAt": "2026-09-15T15:00:00.000Z",
     "sources": [
       "lezhin"
     ],
@@ -7707,22 +7347,22 @@
     "offers": [
       {
         "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/crowknight",
-        "title": "까마귀 기사",
+        "url": "https://www.lezhin.com/ko/comic/ilimstory",
+        "title": "이림이야기",
         "rank": 34,
         "rankList": "realtime:all",
-        "releasedAt": "2024-02-09T15:00:00.000Z",
-        "updatedAt": "2026-09-11T15:00:00.000Z",
+        "releasedAt": "2022-06-20T15:00:00.000Z",
+        "updatedAt": "2026-09-15T15:00:00.000Z",
         "price": {
           "currency": "COIN",
-          "current": 1,
-          "regular": 1,
+          "current": 2,
+          "regular": 2,
           "discountRate": 0,
           "unit": "episode"
         },
         "promo": {
-          "freeEpisodes": 7,
-          "completed": false,
+          "freeEpisodes": 16,
+          "completed": true,
           "text": null
         }
       }
@@ -7860,7 +7500,7 @@
           "waitFreeHours": 48,
           "freeEpisodes": 4,
           "allFree": false,
-          "views": 168375801
+          "views": 168386620
         }
       }
     ]
@@ -8005,7 +7645,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 4,
           "allFree": false,
-          "views": 23925377
+          "views": 23942422
         }
       }
     ]
@@ -8142,7 +7782,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 3091754
+          "views": 3096409
         }
       }
     ]
@@ -8283,48 +7923,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 653281
-        }
-      }
-    ]
-  },
-  {
-    "key": "안개바다위의샤베트",
-    "region": "KR",
-    "title": "안개 바다 위의 샤베트",
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011770946139370/images/tall.webp?updated=1775528842907&width=440",
-    "authors": [
-      "뼈와피와살",
-      "돈곰"
-    ],
-    "category": "gl",
-    "releasedAt": "2026-03-20T15:00:00.000Z",
-    "updatedAt": "2026-11-27T15:00:00.000Z",
-    "sources": [
-      "lezhin"
-    ],
-    "multiStore": false,
-    "bestRank": 38,
-    "offers": [
-      {
-        "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/shabetsea",
-        "title": "안개 바다 위의 샤베트",
-        "rank": 38,
-        "rankList": "realtime:all",
-        "releasedAt": "2026-03-20T15:00:00.000Z",
-        "updatedAt": "2026-11-27T15:00:00.000Z",
-        "price": {
-          "currency": "COIN",
-          "current": 3,
-          "regular": 3,
-          "discountRate": 0,
-          "unit": "episode"
-        },
-        "promo": {
-          "freeEpisodes": 1,
-          "completed": false,
-          "text": null
+          "views": 666144
         }
       }
     ]
@@ -8459,7 +8058,48 @@
           "waitFreeHours": 72,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 70894339
+          "views": 70899869
+        }
+      }
+    ]
+  },
+  {
+    "key": "나팔꽃과카세씨",
+    "region": "KR",
+    "title": "나팔꽃과 카세 씨",
+    "cover": "https://ccdn.lezhin.com/v2/comics/5272863410618368/images/tall.webp?updated=1739240629458&width=440",
+    "authors": [
+      "타카시마 히로미",
+      "코랄"
+    ],
+    "category": "gl",
+    "releasedAt": "2018-07-29T15:00:00.000Z",
+    "updatedAt": "2026-05-14T15:00:00.000Z",
+    "sources": [
+      "lezhin"
+    ],
+    "multiStore": false,
+    "bestRank": 39,
+    "offers": [
+      {
+        "source": "lezhin",
+        "url": "https://www.lezhin.com/ko/comic/morningglory_kasae",
+        "title": "나팔꽃과 카세 씨",
+        "rank": 39,
+        "rankList": "realtime:all",
+        "releasedAt": "2018-07-29T15:00:00.000Z",
+        "updatedAt": "2026-05-14T15:00:00.000Z",
+        "price": {
+          "currency": "COIN",
+          "current": 1,
+          "regular": 1,
+          "discountRate": 0,
+          "unit": "episode"
+        },
+        "promo": {
+          "freeEpisodes": 1,
+          "completed": false,
+          "text": "[4 → 1코인] 파격할인 이벤트! (12/3 목요일 정오까지)"
         }
       }
     ]
@@ -8598,47 +8238,7 @@
           "waitFreeHours": 3,
           "freeEpisodes": 4,
           "allFree": false,
-          "views": 41321350
-        }
-      }
-    ]
-  },
-  {
-    "key": "이무슨대자연인가",
-    "region": "KR",
-    "title": "이 무슨 대자연인가",
-    "cover": "https://ccdn.lezhin.com/v2/comics/6179963773714432/images/tall.webp?updated=1763451757522&width=440",
-    "authors": [
-      "상덕이"
-    ],
-    "category": "gag",
-    "releasedAt": "2022-08-19T15:00:00.000Z",
-    "updatedAt": "2026-09-11T15:00:00.000Z",
-    "sources": [
-      "lezhin"
-    ],
-    "multiStore": false,
-    "bestRank": 40,
-    "offers": [
-      {
-        "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/mothernature",
-        "title": "이 무슨 대자연인가",
-        "rank": 40,
-        "rankList": "realtime:all",
-        "releasedAt": "2022-08-19T15:00:00.000Z",
-        "updatedAt": "2026-09-11T15:00:00.000Z",
-        "price": {
-          "currency": "COIN",
-          "current": 2,
-          "regular": 2,
-          "discountRate": 0,
-          "unit": "episode"
-        },
-        "promo": {
-          "freeEpisodes": 8,
-          "completed": false,
-          "text": null
+          "views": 41377296
         }
       }
     ]
@@ -8781,7 +8381,47 @@
           "waitFreeHours": 24,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 18092652
+          "views": 18100076
+        }
+      }
+    ]
+  },
+  {
+    "key": "바퀴멘터리",
+    "region": "KR",
+    "title": "바퀴멘터리",
+    "cover": "https://ccdn.lezhin.com/v2/comics/6185833387393024/images/tall.webp?updated=1767835110625&width=440",
+    "authors": [
+      "박바퀴"
+    ],
+    "category": "day",
+    "releasedAt": "2018-06-03T15:00:00.000Z",
+    "updatedAt": "2026-10-27T15:00:00.000Z",
+    "sources": [
+      "lezhin"
+    ],
+    "multiStore": false,
+    "bestRank": 41,
+    "offers": [
+      {
+        "source": "lezhin",
+        "url": "https://www.lezhin.com/ko/comic/baquimentary",
+        "title": "바퀴멘터리",
+        "rank": 41,
+        "rankList": "realtime:all",
+        "releasedAt": "2018-06-03T15:00:00.000Z",
+        "updatedAt": "2026-10-27T15:00:00.000Z",
+        "price": {
+          "currency": "COIN",
+          "current": 1,
+          "regular": 1,
+          "discountRate": 0,
+          "unit": "episode"
+        },
+        "promo": {
+          "freeEpisodes": 2290,
+          "completed": false,
+          "text": null
         }
       }
     ]
@@ -8918,22 +8558,22 @@
           "waitFreeHours": 24,
           "freeEpisodes": 4,
           "allFree": false,
-          "views": 78386666
+          "views": 78393557
         }
       }
     ]
   },
   {
-    "key": "이상하고아리타운",
+    "key": "집착공의인형놀이",
     "region": "KR",
-    "title": "이상하고 아리타운",
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011785917531892/images/tall.webp?updated=1788181698290&width=440",
+    "title": "집착공의 인형놀이",
+    "cover": "https://ccdn.lezhin.com/v2/comics/6082275279437824/images/tall.webp?updated=1786522472269&width=440",
     "authors": [
-      "대빵"
+      "집사스튜디오"
     ],
-    "category": "romance",
-    "releasedAt": "2026-08-31T15:00:00.000Z",
-    "updatedAt": "2026-11-30T15:00:00.000Z",
+    "category": "bl",
+    "releasedAt": "2022-08-10T15:00:00.000Z",
+    "updatedAt": "2026-11-27T15:00:00.000Z",
     "sources": [
       "lezhin"
     ],
@@ -8942,12 +8582,12 @@
     "offers": [
       {
         "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/aritown",
-        "title": "이상하고 아리타운",
+        "url": "https://www.lezhin.com/ko/comic/playing_with_doll",
+        "title": "집착공의 인형놀이",
         "rank": 42,
         "rankList": "realtime:all",
-        "releasedAt": "2026-08-31T15:00:00.000Z",
-        "updatedAt": "2026-11-30T15:00:00.000Z",
+        "releasedAt": "2022-08-10T15:00:00.000Z",
+        "updatedAt": "2026-11-27T15:00:00.000Z",
         "price": {
           "currency": "COIN",
           "current": 2,
@@ -8956,9 +8596,9 @@
           "unit": "episode"
         },
         "promo": {
-          "freeEpisodes": 2,
-          "completed": false,
-          "text": "이벤트! 2화 무료 (12/7 월요일 정오까지)"
+          "freeEpisodes": 5,
+          "completed": true,
+          "text": null
         }
       }
     ]
@@ -9094,49 +8734,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 26680638
-        }
-      }
-    ]
-  },
-  {
-    "key": "레가스",
-    "region": "KR",
-    "title": "레가스 [연재]",
-    "cover": "https://ccdn.lezhin.com/v2/comics/4926773083701248/images/tall.webp?updated=1788327246750&width=440",
-    "authors": [
-      "이끗",
-      "댕멍",
-      "samk"
-    ],
-    "category": "bl",
-    "releasedAt": "2024-09-15T15:00:00.000Z",
-    "updatedAt": "2026-11-29T15:00:00.000Z",
-    "sources": [
-      "lezhin"
-    ],
-    "multiStore": false,
-    "bestRank": 43,
-    "offers": [
-      {
-        "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/regas",
-        "title": "레가스 [연재]",
-        "rank": 43,
-        "rankList": "realtime:all",
-        "releasedAt": "2024-09-15T15:00:00.000Z",
-        "updatedAt": "2026-11-29T15:00:00.000Z",
-        "price": {
-          "currency": "COIN",
-          "current": 3,
-          "regular": 3,
-          "discountRate": 0,
-          "unit": "episode"
-        },
-        "promo": {
-          "freeEpisodes": 4,
-          "completed": false,
-          "text": null
+          "views": 26686907
         }
       }
     ]
@@ -9278,22 +8876,23 @@
           "waitFreeHours": 24,
           "freeEpisodes": 5,
           "allFree": true,
-          "views": 1370198
+          "views": 1370239
         }
       }
     ]
   },
   {
-    "key": "매운맛커플",
+    "key": "소꿉친구의가이드가되었다",
     "region": "KR",
-    "title": "매운맛 커플",
-    "cover": "https://ccdn.lezhin.com/v2/comics/5758960471965696/images/tall.webp?updated=1771934851800&width=440",
+    "title": "소꿉친구의 가이드가 되었다 [연재]",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011745902996743/images/tall.webp?updated=1782804702373&width=440",
     "authors": [
-      "깜지루"
+      "크리스피피쉬",
+      "2396스튜디오"
     ],
-    "category": "day",
-    "releasedAt": "2022-04-07T15:00:00.000Z",
-    "updatedAt": "2026-11-25T15:00:00.000Z",
+    "category": "bl",
+    "releasedAt": "2025-05-15T15:00:00.000Z",
+    "updatedAt": "2026-11-26T15:00:00.000Z",
     "sources": [
       "lezhin"
     ],
@@ -9302,21 +8901,21 @@
     "offers": [
       {
         "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/hotcouple",
-        "title": "매운맛 커플",
+        "url": "https://www.lezhin.com/ko/comic/sokkupguide",
+        "title": "소꿉친구의 가이드가 되었다 [연재]",
         "rank": 44,
         "rankList": "realtime:all",
-        "releasedAt": "2022-04-07T15:00:00.000Z",
-        "updatedAt": "2026-11-25T15:00:00.000Z",
+        "releasedAt": "2025-05-15T15:00:00.000Z",
+        "updatedAt": "2026-11-26T15:00:00.000Z",
         "price": {
           "currency": "COIN",
-          "current": 2,
-          "regular": 2,
+          "current": 3,
+          "regular": 3,
           "discountRate": 0,
           "unit": "episode"
         },
         "promo": {
-          "freeEpisodes": 16,
+          "freeEpisodes": 2,
           "completed": false,
           "text": null
         }
@@ -9456,22 +9055,22 @@
           "waitFreeHours": 24,
           "freeEpisodes": 5,
           "allFree": false,
-          "views": 152759409
+          "views": 152770116
         }
       }
     ]
   },
   {
-    "key": "바퀴멘터리",
+    "key": "나의천사를찾아서",
     "region": "KR",
-    "title": "바퀴멘터리",
-    "cover": "https://ccdn.lezhin.com/v2/comics/6185833387393024/images/tall.webp?updated=1767835110625&width=440",
+    "title": "나의 천사를 찾아서 [연재]",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011787560084508/images/tall.webp?updated=1792406513883&width=440",
     "authors": [
-      "박바퀴"
+      "엠구M9"
     ],
-    "category": "day",
-    "releasedAt": "2018-06-03T15:00:00.000Z",
-    "updatedAt": "2026-10-27T15:00:00.000Z",
+    "category": "bl",
+    "releasedAt": "2026-09-05T15:00:00.000Z",
+    "updatedAt": "2026-11-28T15:00:00.000Z",
     "sources": [
       "lezhin"
     ],
@@ -9480,21 +9079,21 @@
     "offers": [
       {
         "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/baquimentary",
-        "title": "바퀴멘터리",
+        "url": "https://www.lezhin.com/ko/comic/find_angel",
+        "title": "나의 천사를 찾아서 [연재]",
         "rank": 45,
         "rankList": "realtime:all",
-        "releasedAt": "2018-06-03T15:00:00.000Z",
-        "updatedAt": "2026-10-27T15:00:00.000Z",
+        "releasedAt": "2026-09-05T15:00:00.000Z",
+        "updatedAt": "2026-11-28T15:00:00.000Z",
         "price": {
           "currency": "COIN",
-          "current": 1,
-          "regular": 1,
+          "current": 3,
+          "regular": 3,
           "discountRate": 0,
           "unit": "episode"
         },
         "promo": {
-          "freeEpisodes": 2290,
+          "freeEpisodes": 1,
           "completed": false,
           "text": null
         }
@@ -9637,7 +9236,7 @@
           "waitFreeHours": 3,
           "freeEpisodes": 5,
           "allFree": false,
-          "views": 182989617
+          "views": 183008234
         }
       }
     ]
@@ -9724,49 +9323,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 4,
           "allFree": false,
-          "views": 5447814
-        }
-      }
-    ]
-  },
-  {
-    "key": "만져도돼",
-    "region": "KR",
-    "title": "만져도 돼? [개정판]",
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011740422353993/images/tall.webp?updated=1768269166616&width=440",
-    "authors": [
-      "망나뇽",
-      "라에",
-      "차가울(미캉)"
-    ],
-    "category": "romance",
-    "releasedAt": "2025-03-03T15:00:00.000Z",
-    "updatedAt": "2026-01-16T15:00:00.000Z",
-    "sources": [
-      "lezhin"
-    ],
-    "multiStore": false,
-    "bestRank": 47,
-    "offers": [
-      {
-        "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/can_i_touch_you_15",
-        "title": "만져도 돼? [개정판]",
-        "rank": 47,
-        "rankList": "realtime:all",
-        "releasedAt": "2025-03-03T15:00:00.000Z",
-        "updatedAt": "2026-01-16T15:00:00.000Z",
-        "price": {
-          "currency": "COIN",
-          "current": 3,
-          "regular": 3,
-          "discountRate": 0,
-          "unit": "episode"
-        },
-        "promo": {
-          "freeEpisodes": 1,
-          "completed": false,
-          "text": null
+          "views": 5455494
         }
       }
     ]
@@ -9821,6 +9378,48 @@
     ]
   },
   {
+    "key": "흑집사",
+    "region": "KR",
+    "title": "흑집사",
+    "cover": "https://img.ridicdn.net/cover/505113082/large#1",
+    "authors": [
+      "토보소 야나"
+    ],
+    "category": "판타지/SF / 드라마 / 만화 e북",
+    "releasedAt": "2015-07-29T15:00:00.000Z",
+    "updatedAt": "2026-11-22T15:00:00.000Z",
+    "sources": [
+      "ridi"
+    ],
+    "multiStore": false,
+    "bestRank": 48,
+    "offers": [
+      {
+        "source": "ridi",
+        "url": "https://ridibooks.com/books/505004410",
+        "title": "흑집사 1권",
+        "rank": 48,
+        "rankList": "comic:monthly",
+        "releasedAt": "2015-07-29T15:00:00.000Z",
+        "updatedAt": "2026-11-22T15:00:00.000Z",
+        "price": {
+          "currency": "KRW",
+          "current": 3800,
+          "regular": 3800,
+          "discountRate": 0,
+          "unit": "volume",
+          "seriesTotal": {
+            "current": 133000,
+            "regular": 133000,
+            "count": 35
+          },
+          "rentalTotal": null
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
     "key": "키몽의강원관광두레여행기만나보자강원특별자치도",
     "region": "KR",
     "title": "키몽의 강원관광두레 여행기 - 만나보자! 강원특별자치도!",
@@ -9858,7 +9457,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 3,
           "allFree": true,
-          "views": 454007
+          "views": 458930
         }
       }
     ]
@@ -9997,7 +9596,47 @@
           "waitFreeHours": 24,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 602264
+          "views": 608801
+        }
+      }
+    ]
+  },
+  {
+    "key": "불멸의날들",
+    "region": "KR",
+    "title": "불멸의 날들",
+    "cover": "https://ccdn.lezhin.com/v2/comics/5308438415671296/images/tall.webp?updated=1776994538655&width=440",
+    "authors": [
+      "허긴개"
+    ],
+    "category": "action",
+    "releasedAt": "2016-10-07T15:00:00.000Z",
+    "updatedAt": "2026-09-25T15:00:00.000Z",
+    "sources": [
+      "lezhin"
+    ],
+    "multiStore": false,
+    "bestRank": 49,
+    "offers": [
+      {
+        "source": "lezhin",
+        "url": "https://www.lezhin.com/ko/comic/ImmortalDays",
+        "title": "불멸의 날들",
+        "rank": 49,
+        "rankList": "realtime:all",
+        "releasedAt": "2016-10-07T15:00:00.000Z",
+        "updatedAt": "2026-09-25T15:00:00.000Z",
+        "price": {
+          "currency": "COIN",
+          "current": 3,
+          "regular": 3,
+          "discountRate": 0,
+          "unit": "episode"
+        },
+        "promo": {
+          "freeEpisodes": 258,
+          "completed": false,
+          "text": "이벤트! 258화 무료 (12/7 월요일 정오까지)"
         }
       }
     ]
@@ -10139,23 +9778,22 @@
           "waitFreeHours": 24,
           "freeEpisodes": 16,
           "allFree": false,
-          "views": 203917783
+          "views": 203925891
         }
       }
     ]
   },
   {
-    "key": "강우주의보",
+    "key": "옆자리짝꿍의비밀",
     "region": "KR",
-    "title": "강우주의보 [개정판]",
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011792662049862/images/tall.webp?updated=1794307516531&width=440",
+    "title": "옆자리 짝꿍의 비밀",
+    "cover": "https://ccdn.lezhin.com/v2/comics/6127795410632704/images/tall.webp?updated=1788906126963&width=440",
     "authors": [
-      "살원",
-      "감자농부"
+      "채군"
     ],
-    "category": "bl",
-    "releasedAt": "2026-11-10T15:00:00.000Z",
-    "updatedAt": "2026-11-10T15:00:00.000Z",
+    "category": "school",
+    "releasedAt": "2022-05-20T15:00:00.000Z",
+    "updatedAt": "2026-04-10T15:00:00.000Z",
     "sources": [
       "lezhin"
     ],
@@ -10164,21 +9802,21 @@
     "offers": [
       {
         "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/rain_warning_15",
-        "title": "강우주의보 [개정판]",
+        "url": "https://www.lezhin.com/ko/comic/secretofjjak",
+        "title": "옆자리 짝꿍의 비밀",
         "rank": 50,
         "rankList": "realtime:all",
-        "releasedAt": "2026-11-10T15:00:00.000Z",
-        "updatedAt": "2026-11-10T15:00:00.000Z",
+        "releasedAt": "2022-05-20T15:00:00.000Z",
+        "updatedAt": "2026-04-10T15:00:00.000Z",
         "price": {
           "currency": "COIN",
-          "current": 3,
-          "regular": 3,
+          "current": 2,
+          "regular": 2,
           "discountRate": 0,
           "unit": "episode"
         },
         "promo": {
-          "freeEpisodes": 2,
+          "freeEpisodes": 16,
           "completed": true,
           "text": null
         }
@@ -10315,7 +9953,47 @@
           "waitFreeHours": 1,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 38507221
+          "views": 38544847
+        }
+      }
+    ]
+  },
+  {
+    "key": "애증의밤",
+    "region": "KR",
+    "title": "애증의 밤",
+    "cover": "https://ccdn.lezhin.com/v2/comics/6036937790652416/images/tall.webp?updated=1770619078514&width=440",
+    "authors": [
+      "Cynnie"
+    ],
+    "category": "bl",
+    "releasedAt": "2024-09-04T15:00:00.000Z",
+    "updatedAt": "2026-02-02T15:00:00.000Z",
+    "sources": [
+      "lezhin"
+    ],
+    "multiStore": false,
+    "bestRank": 51,
+    "offers": [
+      {
+        "source": "lezhin",
+        "url": "https://www.lezhin.com/ko/comic/night_of_lovehate",
+        "title": "애증의 밤",
+        "rank": 51,
+        "rankList": "realtime:all",
+        "releasedAt": "2024-09-04T15:00:00.000Z",
+        "updatedAt": "2026-02-02T15:00:00.000Z",
+        "price": {
+          "currency": "COIN",
+          "current": 3,
+          "regular": 3,
+          "discountRate": 0,
+          "unit": "episode"
+        },
+        "promo": {
+          "freeEpisodes": 2,
+          "completed": true,
+          "text": null
         }
       }
     ]
@@ -10452,7 +10130,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 4,
           "allFree": false,
-          "views": 13428056
+          "views": 13443384
         }
       }
     ]
@@ -10589,7 +10267,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 18,
           "allFree": false,
-          "views": 43655488
+          "views": 43659381
         }
       }
     ]
@@ -10690,6 +10368,46 @@
     ]
   },
   {
+    "key": "오크의포로가된엘프여사령관",
+    "region": "KR",
+    "title": "오크의 포로가 된 엘프 여사령관",
+    "cover": "https://ccdn.lezhin.com/v2/comics/6093218132590592/images/tall.webp?updated=1780029022644&width=440",
+    "authors": [
+      "삭둑"
+    ],
+    "category": "fantasy",
+    "releasedAt": "2021-10-27T15:00:00.000Z",
+    "updatedAt": "2026-05-22T15:00:00.000Z",
+    "sources": [
+      "lezhin"
+    ],
+    "multiStore": false,
+    "bestRank": 54,
+    "offers": [
+      {
+        "source": "lezhin",
+        "url": "https://www.lezhin.com/ko/comic/totokkan",
+        "title": "오크의 포로가 된 엘프 여사령관",
+        "rank": 54,
+        "rankList": "realtime:all",
+        "releasedAt": "2021-10-27T15:00:00.000Z",
+        "updatedAt": "2026-05-22T15:00:00.000Z",
+        "price": {
+          "currency": "COIN",
+          "current": 3,
+          "regular": 3,
+          "discountRate": 0,
+          "unit": "episode"
+        },
+        "promo": {
+          "freeEpisodes": 11,
+          "completed": true,
+          "text": "11화부터 232화까지 24시간마다 1화 무료"
+        }
+      }
+    ]
+  },
+  {
     "key": "영애는여유를소망한다",
     "region": "KR",
     "title": "영애는 여유를 소망한다.",
@@ -10729,6 +10447,46 @@
           "rentalTotal": null
         },
         "promo": null
+      }
+    ]
+  },
+  {
+    "key": "매운맛커플",
+    "region": "KR",
+    "title": "매운맛 커플",
+    "cover": "https://ccdn.lezhin.com/v2/comics/5758960471965696/images/tall.webp?updated=1771934851800&width=440",
+    "authors": [
+      "깜지루"
+    ],
+    "category": "day",
+    "releasedAt": "2022-04-07T15:00:00.000Z",
+    "updatedAt": "2026-11-25T15:00:00.000Z",
+    "sources": [
+      "lezhin"
+    ],
+    "multiStore": false,
+    "bestRank": 55,
+    "offers": [
+      {
+        "source": "lezhin",
+        "url": "https://www.lezhin.com/ko/comic/hotcouple",
+        "title": "매운맛 커플",
+        "rank": 55,
+        "rankList": "realtime:all",
+        "releasedAt": "2022-04-07T15:00:00.000Z",
+        "updatedAt": "2026-11-25T15:00:00.000Z",
+        "price": {
+          "currency": "COIN",
+          "current": 2,
+          "regular": 2,
+          "discountRate": 0,
+          "unit": "episode"
+        },
+        "promo": {
+          "freeEpisodes": 16,
+          "completed": false,
+          "text": null
+        }
       }
     ]
   },
@@ -10862,7 +10620,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 46409751
+          "views": 46416283
         }
       }
     ]
@@ -10999,7 +10757,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 5,
           "allFree": false,
-          "views": 17425909
+          "views": 17434340
         }
       }
     ]
@@ -11137,7 +10895,7 @@
           "waitFreeHours": 1,
           "freeEpisodes": 4,
           "allFree": false,
-          "views": 40703981
+          "views": 40736406
         }
       }
     ]
@@ -11276,7 +11034,50 @@
           "waitFreeHours": 24,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 610140
+          "views": 615218
+        }
+      }
+    ]
+  },
+  {
+    "key": "미친개도련님만들기",
+    "region": "KR",
+    "title": "미친개 도련님 만들기 [연재]",
+    "cover": "https://ccdn.lezhin.com/v2/comics/5019476033732608/images/tall.webp?updated=1793270400440&width=440",
+    "authors": [
+      "물만물",
+      "이노",
+      "주시하",
+      "레이블 레드"
+    ],
+    "category": "romance",
+    "releasedAt": "2024-08-06T15:00:00.000Z",
+    "updatedAt": "2026-11-24T15:00:00.000Z",
+    "sources": [
+      "lezhin"
+    ],
+    "multiStore": false,
+    "bestRank": 59,
+    "offers": [
+      {
+        "source": "lezhin",
+        "url": "https://www.lezhin.com/ko/comic/crazy_dog",
+        "title": "미친개 도련님 만들기 [연재]",
+        "rank": 59,
+        "rankList": "realtime:all",
+        "releasedAt": "2024-08-06T15:00:00.000Z",
+        "updatedAt": "2026-11-24T15:00:00.000Z",
+        "price": {
+          "currency": "COIN",
+          "current": 3,
+          "regular": 3,
+          "discountRate": 0,
+          "unit": "episode"
+        },
+        "promo": {
+          "freeEpisodes": 4,
+          "completed": false,
+          "text": null
         }
       }
     ]
@@ -11374,6 +11175,47 @@
     ]
   },
   {
+    "key": "공과사를구분하자",
+    "region": "KR",
+    "title": "공과 사를 구분하자 [개정판]",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011776305273376/images/tall.webp?updated=1778496116251&width=440",
+    "authors": [
+      "너굴",
+      "희녕"
+    ],
+    "category": "romance",
+    "releasedAt": "2026-05-13T15:00:00.000Z",
+    "updatedAt": "2026-05-13T15:00:00.000Z",
+    "sources": [
+      "lezhin"
+    ],
+    "multiStore": false,
+    "bestRank": 60,
+    "offers": [
+      {
+        "source": "lezhin",
+        "url": "https://www.lezhin.com/ko/comic/public_and_private_15",
+        "title": "공과 사를 구분하자 [개정판]",
+        "rank": 60,
+        "rankList": "realtime:all",
+        "releasedAt": "2026-05-13T15:00:00.000Z",
+        "updatedAt": "2026-05-13T15:00:00.000Z",
+        "price": {
+          "currency": "COIN",
+          "current": 1,
+          "regular": 1,
+          "discountRate": 0,
+          "unit": "episode"
+        },
+        "promo": {
+          "freeEpisodes": 2,
+          "completed": true,
+          "text": "[4 → 1코인] 파격할인 이벤트! (12/3 목요일 정오까지)"
+        }
+      }
+    ]
+  },
+  {
     "key": "내약혼자의애인을찾습니다",
     "region": "KR",
     "title": "내 약혼자의 애인을 찾습니다",
@@ -11413,22 +11255,24 @@
           "waitFreeHours": 24,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 507412
+          "views": 514813
         }
       }
     ]
   },
   {
-    "key": "30일후",
+    "key": "오버타임",
     "region": "KR",
-    "title": "30일 후",
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011792462135441/images/tall.webp?updated=1794576748806&width=440",
+    "title": "오버타임 [개정판]",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011751269041440/images/tall.webp?updated=1768536204889&width=440",
     "authors": [
-      "백프로"
+      "설기",
+      "이매",
+      "문정민"
     ],
-    "category": "drama",
-    "releasedAt": "2026-11-23T15:00:00.000Z",
-    "updatedAt": "2026-11-23T15:00:00.000Z",
+    "category": "romance",
+    "releasedAt": "2025-07-21T15:00:00.000Z",
+    "updatedAt": "2026-01-10T15:00:00.000Z",
     "sources": [
       "lezhin"
     ],
@@ -11437,21 +11281,21 @@
     "offers": [
       {
         "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/in_30_days",
-        "title": "30일 후",
+        "url": "https://www.lezhin.com/ko/comic/overtime_15",
+        "title": "오버타임 [개정판]",
         "rank": 62,
         "rankList": "realtime:all",
-        "releasedAt": "2026-11-23T15:00:00.000Z",
-        "updatedAt": "2026-11-23T15:00:00.000Z",
+        "releasedAt": "2025-07-21T15:00:00.000Z",
+        "updatedAt": "2026-01-10T15:00:00.000Z",
         "price": {
           "currency": "COIN",
-          "current": 2,
-          "regular": 2,
+          "current": 3,
+          "regular": 3,
           "discountRate": 0,
           "unit": "episode"
         },
         "promo": {
-          "freeEpisodes": 7,
+          "freeEpisodes": 3,
           "completed": true,
           "text": null
         }
@@ -11498,7 +11342,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 484178
+          "views": 508095
         }
       }
     ]
@@ -11543,7 +11387,7 @@
           "waitFreeHours": 3,
           "freeEpisodes": 22,
           "allFree": false,
-          "views": 102847907
+          "views": 102860604
         }
       }
     ]
@@ -11588,7 +11432,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 1537998
+          "views": 1539439
         }
       }
     ]
@@ -11632,7 +11476,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 4,
           "allFree": false,
-          "views": 15159839
+          "views": 15180997
         }
       }
     ]
@@ -11676,7 +11520,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 4,
           "allFree": false,
-          "views": 431479
+          "views": 432009
         }
       }
     ]
@@ -11721,47 +11565,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 3319564
-        }
-      }
-    ]
-  },
-  {
-    "key": "그림자의영역",
-    "region": "KR",
-    "title": "그림자의 영역 [개정판]",
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011787812342431/images/tall.webp?updated=1790936951667&width=440",
-    "authors": [
-      "리런"
-    ],
-    "category": "bl",
-    "releasedAt": "2026-10-02T15:00:00.000Z",
-    "updatedAt": "2026-10-02T15:00:00.000Z",
-    "sources": [
-      "lezhin"
-    ],
-    "multiStore": false,
-    "bestRank": 68,
-    "offers": [
-      {
-        "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/shadow_domain_15",
-        "title": "그림자의 영역 [개정판]",
-        "rank": 68,
-        "rankList": "realtime:all",
-        "releasedAt": "2026-10-02T15:00:00.000Z",
-        "updatedAt": "2026-10-02T15:00:00.000Z",
-        "price": {
-          "currency": "COIN",
-          "current": 3,
-          "regular": 3,
-          "discountRate": 0,
-          "unit": "episode"
-        },
-        "promo": {
-          "freeEpisodes": 3,
-          "completed": true,
-          "text": null
+          "views": 3323685
         }
       }
     ]
@@ -11806,48 +11610,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 4,
           "allFree": false,
-          "views": 18053200
-        }
-      }
-    ]
-  },
-  {
-    "key": "점잖은헌터님의아찔한시스템",
-    "region": "KR",
-    "title": "점잖은 헌터님의 아찔한 시스템",
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011774514411687/images/tall.webp?updated=1794371267802&width=440",
-    "authors": [
-      "Snap Studio&L.J",
-      "드래곤엠스튜디오"
-    ],
-    "category": "fantasy",
-    "releasedAt": "2026-04-03T15:00:00.000Z",
-    "updatedAt": "2026-11-06T15:00:00.000Z",
-    "sources": [
-      "lezhin"
-    ],
-    "multiStore": false,
-    "bestRank": 70,
-    "offers": [
-      {
-        "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/gentle_hunter_sys",
-        "title": "점잖은 헌터님의 아찔한 시스템",
-        "rank": 70,
-        "rankList": "realtime:all",
-        "releasedAt": "2026-04-03T15:00:00.000Z",
-        "updatedAt": "2026-11-06T15:00:00.000Z",
-        "price": {
-          "currency": "COIN",
-          "current": 3,
-          "regular": 3,
-          "discountRate": 0,
-          "unit": "episode"
-        },
-        "promo": {
-          "freeEpisodes": 3,
-          "completed": true,
-          "text": null
+          "views": 18058663
         }
       }
     ]
@@ -11893,7 +11656,48 @@
           "waitFreeHours": 24,
           "freeEpisodes": 4,
           "allFree": false,
-          "views": 12601773
+          "views": 12605706
+        }
+      }
+    ]
+  },
+  {
+    "key": "몸캠bj의이중생활",
+    "region": "KR",
+    "title": "몸캠 BJ의 이중생활 [연재]",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011776929129080/images/tall.webp?updated=1778237268630&width=440",
+    "authors": [
+      "Lasso",
+      "스튜디오계동"
+    ],
+    "category": "bl",
+    "releasedAt": "2026-05-08T15:00:00.000Z",
+    "updatedAt": "2026-11-29T15:00:00.000Z",
+    "sources": [
+      "lezhin"
+    ],
+    "multiStore": false,
+    "bestRank": 71,
+    "offers": [
+      {
+        "source": "lezhin",
+        "url": "https://www.lezhin.com/ko/comic/momcam_bj",
+        "title": "몸캠 BJ의 이중생활 [연재]",
+        "rank": 71,
+        "rankList": "realtime:all",
+        "releasedAt": "2026-05-08T15:00:00.000Z",
+        "updatedAt": "2026-11-29T15:00:00.000Z",
+        "price": {
+          "currency": "COIN",
+          "current": 2,
+          "regular": 2,
+          "discountRate": 0,
+          "unit": "episode"
+        },
+        "promo": {
+          "freeEpisodes": 3,
+          "completed": false,
+          "text": null
         }
       }
     ]
@@ -11937,47 +11741,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 26,
           "allFree": false,
-          "views": 122598490
-        }
-      }
-    ]
-  },
-  {
-    "key": "요신기",
-    "region": "KR",
-    "title": "요신기 [연재]",
-    "cover": "https://ccdn.lezhin.com/v2/comics/6413212810805248/images/tall.webp?updated=1663814275401&width=440",
-    "authors": [
-      "아이리더"
-    ],
-    "category": "action",
-    "releasedAt": "2022-09-24T15:00:00.000Z",
-    "updatedAt": "2026-11-29T15:00:00.000Z",
-    "sources": [
-      "lezhin"
-    ],
-    "multiStore": false,
-    "bestRank": 72,
-    "offers": [
-      {
-        "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/yosingi",
-        "title": "요신기 [연재]",
-        "rank": 72,
-        "rankList": "realtime:all",
-        "releasedAt": "2022-09-24T15:00:00.000Z",
-        "updatedAt": "2026-11-29T15:00:00.000Z",
-        "price": {
-          "currency": "COIN",
-          "current": 1,
-          "regular": 1,
-          "discountRate": 0,
-          "unit": "episode"
-        },
-        "promo": {
-          "freeEpisodes": 10,
-          "completed": false,
-          "text": "[3 → 1코인] 파격할인 이벤트! (12/7 월요일 정오까지)"
+          "views": 122607789
         }
       }
     ]
@@ -12022,50 +11786,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 9845842
-        }
-      }
-    ]
-  },
-  {
-    "key": "황제의비서는살아남고싶습니다",
-    "region": "KR",
-    "title": "황제의 비서는 살아남고 싶습니다",
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011793165283449/images/tall.webp?updated=1793886772889&width=440",
-    "authors": [
-      "이미이",
-      "MOL",
-      "궁야",
-      "주초나"
-    ],
-    "category": "romance",
-    "releasedAt": "2026-11-11T15:00:00.000Z",
-    "updatedAt": "2026-11-11T15:00:00.000Z",
-    "sources": [
-      "lezhin"
-    ],
-    "multiStore": false,
-    "bestRank": 73,
-    "offers": [
-      {
-        "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/hwangjeui_biseo",
-        "title": "황제의 비서는 살아남고 싶습니다",
-        "rank": 73,
-        "rankList": "realtime:all",
-        "releasedAt": "2026-11-11T15:00:00.000Z",
-        "updatedAt": "2026-11-11T15:00:00.000Z",
-        "price": {
-          "currency": "COIN",
-          "current": 3,
-          "regular": 3,
-          "discountRate": 0,
-          "unit": "episode"
-        },
-        "promo": {
-          "freeEpisodes": 3,
-          "completed": true,
-          "text": null
+          "views": 9848266
         }
       }
     ]
@@ -12109,7 +11830,7 @@
           "waitFreeHours": 3,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 13581358
+          "views": 13600684
         }
       }
     ]
@@ -12154,7 +11875,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 14,
           "allFree": false,
-          "views": 157392188
+          "views": 157403601
         }
       }
     ]
@@ -12199,47 +11920,7 @@
           "waitFreeHours": 3,
           "freeEpisodes": 30,
           "allFree": false,
-          "views": 43599758
-        }
-      }
-    ]
-  },
-  {
-    "key": "음지탐구보고서",
-    "region": "KR",
-    "title": "음지탐구보고서",
-    "cover": "https://ccdn.lezhin.com/v2/comics/5596969058500608/images/tall.webp?updated=1786806614440&width=440",
-    "authors": [
-      "양말젤리"
-    ],
-    "category": "gag",
-    "releasedAt": "2023-01-28T15:00:00.000Z",
-    "updatedAt": "2026-09-10T15:00:00.000Z",
-    "sources": [
-      "lezhin"
-    ],
-    "multiStore": false,
-    "bestRank": 76,
-    "offers": [
-      {
-        "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/shady_research_report",
-        "title": "음지탐구보고서",
-        "rank": 76,
-        "rankList": "realtime:all",
-        "releasedAt": "2023-01-28T15:00:00.000Z",
-        "updatedAt": "2026-09-10T15:00:00.000Z",
-        "price": {
-          "currency": "COIN",
-          "current": 3,
-          "regular": 3,
-          "discountRate": 0,
-          "unit": "episode"
-        },
-        "promo": {
-          "freeEpisodes": 4,
-          "completed": false,
-          "text": null
+          "views": 43684088
         }
       }
     ]
@@ -12283,7 +11964,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 8883555
+          "views": 8887131
         }
       }
     ]
@@ -12328,7 +12009,89 @@
           "waitFreeHours": 24,
           "freeEpisodes": 6,
           "allFree": false,
-          "views": 163306055
+          "views": 163310237
+        }
+      }
+    ]
+  },
+  {
+    "key": "이웃집할아버지",
+    "region": "KR",
+    "title": "이웃집 할아버지",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011795493159551/images/tall.webp?updated=1795512767403&width=440",
+    "authors": [
+      "코이케 노쿠토",
+      "마나부"
+    ],
+    "category": "mystery",
+    "releasedAt": "2026-11-26T15:00:00.000Z",
+    "updatedAt": "2026-11-26T15:00:00.000Z",
+    "sources": [
+      "lezhin"
+    ],
+    "multiStore": false,
+    "bestRank": 78,
+    "offers": [
+      {
+        "source": "lezhin",
+        "url": "https://www.lezhin.com/ko/comic/neighbor_grandpa",
+        "title": "이웃집 할아버지",
+        "rank": 78,
+        "rankList": "realtime:all",
+        "releasedAt": "2026-11-26T15:00:00.000Z",
+        "updatedAt": "2026-11-26T15:00:00.000Z",
+        "price": {
+          "currency": "COIN",
+          "current": 4,
+          "regular": 4,
+          "discountRate": 0,
+          "unit": "episode"
+        },
+        "promo": {
+          "freeEpisodes": 1,
+          "completed": false,
+          "text": null
+        }
+      }
+    ]
+  },
+  {
+    "key": "대충연애하다가",
+    "region": "KR",
+    "title": "대충 연애하다가",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011794268632296/images/tall.webp?updated=1795743657307&width=440",
+    "authors": [
+      "더덕이",
+      "주바"
+    ],
+    "category": "romance",
+    "releasedAt": "2026-11-30T15:00:00.000Z",
+    "updatedAt": "2026-11-30T15:00:00.000Z",
+    "sources": [
+      "lezhin"
+    ],
+    "multiStore": false,
+    "bestRank": 79,
+    "offers": [
+      {
+        "source": "lezhin",
+        "url": "https://www.lezhin.com/ko/comic/casual_dating",
+        "title": "대충 연애하다가",
+        "rank": 79,
+        "rankList": "realtime:all",
+        "releasedAt": "2026-11-30T15:00:00.000Z",
+        "updatedAt": "2026-11-30T15:00:00.000Z",
+        "price": {
+          "currency": "COIN",
+          "current": 2,
+          "regular": 2,
+          "discountRate": 0,
+          "unit": "episode"
+        },
+        "promo": {
+          "freeEpisodes": 3,
+          "completed": true,
+          "text": "[3 → 2코인] 파격할인 이벤트! (12/10 목요일 정오까지)"
         }
       }
     ]
@@ -12372,7 +12135,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 8137737
+          "views": 8142338
         }
       }
     ]
@@ -12417,7 +12180,7 @@
           "waitFreeHours": 3,
           "freeEpisodes": 4,
           "allFree": false,
-          "views": 24677341
+          "views": 24694012
         }
       }
     ]
@@ -12463,7 +12226,7 @@
           "waitFreeHours": 3,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 2992537
+          "views": 3002322
         }
       }
     ]
@@ -12507,7 +12270,7 @@
           "waitFreeHours": 3,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 16024067
+          "views": 16039347
         }
       }
     ]
@@ -12552,7 +12315,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 7749256
+          "views": 7753608
         }
       }
     ]
@@ -12597,7 +12360,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 14,
           "allFree": false,
-          "views": 16283499
+          "views": 16286655
         }
       }
     ]
@@ -12643,47 +12406,7 @@
           "waitFreeHours": 3,
           "freeEpisodes": 6,
           "allFree": false,
-          "views": 31516143
-        }
-      }
-    ]
-  },
-  {
-    "key": "나의천사를찾아서",
-    "region": "KR",
-    "title": "나의 천사를 찾아서 [연재]",
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011787560084508/images/tall.webp?updated=1792406513883&width=440",
-    "authors": [
-      "엠구M9"
-    ],
-    "category": "bl",
-    "releasedAt": "2026-09-05T15:00:00.000Z",
-    "updatedAt": "2026-11-28T15:00:00.000Z",
-    "sources": [
-      "lezhin"
-    ],
-    "multiStore": false,
-    "bestRank": 88,
-    "offers": [
-      {
-        "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/find_angel",
-        "title": "나의 천사를 찾아서 [연재]",
-        "rank": 88,
-        "rankList": "realtime:all",
-        "releasedAt": "2026-09-05T15:00:00.000Z",
-        "updatedAt": "2026-11-28T15:00:00.000Z",
-        "price": {
-          "currency": "COIN",
-          "current": 3,
-          "regular": 3,
-          "discountRate": 0,
-          "unit": "episode"
-        },
-        "promo": {
-          "freeEpisodes": 1,
-          "completed": false,
-          "text": null
+          "views": 31527524
         }
       }
     ]
@@ -12729,48 +12452,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 31853840
-        }
-      }
-    ]
-  },
-  {
-    "key": "아이는가만둬요",
-    "region": "KR",
-    "title": "아이는 가만둬요 [개정판]",
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011793175704835/images/tall.webp?updated=1794299470250&width=440",
-    "authors": [
-      "레드피치스튜디오",
-      "애디스"
-    ],
-    "category": "romance",
-    "releasedAt": "2026-11-16T15:00:00.000Z",
-    "updatedAt": "2026-11-16T15:00:00.000Z",
-    "sources": [
-      "lezhin"
-    ],
-    "multiStore": false,
-    "bestRank": 89,
-    "offers": [
-      {
-        "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/leave_the_child_15",
-        "title": "아이는 가만둬요 [개정판]",
-        "rank": 89,
-        "rankList": "realtime:all",
-        "releasedAt": "2026-11-16T15:00:00.000Z",
-        "updatedAt": "2026-11-16T15:00:00.000Z",
-        "price": {
-          "currency": "COIN",
-          "current": 3,
-          "regular": 3,
-          "discountRate": 0,
-          "unit": "episode"
-        },
-        "promo": {
-          "freeEpisodes": 1,
-          "completed": true,
-          "text": "[4 → 3코인] 파격할인 이벤트! (12/1 화요일 정오까지)"
+          "views": 31860949
         }
       }
     ]
@@ -12815,7 +12497,47 @@
           "waitFreeHours": 3,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 9544199
+          "views": 9553598
+        }
+      }
+    ]
+  },
+  {
+    "key": "나좀바라봐줘",
+    "region": "KR",
+    "title": "나 좀 바라봐 줘 [연재]",
+    "cover": "https://ccdn.lezhin.com/v2/comics/5301385473228800/images/tall.webp?updated=1723429164442&width=440",
+    "authors": [
+      "Whale"
+    ],
+    "category": "romance",
+    "releasedAt": "2024-08-14T15:00:00.000Z",
+    "updatedAt": "2026-11-24T15:00:00.000Z",
+    "sources": [
+      "lezhin"
+    ],
+    "multiStore": false,
+    "bestRank": 90,
+    "offers": [
+      {
+        "source": "lezhin",
+        "url": "https://www.lezhin.com/ko/comic/plz_look_at_me",
+        "title": "나 좀 바라봐 줘 [연재]",
+        "rank": 90,
+        "rankList": "realtime:all",
+        "releasedAt": "2024-08-14T15:00:00.000Z",
+        "updatedAt": "2026-11-24T15:00:00.000Z",
+        "price": {
+          "currency": "COIN",
+          "current": 3,
+          "regular": 3,
+          "discountRate": 0,
+          "unit": "episode"
+        },
+        "promo": {
+          "freeEpisodes": 3,
+          "completed": false,
+          "text": null
         }
       }
     ]
@@ -12859,24 +12581,23 @@
           "waitFreeHours": 24,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 7456214
+          "views": 7458633
         }
       }
     ]
   },
   {
-    "key": "나를잡아먹지말아줘",
+    "key": "강우주의보",
     "region": "KR",
-    "title": "나를 잡아먹지 말아줘",
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011787733433260/images/tall.webp?updated=1789385015420&width=440",
+    "title": "강우주의보 [개정판]",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011792662049862/images/tall.webp?updated=1794307516531&width=440",
     "authors": [
-      "백지연",
-      "철갑상어",
-      "사하"
+      "살원",
+      "감자농부"
     ],
-    "category": "romance",
-    "releasedAt": "2026-09-16T15:00:00.000Z",
-    "updatedAt": "2026-09-16T15:00:00.000Z",
+    "category": "bl",
+    "releasedAt": "2026-11-10T15:00:00.000Z",
+    "updatedAt": "2026-11-10T15:00:00.000Z",
     "sources": [
       "lezhin"
     ],
@@ -12885,64 +12606,22 @@
     "offers": [
       {
         "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/dont_eat_me_plz",
-        "title": "나를 잡아먹지 말아줘",
+        "url": "https://www.lezhin.com/ko/comic/rain_warning_15",
+        "title": "강우주의보 [개정판]",
         "rank": 91,
         "rankList": "realtime:all",
-        "releasedAt": "2026-09-16T15:00:00.000Z",
-        "updatedAt": "2026-09-16T15:00:00.000Z",
+        "releasedAt": "2026-11-10T15:00:00.000Z",
+        "updatedAt": "2026-11-10T15:00:00.000Z",
         "price": {
           "currency": "COIN",
-          "current": 4,
-          "regular": 4,
+          "current": 3,
+          "regular": 3,
           "discountRate": 0,
           "unit": "episode"
         },
         "promo": {
-          "freeEpisodes": 4,
+          "freeEpisodes": 2,
           "completed": true,
-          "text": null
-        }
-      }
-    ]
-  },
-  {
-    "key": "귀족전생",
-    "region": "KR",
-    "title": "귀족 전생",
-    "cover": "https://ccdn.lezhin.com/v2/comics/6623740466364416/images/tall.webp?updated=1626326384498&width=440",
-    "authors": [
-      "쿠리모토 켄타로",
-      "하나시마 히스이",
-      "미키 나즈나"
-    ],
-    "category": "fantasy",
-    "releasedAt": "2021-07-15T15:00:00.000Z",
-    "updatedAt": "2026-05-10T15:00:00.000Z",
-    "sources": [
-      "lezhin"
-    ],
-    "multiStore": false,
-    "bestRank": 92,
-    "offers": [
-      {
-        "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/kizoku_zense",
-        "title": "귀족 전생",
-        "rank": 92,
-        "rankList": "realtime:all",
-        "releasedAt": "2021-07-15T15:00:00.000Z",
-        "updatedAt": "2026-05-10T15:00:00.000Z",
-        "price": {
-          "currency": "COIN",
-          "current": 4,
-          "regular": 4,
-          "discountRate": 0,
-          "unit": "episode"
-        },
-        "promo": {
-          "freeEpisodes": 1,
-          "completed": false,
           "text": null
         }
       }
@@ -12988,48 +12667,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 425128
-        }
-      }
-    ]
-  },
-  {
-    "key": "앙숙인약혼자가갑자기프로포즈해왔다",
-    "region": "KR",
-    "title": "앙숙인 약혼자가 갑자기 프로포즈해 왔다",
-    "cover": "https://ccdn.lezhin.com/v2/comics/6702785658814464/images/tall.webp?updated=1718081661675&width=440",
-    "authors": [
-      "마치바리",
-      "아야세 마코토"
-    ],
-    "category": "romance",
-    "releasedAt": "2024-06-15T15:00:00.000Z",
-    "updatedAt": "2026-09-07T15:00:00.000Z",
-    "sources": [
-      "lezhin"
-    ],
-    "multiStore": false,
-    "bestRank": 93,
-    "offers": [
-      {
-        "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/suddenly_propose",
-        "title": "앙숙인 약혼자가 갑자기 프로포즈해 왔다",
-        "rank": 93,
-        "rankList": "realtime:all",
-        "releasedAt": "2024-06-15T15:00:00.000Z",
-        "updatedAt": "2026-09-07T15:00:00.000Z",
-        "price": {
-          "currency": "COIN",
-          "current": 1,
-          "regular": 1,
-          "discountRate": 0,
-          "unit": "episode"
-        },
-        "promo": {
-          "freeEpisodes": 1,
-          "completed": false,
-          "text": "[3 → 1코인] 파격할인 이벤트! (12/3 목요일 정오까지)"
+          "views": 425976
         }
       }
     ]
@@ -13074,7 +12712,7 @@
           "waitFreeHours": 3,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 4319827
+          "views": 4324881
         }
       }
     ]
@@ -13118,49 +12756,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 4,
           "allFree": false,
-          "views": 6948388
-        }
-      }
-    ]
-  },
-  {
-    "key": "이제는내가울차례였다",
-    "region": "KR",
-    "title": "이제는 내가 울 차례였다",
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011793323173383/images/tall.webp?updated=1795493160951&width=440",
-    "authors": [
-      "소형성",
-      "위스키",
-      "비리디언"
-    ],
-    "category": "romance",
-    "releasedAt": "2026-11-25T15:00:00.000Z",
-    "updatedAt": "2026-11-25T15:00:00.000Z",
-    "sources": [
-      "lezhin"
-    ],
-    "multiStore": false,
-    "bestRank": 95,
-    "offers": [
-      {
-        "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/my_time_to_cry",
-        "title": "이제는 내가 울 차례였다",
-        "rank": 95,
-        "rankList": "realtime:all",
-        "releasedAt": "2026-11-25T15:00:00.000Z",
-        "updatedAt": "2026-11-25T15:00:00.000Z",
-        "price": {
-          "currency": "COIN",
-          "current": 2,
-          "regular": 2,
-          "discountRate": 0,
-          "unit": "episode"
-        },
-        "promo": {
-          "freeEpisodes": 3,
-          "completed": true,
-          "text": "[3 → 2코인] 파격할인 이벤트! (12/3 목요일 정오까지)"
+          "views": 6949946
         }
       }
     ]
@@ -13205,23 +12801,22 @@
           "waitFreeHours": 24,
           "freeEpisodes": 5,
           "allFree": false,
-          "views": 15062983
+          "views": 15067876
         }
       }
     ]
   },
   {
-    "key": "주식회사카미카쿠시",
+    "key": "곰포만화",
     "region": "KR",
-    "title": "주식회사 카미카쿠시",
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011783491272474/images/tall.webp?updated=1783665742947&width=440",
+    "title": "곰포만화",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011771415760002/images/tall.webp?updated=1793770533400&width=440",
     "authors": [
-      "카타야마 요스케",
-      "마나부"
+      "곰포"
     ],
-    "category": "action",
-    "releasedAt": "2026-07-14T15:00:00.000Z",
-    "updatedAt": "2026-11-23T15:00:00.000Z",
+    "category": "mystery",
+    "releasedAt": "2026-03-17T15:00:00.000Z",
+    "updatedAt": "2026-06-10T15:00:00.000Z",
     "sources": [
       "lezhin"
     ],
@@ -13230,22 +12825,22 @@
     "offers": [
       {
         "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/inc_kamikakushi",
-        "title": "주식회사 카미카쿠시",
+        "url": "https://www.lezhin.com/ko/comic/mystery_story",
+        "title": "곰포만화",
         "rank": 96,
         "rankList": "realtime:all",
-        "releasedAt": "2026-07-14T15:00:00.000Z",
-        "updatedAt": "2026-11-23T15:00:00.000Z",
+        "releasedAt": "2026-03-17T15:00:00.000Z",
+        "updatedAt": "2026-06-10T15:00:00.000Z",
         "price": {
           "currency": "COIN",
-          "current": 4,
-          "regular": 4,
+          "current": 1,
+          "regular": 1,
           "discountRate": 0,
           "unit": "episode"
         },
         "promo": {
           "freeEpisodes": 1,
-          "completed": false,
+          "completed": true,
           "text": null
         }
       }
@@ -13290,23 +12885,22 @@
           "waitFreeHours": 24,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 2763137
+          "views": 2769240
         }
       }
     ]
   },
   {
-    "key": "아오키주모쿠작품집방황하는밤의양들이여",
+    "key": "우기",
     "region": "KR",
-    "title": "아오키 주모쿠 작품집 「방황하는 밤의 양들이여」",
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011794897962196/images/tall.webp?updated=1795668328512&width=440",
+    "title": "우기",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011734578265949/images/tall.webp?updated=1775104423000&width=440",
     "authors": [
-      "아오키 주모쿠",
-      "HUSH(허쉬)"
+      "도제"
     ],
-    "category": "drama",
-    "releasedAt": "2026-11-28T15:00:00.000Z",
-    "updatedAt": "2026-11-28T15:00:00.000Z",
+    "category": "bl",
+    "releasedAt": "2024-12-31T15:00:00.000Z",
+    "updatedAt": "2026-04-02T15:00:00.000Z",
     "sources": [
       "lezhin"
     ],
@@ -13315,21 +12909,21 @@
     "offers": [
       {
         "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/wandering_sheep_",
-        "title": "아오키 주모쿠 작품집 「방황하는 밤의 양들이여」",
+        "url": "https://www.lezhin.com/ko/comic/rainy_season",
+        "title": "우기",
         "rank": 97,
         "rankList": "realtime:all",
-        "releasedAt": "2026-11-28T15:00:00.000Z",
-        "updatedAt": "2026-11-28T15:00:00.000Z",
+        "releasedAt": "2024-12-31T15:00:00.000Z",
+        "updatedAt": "2026-04-02T15:00:00.000Z",
         "price": {
           "currency": "COIN",
-          "current": 31,
-          "regular": 31,
+          "current": 2,
+          "regular": 2,
           "discountRate": 0,
           "unit": "episode"
         },
         "promo": {
-          "freeEpisodes": 1,
+          "freeEpisodes": 4,
           "completed": true,
           "text": null
         }
@@ -13374,23 +12968,22 @@
           "waitFreeHours": 24,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 388651
+          "views": 390108
         }
       }
     ]
   },
   {
-    "key": "고양이도안먹는계약결혼",
+    "key": "괴기클럽",
     "region": "KR",
-    "title": "고양이도 안 먹는 계약 결혼",
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011794459260964/images/tall.webp?updated=1795493496742&width=440",
+    "title": "괴기 클럽",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011779236002657/images/tall.webp?updated=1780896873513&width=440",
     "authors": [
-      "시마코",
-      "허니코믹스"
+      "장혁준"
     ],
-    "category": "romance",
-    "releasedAt": "2026-11-25T15:00:00.000Z",
-    "updatedAt": "2026-11-25T15:00:00.000Z",
+    "category": "mystery",
+    "releasedAt": "2026-06-08T15:00:00.000Z",
+    "updatedAt": "2026-11-30T15:00:00.000Z",
     "sources": [
       "lezhin"
     ],
@@ -13399,23 +12992,23 @@
     "offers": [
       {
         "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/cat_hates_",
-        "title": "고양이도 안 먹는 계약 결혼",
+        "url": "https://www.lezhin.com/ko/comic/mysteryclub",
+        "title": "괴기 클럽",
         "rank": 98,
         "rankList": "realtime:all",
-        "releasedAt": "2026-11-25T15:00:00.000Z",
-        "updatedAt": "2026-11-25T15:00:00.000Z",
+        "releasedAt": "2026-06-08T15:00:00.000Z",
+        "updatedAt": "2026-11-30T15:00:00.000Z",
         "price": {
           "currency": "COIN",
-          "current": 3,
-          "regular": 3,
+          "current": 1,
+          "regular": 1,
           "discountRate": 0,
           "unit": "episode"
         },
         "promo": {
-          "freeEpisodes": 1,
+          "freeEpisodes": 3,
           "completed": false,
-          "text": "[5 → 3코인] 파격할인 이벤트! (12/3 목요일 정오까지)"
+          "text": "이벤트! 3화 무료 (12/7 월요일 정오까지)"
         }
       }
     ]
@@ -13460,7 +13053,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 4,
           "allFree": false,
-          "views": 5780551
+          "views": 5783597
         }
       }
     ]
@@ -13505,23 +13098,22 @@
           "waitFreeHours": 24,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 4770349
+          "views": 4782996
         }
       }
     ]
   },
   {
-    "key": "너의돈이보여",
+    "key": "릴리즈유어페르소나",
     "region": "KR",
-    "title": "너의 돈이 보여",
-    "cover": "https://ccdn.lezhin.com/v2/comics/6732978288328704/images/tall.webp?updated=1793613035664&width=440",
+    "title": "릴리즈 유어 페르소나 [개정판]",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011751960470250/images/tall.webp?updated=1772163652322&width=440",
     "authors": [
-      "S리아",
-      "민국23"
+      "이즈"
     ],
-    "category": "romance",
-    "releasedAt": "2015-08-13T15:00:00.000Z",
-    "updatedAt": "2026-11-05T15:00:00.000Z",
+    "category": "bl",
+    "releasedAt": "2025-08-16T15:00:00.000Z",
+    "updatedAt": "2026-03-06T15:00:00.000Z",
     "sources": [
       "lezhin"
     ],
@@ -13530,23 +13122,23 @@
     "offers": [
       {
         "source": "lezhin",
-        "url": "https://www.lezhin.com/ko/comic/moneylover",
-        "title": "너의 돈이 보여",
+        "url": "https://www.lezhin.com/ko/comic/release_your_persona_15",
+        "title": "릴리즈 유어 페르소나 [개정판]",
         "rank": 100,
         "rankList": "realtime:all",
-        "releasedAt": "2015-08-13T15:00:00.000Z",
-        "updatedAt": "2026-11-05T15:00:00.000Z",
+        "releasedAt": "2025-08-16T15:00:00.000Z",
+        "updatedAt": "2026-03-06T15:00:00.000Z",
         "price": {
           "currency": "COIN",
-          "current": 2,
-          "regular": 2,
+          "current": 3,
+          "regular": 3,
           "discountRate": 0,
           "unit": "episode"
         },
         "promo": {
-          "freeEpisodes": 3,
-          "completed": false,
-          "text": "04화부터 75화까지 24시간마다 1화 무료"
+          "freeEpisodes": 2,
+          "completed": true,
+          "text": null
         }
       }
     ]
@@ -13592,7 +13184,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 5,
           "allFree": false,
-          "views": 5060523
+          "views": 5063593
         }
       }
     ]
@@ -13637,7 +13229,7 @@
           "waitFreeHours": 3,
           "freeEpisodes": 4,
           "allFree": false,
-          "views": 11770797
+          "views": 11805570
         }
       }
     ]
@@ -13681,7 +13273,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 6179186
+          "views": 6182677
         }
       }
     ]
@@ -13727,7 +13319,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 435843
+          "views": 442709
         }
       }
     ]
@@ -13772,7 +13364,7 @@
           "waitFreeHours": 3,
           "freeEpisodes": 21,
           "allFree": false,
-          "views": 34264148
+          "views": 34301418
         }
       }
     ]
@@ -13818,7 +13410,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 2084380
+          "views": 2085850
         }
       }
     ]
@@ -13827,7 +13419,7 @@
     "key": "막장소설속악녀의딸입니다",
     "region": "KR",
     "title": "막장소설 속 악녀의 딸입니다",
-    "cover": "https://dn-img-page.kakao.com/download/resource?kid=uFQWq/dJMcacypsjk/qB2sS7QKuyzEhyK1Q028g1&filename=th3",
+    "cover": "https://dn-img-page.kakao.com/download/resource?kid=1yCim/dJMcaiFOR3F/7TPVK6nkXVpk9REMzzquyK&filename=th3",
     "authors": [
       "소로",
       "다온웹툰스튜디오",
@@ -13863,7 +13455,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 349890
+          "views": 350592
         }
       }
     ]
@@ -13908,7 +13500,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 4,
           "allFree": false,
-          "views": 59740242
+          "views": 59742907
         }
       }
     ]
@@ -13952,7 +13544,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 4,
           "allFree": false,
-          "views": 9485132
+          "views": 9490177
         }
       }
     ]
@@ -13996,7 +13588,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 4,
           "allFree": false,
-          "views": 47596364
+          "views": 47611732
         }
       }
     ]
@@ -14038,9 +13630,9 @@
         "promo": {
           "waitFree": true,
           "waitFreeHours": 24,
-          "freeEpisodes": 6,
+          "freeEpisodes": 7,
           "allFree": false,
-          "views": 14706384
+          "views": 14724126
         }
       }
     ]
@@ -14086,7 +13678,7 @@
           "waitFreeHours": 3,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 3307121
+          "views": 3313053
         }
       }
     ]
@@ -14129,7 +13721,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 3,
           "allFree": false,
-          "views": 39149239
+          "views": 39152667
         }
       }
     ]
@@ -14174,7 +13766,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 5,
           "allFree": false,
-          "views": 27878386
+          "views": 27884616
         }
       }
     ]
@@ -14221,7 +13813,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 4,
           "allFree": false,
-          "views": 46084028
+          "views": 46086676
         }
       }
     ]
@@ -14264,7 +13856,7 @@
           "waitFreeHours": 3,
           "freeEpisodes": 31,
           "allFree": false,
-          "views": 16891243
+          "views": 16896151
         }
       }
     ]
@@ -14309,7 +13901,7 @@
           "waitFreeHours": 24,
           "freeEpisodes": 4,
           "allFree": false,
-          "views": 24309074
+          "views": 24310939
         }
       }
     ]
@@ -14355,7 +13947,7 @@
           "waitFreeHours": 3,
           "freeEpisodes": 4,
           "allFree": false,
-          "views": 4627655
+          "views": 4631910
         }
       }
     ]
