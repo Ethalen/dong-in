@@ -2,20 +2,20 @@
   {
     "source": "kakaopage",
     "region": "KR",
-    "id": "51733030",
-    "url": "https://page.kakao.com/content/51733030",
-    "title": "블루 피리어드",
-    "seriesTitle": "블루 피리어드",
+    "id": "48829130",
+    "url": "https://page.kakao.com/content/48829130",
+    "title": "플라잉 위치(flying witch)",
+    "seriesTitle": "플라잉 위치(flying witch)",
     "authors": [
-      "야마구치 츠바사"
+      "이시즈카 치히로"
     ],
-    "cover": "https://dn-img-page.kakao.com/download/resource?kid=bX6VSR/hzVqMRQGmZ/cpDCHYlQuZ09XYKnypYbb0&filename=th3",
+    "cover": "https://dn-img-page.kakao.com/download/resource?kid=hMZdh/dJMcadKPQEo/NgcbHmrnYHB9FtasoKflK1&filename=th3",
     "category": "웹툰 / 드라마",
     "rating": "all",
     "rank": null,
     "rankList": "lookup",
     "releasedAt": null,
-    "updatedAt": "2026-11-29T15:01:05.000Z",
+    "updatedAt": "2026-11-05T15:01:21.000Z",
     "price": {
       "currency": "TICKET",
       "current": null,
@@ -26,12 +26,46 @@
     },
     "promo": {
       "waitFree": true,
-      "waitFreeHours": 3,
+      "waitFreeHours": 72,
       "freeEpisodes": 2,
       "allFree": false,
-      "views": 1087281
+      "views": 593090
     },
-    "titleKey": "블루피리어드"
+    "titleKey": "플라잉위치flyingwitch"
+  },
+  {
+    "source": "kakaopage",
+    "region": "KR",
+    "id": "71305268",
+    "url": "https://page.kakao.com/content/71305268",
+    "title": "운명의 사람을 만나는 이야기",
+    "seriesTitle": "운명의 사람을 만나는 이야기",
+    "authors": [
+      "Anashin"
+    ],
+    "cover": "https://dn-img-page.kakao.com/download/resource?kid=Dwpzq/dJMcacSypTB/fRnxtXvefFfnJLo7RzJeK1&filename=th3",
+    "category": "웹툰 / 로맨스",
+    "rating": "all",
+    "rank": null,
+    "rankList": "lookup",
+    "releasedAt": null,
+    "updatedAt": "2026-11-12T15:01:04.000Z",
+    "price": {
+      "currency": "TICKET",
+      "current": null,
+      "regular": null,
+      "discountRate": 0,
+      "unit": "episode",
+      "ageGrade": 0
+    },
+    "promo": {
+      "waitFree": false,
+      "waitFreeHours": 24,
+      "freeEpisodes": 0,
+      "allFree": false,
+      "views": 24163
+    },
+    "titleKey": "운명의사람을만나는이야기"
   },
   {
     "source": "kakaopage",
@@ -63,27 +97,27 @@
       "waitFreeHours": 3,
       "freeEpisodes": 0,
       "allFree": false,
-      "views": 90983
+      "views": 91101
     },
     "titleKey": "야마다군과lv999의사랑을하다"
   },
   {
     "source": "kakaopage",
     "region": "KR",
-    "id": "66156254",
-    "url": "https://page.kakao.com/content/66156254",
-    "title": "전남편의 삼촌과 해피엔딩",
-    "seriesTitle": "전남편의 삼촌과 해피엔딩",
+    "id": "53464630",
+    "url": "https://page.kakao.com/content/53464630",
+    "title": "쟈히 님은 기죽지 않아!",
+    "seriesTitle": "쟈히 님은 기죽지 않아!",
     "authors": [
-      "크라운"
+      "콘부 와카메"
     ],
-    "cover": "https://dn-img-page.kakao.com/download/resource?kid=E6Mvq/hAKLAtyBNI/IEDtI1B9kqfDNKYy0Qgep1&filename=th3",
-    "category": "웹툰 / 로맨스",
+    "cover": "https://dn-img-page.kakao.com/download/resource?kid=ztpnW/dJMcagyDIYd/HNmGrS3l0wpkYuh189C780&filename=th3",
+    "category": "웹툰 / 드라마",
     "rating": "all",
     "rank": null,
     "rankList": "lookup",
     "releasedAt": null,
-    "updatedAt": "2026-03-26T15:01:03.000Z",
+    "updatedAt": "2026-05-07T15:01:04.000Z",
     "price": {
       "currency": "TICKET",
       "current": null,
@@ -93,13 +127,13 @@
       "ageGrade": 15
     },
     "promo": {
-      "waitFree": false,
-      "waitFreeHours": 24,
-      "freeEpisodes": 3,
+      "waitFree": true,
+      "waitFreeHours": 72,
+      "freeEpisodes": 1,
       "allFree": false,
-      "views": 39238
+      "views": 120745
     },
-    "titleKey": "전남편의삼촌과해피엔딩"
+    "titleKey": "쟈히님은기죽지않아"
   },
   {
     "source": "kakaopage",
@@ -133,7 +167,7 @@
       "waitFreeHours": 3,
       "freeEpisodes": 1,
       "allFree": false,
-      "views": 270311
+      "views": 270356
     },
     "titleKey": "촌구석아저씨검성이되다"
   },
@@ -167,7 +201,7 @@
       "waitFreeHours": 24,
       "freeEpisodes": 1,
       "allFree": false,
-      "views": 149916
+      "views": 149927
     },
     "titleKey": "고깔모자의아틀리에"
   },
@@ -201,27 +235,28 @@
       "waitFreeHours": 72,
       "freeEpisodes": 1,
       "allFree": false,
-      "views": 1969388
+      "views": 1969786
     },
     "titleKey": "스킵과로퍼"
   },
   {
     "source": "kakaopage",
     "region": "KR",
-    "id": "68958127",
-    "url": "https://page.kakao.com/content/68958127",
-    "title": "타몬 군 지금 어느 쪽?!",
-    "seriesTitle": "타몬 군 지금 어느 쪽?!",
+    "id": "63485864",
+    "url": "https://page.kakao.com/content/63485864",
+    "title": "리에종 -어린이 마음 진료소-",
+    "seriesTitle": "리에종 -어린이 마음 진료소-",
     "authors": [
-      "YUKI SHIWASU"
+      "영찬",
+      "타케무라 유우사쿠"
     ],
-    "cover": "https://dn-img-page.kakao.com/download/resource?kid=Y5vp6/dJMcagLGwRY/58GNaFaDcu9canww1TCN0k&filename=th3",
-    "category": "웹툰 / 로맨스",
+    "cover": "https://dn-img-page.kakao.com/download/resource?kid=bA1GAb/dJMcabNxBIW/IhaPgxD7dxHbbrr6KniO2k&filename=th3",
+    "category": "웹툰 / 드라마",
     "rating": "all",
     "rank": null,
     "rankList": "lookup",
     "releasedAt": null,
-    "updatedAt": "2026-11-10T15:01:06.000Z",
+    "updatedAt": "2026-11-29T15:01:04.000Z",
     "price": {
       "currency": "TICKET",
       "current": null,
@@ -235,43 +270,45 @@
       "waitFreeHours": 24,
       "freeEpisodes": 1,
       "allFree": false,
-      "views": 238319
+      "views": 10921
     },
-    "titleKey": "타몬군지금어느쪽"
+    "titleKey": "리에종어린이마음진료소"
   },
   {
     "source": "kakaopage",
     "region": "KR",
-    "id": "64095681",
-    "url": "https://page.kakao.com/content/64095681",
-    "title": "야무진 고양이는 오늘도 우울",
-    "seriesTitle": "야무진 고양이는 오늘도 우울",
+    "id": "65257928",
+    "url": "https://page.kakao.com/content/65257928",
+    "title": "이제는 내가 울 차례였다",
+    "seriesTitle": "이제는 내가 울 차례였다",
     "authors": [
-      "야마다 히츠지"
+      "소형성",
+      "위스키",
+      "비리디언"
     ],
-    "cover": "https://dn-img-page.kakao.com/download/resource?kid=cWLmtH/dJMcaaSlK9w/sDL01KXNrx3NljlZtoNK1K&filename=th3",
-    "category": "웹툰 / 드라마",
+    "cover": "https://dn-img-page.kakao.com/download/resource?kid=U8VRX/hAHIpPrk2h/4YJmE03LRBR4AWAueLeqw0&filename=th3",
+    "category": "웹툰 / 로판",
     "rating": "all",
     "rank": null,
     "rankList": "lookup",
     "releasedAt": null,
-    "updatedAt": "2026-04-02T15:01:03.000Z",
+    "updatedAt": "2025-03-17T13:00:19.000Z",
     "price": {
       "currency": "TICKET",
       "current": null,
       "regular": null,
       "discountRate": 0,
       "unit": "episode",
-      "ageGrade": 0
+      "ageGrade": 15
     },
     "promo": {
       "waitFree": true,
       "waitFreeHours": 24,
-      "freeEpisodes": 2,
+      "freeEpisodes": 3,
       "allFree": false,
-      "views": 736742
+      "views": 375910
     },
-    "titleKey": "야무진고양이는오늘도우울"
+    "titleKey": "이제는내가울차례였다"
   },
   {
     "source": "kakaopage",
@@ -304,285 +341,9 @@
       "waitFreeHours": 24,
       "freeEpisodes": 1,
       "allFree": false,
-      "views": 4505
+      "views": 4527
     },
     "titleKey": "악역영애들은흔들리지않는다"
-  },
-  {
-    "source": "kakaopage",
-    "region": "KR",
-    "id": "52542095",
-    "url": "https://page.kakao.com/content/52542095",
-    "title": "악마에 입문했습니다! 이루마 군",
-    "seriesTitle": "악마에 입문했습니다! 이루마 군",
-    "authors": [
-      "Osamu Nishi"
-    ],
-    "cover": "https://dn-img-page.kakao.com/download/resource?kid=bUsWsu/dJMb990b4Ls/UXGfdtHBcAmJkJY1xKwsh1&filename=th3",
-    "category": "웹툰 / 액션",
-    "rating": "all",
-    "rank": null,
-    "rankList": "lookup",
-    "releasedAt": null,
-    "updatedAt": "2026-11-01T15:01:05.000Z",
-    "price": {
-      "currency": "TICKET",
-      "current": null,
-      "regular": null,
-      "discountRate": 0,
-      "unit": "episode",
-      "ageGrade": 0
-    },
-    "promo": {
-      "waitFree": true,
-      "waitFreeHours": 48,
-      "freeEpisodes": 1,
-      "allFree": false,
-      "views": 7606618
-    },
-    "titleKey": "악마에입문했습니다이루마군"
-  },
-  {
-    "source": "kakaopage",
-    "region": "KR",
-    "id": "56908497",
-    "url": "https://page.kakao.com/content/56908497",
-    "title": "매달려도 소용없어",
-    "seriesTitle": "매달려도 소용없어",
-    "authors": [
-      "마루코믹스",
-      "캔디소다"
-    ],
-    "cover": "https://dn-img-page.kakao.com/download/resource?kid=zrpBO/hAdNWIGrpC/FkQkuWYXsiO4uJW7lits21&filename=th3",
-    "category": "웹툰 / 로판",
-    "rating": "all",
-    "rank": null,
-    "rankList": "lookup",
-    "releasedAt": null,
-    "updatedAt": "2024-07-18T13:00:34.000Z",
-    "price": {
-      "currency": "TICKET",
-      "current": null,
-      "regular": null,
-      "discountRate": 0,
-      "unit": "episode",
-      "ageGrade": 0
-    },
-    "promo": {
-      "waitFree": true,
-      "waitFreeHours": 72,
-      "freeEpisodes": 4,
-      "allFree": false,
-      "views": 14609206
-    },
-    "titleKey": "매달려도소용없어"
-  },
-  {
-    "source": "kakaopage",
-    "region": "KR",
-    "id": "67903711",
-    "url": "https://page.kakao.com/content/67903711",
-    "title": "마남 이치",
-    "seriesTitle": "마남 이치",
-    "authors": [
-      "니시 오사무",
-      "우사자키 시로"
-    ],
-    "cover": "https://dn-img-page.kakao.com/download/resource?kid=bmhZRN/dJMb9NV6sZk/QDlCeeNXLebzSPLKQqrA2K&filename=th3",
-    "category": "웹툰 / 판타지",
-    "rating": "all",
-    "rank": null,
-    "rankList": "lookup",
-    "releasedAt": null,
-    "updatedAt": "2026-11-29T15:01:03.000Z",
-    "price": {
-      "currency": "TICKET",
-      "current": null,
-      "regular": null,
-      "discountRate": 0,
-      "unit": "episode",
-      "ageGrade": 15
-    },
-    "promo": {
-      "waitFree": false,
-      "waitFreeHours": 3,
-      "freeEpisodes": 3,
-      "allFree": false,
-      "views": 107801
-    },
-    "titleKey": "마남이치"
-  },
-  {
-    "source": "kakaopage",
-    "region": "KR",
-    "id": "65517913",
-    "url": "https://page.kakao.com/content/65517913",
-    "title": "악마에 입문했습니다! 이루마 군 : if Episode of 마피아",
-    "seriesTitle": "악마에 입문했습니다! 이루마 군 : if Episode of 마피아",
-    "authors": [
-      "히로자",
-      "Osamu Nishi"
-    ],
-    "cover": "https://dn-img-page.kakao.com/download/resource?kid=CQGTU/dJMcadVn988/Mx8nOAAUd9Fe1sMG7d8eLK&filename=th3",
-    "category": "웹툰 / 액션",
-    "rating": "all",
-    "rank": null,
-    "rankList": "lookup",
-    "releasedAt": null,
-    "updatedAt": "2026-11-30T15:01:05.000Z",
-    "price": {
-      "currency": "TICKET",
-      "current": null,
-      "regular": null,
-      "discountRate": 0,
-      "unit": "episode",
-      "ageGrade": 15
-    },
-    "promo": {
-      "waitFree": true,
-      "waitFreeHours": 24,
-      "freeEpisodes": 8,
-      "allFree": false,
-      "views": 393741
-    },
-    "titleKey": "악마에입문했습니다이루마군ifepisodeof마피아"
-  },
-  {
-    "source": "kakaopage",
-    "region": "KR",
-    "id": "71077269",
-    "url": "https://page.kakao.com/content/71077269",
-    "title": "아오키 주모쿠 작품집 「방황하는 밤의 양들이여」 [단행본]",
-    "seriesTitle": "아오키 주모쿠 작품집 「방황하는 밤의 양들이여」 [단행본]",
-    "authors": [
-      "아오키 주모쿠"
-    ],
-    "cover": "https://dn-img-page.kakao.com/download/resource?kid=bSHNUG/dJMcafIArcQ/fTpV93q7izGSVAm5KzhdQk&filename=th3",
-    "category": "웹툰 / 로판",
-    "rating": "all",
-    "rank": null,
-    "rankList": "lookup",
-    "releasedAt": null,
-    "updatedAt": "2026-11-19T15:01:03.000Z",
-    "price": {
-      "currency": "TICKET",
-      "current": null,
-      "regular": null,
-      "discountRate": 0,
-      "unit": "episode",
-      "ageGrade": 15
-    },
-    "promo": {
-      "waitFree": false,
-      "waitFreeHours": 24,
-      "freeEpisodes": 0,
-      "allFree": false,
-      "views": 1
-    },
-    "titleKey": "아오키주모쿠작품집방황하는밤의양들이여"
-  },
-  {
-    "source": "kakaopage",
-    "region": "KR",
-    "id": "63688942",
-    "url": "https://page.kakao.com/content/63688942",
-    "title": "악역 영식의 어떻게든 하고 싶은 일상",
-    "seriesTitle": "악역 영식의 어떻게든 하고 싶은 일상",
-    "authors": [
-      "우마노코에가키코에루",
-      "후와이 니무"
-    ],
-    "cover": "https://dn-img-page.kakao.com/download/resource?kid=ltRWV/hAC1UMD0cs/DEGg4hMOD2KCv9A9XBdKC1&filename=th3",
-    "category": "웹툰 / 드라마",
-    "rating": "all",
-    "rank": null,
-    "rankList": "lookup",
-    "releasedAt": null,
-    "updatedAt": "2026-06-05T01:01:03.000Z",
-    "price": {
-      "currency": "TICKET",
-      "current": null,
-      "regular": null,
-      "discountRate": 0,
-      "unit": "episode",
-      "ageGrade": 0
-    },
-    "promo": {
-      "waitFree": false,
-      "waitFreeHours": 24,
-      "freeEpisodes": 1,
-      "allFree": false,
-      "views": 16781
-    },
-    "titleKey": "악역영식의어떻게든하고싶은일상"
-  },
-  {
-    "source": "kakaopage",
-    "region": "KR",
-    "id": "65653049",
-    "url": "https://page.kakao.com/content/65653049",
-    "title": "이 세계의 공략집을 주워버렸습니다",
-    "seriesTitle": "이 세계의 공략집을 주워버렸습니다",
-    "authors": [
-      "앗치 아이"
-    ],
-    "cover": "https://dn-img-page.kakao.com/download/resource?kid=dXL8nC/dJMcahtn0Bg/ElIeucD0annLtzeROkVQfk&filename=th3",
-    "category": "웹툰 / 판타지",
-    "rating": "all",
-    "rank": null,
-    "rankList": "lookup",
-    "releasedAt": null,
-    "updatedAt": "2026-11-25T15:01:06.000Z",
-    "price": {
-      "currency": "TICKET",
-      "current": null,
-      "regular": null,
-      "discountRate": 0,
-      "unit": "episode",
-      "ageGrade": 0
-    },
-    "promo": {
-      "waitFree": false,
-      "waitFreeHours": 24,
-      "freeEpisodes": 1,
-      "allFree": false,
-      "views": 4615
-    },
-    "titleKey": "이세계의공략집을주워버렸습니다"
-  },
-  {
-    "source": "kakaopage",
-    "region": "KR",
-    "id": "50272701",
-    "url": "https://page.kakao.com/content/50272701",
-    "title": "어제 뭐 먹었어?",
-    "seriesTitle": "어제 뭐 먹었어?",
-    "authors": [
-      "Fumi Yoshinaga"
-    ],
-    "cover": "https://dn-img-page.kakao.com/download/resource?kid=OjoDc/hzmU2gyo2a/vAA8Z9Juj8lJ4TJW5myJmk&filename=th3",
-    "category": "웹툰 / 드라마",
-    "rating": "all",
-    "rank": null,
-    "rankList": "lookup",
-    "releasedAt": null,
-    "updatedAt": "2026-05-07T01:01:02.000Z",
-    "price": {
-      "currency": "TICKET",
-      "current": null,
-      "regular": null,
-      "discountRate": 0,
-      "unit": "episode",
-      "ageGrade": 0
-    },
-    "promo": {
-      "waitFree": true,
-      "waitFreeHours": 72,
-      "freeEpisodes": 8,
-      "allFree": false,
-      "views": 3768154
-    },
-    "titleKey": "어제뭐먹었어"
   },
   {
     "source": "kakaopage",
@@ -622,6 +383,317 @@
   {
     "source": "kakaopage",
     "region": "KR",
+    "id": "68958127",
+    "url": "https://page.kakao.com/content/68958127",
+    "title": "타몬 군 지금 어느 쪽?!",
+    "seriesTitle": "타몬 군 지금 어느 쪽?!",
+    "authors": [
+      "YUKI SHIWASU"
+    ],
+    "cover": "https://dn-img-page.kakao.com/download/resource?kid=Y5vp6/dJMcagLGwRY/58GNaFaDcu9canww1TCN0k&filename=th3",
+    "category": "웹툰 / 로맨스",
+    "rating": "all",
+    "rank": null,
+    "rankList": "lookup",
+    "releasedAt": null,
+    "updatedAt": "2026-11-10T15:01:06.000Z",
+    "price": {
+      "currency": "TICKET",
+      "current": null,
+      "regular": null,
+      "discountRate": 0,
+      "unit": "episode",
+      "ageGrade": 0
+    },
+    "promo": {
+      "waitFree": false,
+      "waitFreeHours": 24,
+      "freeEpisodes": 1,
+      "allFree": false,
+      "views": 238684
+    },
+    "titleKey": "타몬군지금어느쪽"
+  },
+  {
+    "source": "kakaopage",
+    "region": "KR",
+    "id": "64095681",
+    "url": "https://page.kakao.com/content/64095681",
+    "title": "야무진 고양이는 오늘도 우울",
+    "seriesTitle": "야무진 고양이는 오늘도 우울",
+    "authors": [
+      "야마다 히츠지"
+    ],
+    "cover": "https://dn-img-page.kakao.com/download/resource?kid=cWLmtH/dJMcaaSlK9w/sDL01KXNrx3NljlZtoNK1K&filename=th3",
+    "category": "웹툰 / 드라마",
+    "rating": "all",
+    "rank": null,
+    "rankList": "lookup",
+    "releasedAt": null,
+    "updatedAt": "2026-04-02T15:01:03.000Z",
+    "price": {
+      "currency": "TICKET",
+      "current": null,
+      "regular": null,
+      "discountRate": 0,
+      "unit": "episode",
+      "ageGrade": 0
+    },
+    "promo": {
+      "waitFree": true,
+      "waitFreeHours": 24,
+      "freeEpisodes": 2,
+      "allFree": false,
+      "views": 736917
+    },
+    "titleKey": "야무진고양이는오늘도우울"
+  },
+  {
+    "source": "kakaopage",
+    "region": "KR",
+    "id": "52542095",
+    "url": "https://page.kakao.com/content/52542095",
+    "title": "악마에 입문했습니다! 이루마 군",
+    "seriesTitle": "악마에 입문했습니다! 이루마 군",
+    "authors": [
+      "Osamu Nishi"
+    ],
+    "cover": "https://dn-img-page.kakao.com/download/resource?kid=bUsWsu/dJMb990b4Ls/UXGfdtHBcAmJkJY1xKwsh1&filename=th3",
+    "category": "웹툰 / 액션",
+    "rating": "all",
+    "rank": null,
+    "rankList": "lookup",
+    "releasedAt": null,
+    "updatedAt": "2026-11-01T15:01:05.000Z",
+    "price": {
+      "currency": "TICKET",
+      "current": null,
+      "regular": null,
+      "discountRate": 0,
+      "unit": "episode",
+      "ageGrade": 0
+    },
+    "promo": {
+      "waitFree": true,
+      "waitFreeHours": 48,
+      "freeEpisodes": 1,
+      "allFree": false,
+      "views": 7609560
+    },
+    "titleKey": "악마에입문했습니다이루마군"
+  },
+  {
+    "source": "kakaopage",
+    "region": "KR",
+    "id": "70623473",
+    "url": "https://page.kakao.com/content/70623473",
+    "title": "독연의 신부",
+    "seriesTitle": "독연의 신부",
+    "authors": [
+      "후지모토 로쿠"
+    ],
+    "cover": "https://dn-img-page.kakao.com/download/resource?kid=dbqBe1/dJMcab6EGmg/LDyP3TATf3hkuyIDzKL7f1&filename=th3",
+    "category": "웹툰 / 로맨스",
+    "rating": "all",
+    "rank": null,
+    "rankList": "lookup",
+    "releasedAt": null,
+    "updatedAt": "2026-09-14T08:01:03.000Z",
+    "price": {
+      "currency": "TICKET",
+      "current": null,
+      "regular": null,
+      "discountRate": 0,
+      "unit": "episode",
+      "ageGrade": 15
+    },
+    "promo": {
+      "waitFree": false,
+      "waitFreeHours": 24,
+      "freeEpisodes": 1,
+      "allFree": false,
+      "views": 120
+    },
+    "titleKey": "독연의신부"
+  },
+  {
+    "source": "kakaopage",
+    "region": "KR",
+    "id": "65653049",
+    "url": "https://page.kakao.com/content/65653049",
+    "title": "이 세계의 공략집을 주워버렸습니다",
+    "seriesTitle": "이 세계의 공략집을 주워버렸습니다",
+    "authors": [
+      "앗치 아이"
+    ],
+    "cover": "https://dn-img-page.kakao.com/download/resource?kid=dXL8nC/dJMcahtn0Bg/ElIeucD0annLtzeROkVQfk&filename=th3",
+    "category": "웹툰 / 판타지",
+    "rating": "all",
+    "rank": null,
+    "rankList": "lookup",
+    "releasedAt": null,
+    "updatedAt": "2026-11-25T15:01:06.000Z",
+    "price": {
+      "currency": "TICKET",
+      "current": null,
+      "regular": null,
+      "discountRate": 0,
+      "unit": "episode",
+      "ageGrade": 0
+    },
+    "promo": {
+      "waitFree": false,
+      "waitFreeHours": 24,
+      "freeEpisodes": 1,
+      "allFree": false,
+      "views": 4649
+    },
+    "titleKey": "이세계의공략집을주워버렸습니다"
+  },
+  {
+    "source": "kakaopage",
+    "region": "KR",
+    "id": "60706091",
+    "url": "https://page.kakao.com/content/60706091",
+    "title": "페이백(PAYBACK) [개정판]",
+    "seriesTitle": "페이백(PAYBACK) [개정판]",
+    "authors": [
+      "samk",
+      "푸죠킹"
+    ],
+    "cover": "https://dn-img-page.kakao.com/download/resource?kid=dn18jR/hzMT9tV6BW/aWyUTny1qIyum2VySBeKY1&filename=th3",
+    "category": "웹툰 / BL",
+    "rating": "all",
+    "rank": null,
+    "rankList": "lookup",
+    "releasedAt": null,
+    "updatedAt": "2024-10-31T13:00:20.000Z",
+    "price": {
+      "currency": "TICKET",
+      "current": null,
+      "regular": null,
+      "discountRate": 0,
+      "unit": "episode",
+      "ageGrade": 15
+    },
+    "promo": {
+      "waitFree": true,
+      "waitFreeHours": 72,
+      "freeEpisodes": 3,
+      "allFree": false,
+      "views": 2895600
+    },
+    "titleKey": "페이백payback"
+  },
+  {
+    "source": "kakaopage",
+    "region": "KR",
+    "id": "70168016",
+    "url": "https://page.kakao.com/content/70168016",
+    "title": "얽힌 가지",
+    "seriesTitle": "얽힌 가지",
+    "authors": [
+      "비비",
+      "함선",
+      "주소구"
+    ],
+    "cover": "https://dn-img-page.kakao.com/download/resource?kid=AC2TO/dJMcacYmRHW/GRB0IupkF7bsS7TCC4bIe1&filename=th3",
+    "category": "웹툰 / 로맨스",
+    "rating": "all",
+    "rank": null,
+    "rankList": "lookup",
+    "releasedAt": null,
+    "updatedAt": "2026-12-01T15:01:03.000Z",
+    "price": {
+      "currency": "TICKET",
+      "current": null,
+      "regular": null,
+      "discountRate": 0,
+      "unit": "episode",
+      "ageGrade": 15
+    },
+    "promo": {
+      "waitFree": true,
+      "waitFreeHours": 24,
+      "freeEpisodes": 3,
+      "allFree": false,
+      "views": 18963
+    },
+    "titleKey": "얽힌가지"
+  },
+  {
+    "source": "kakaopage",
+    "region": "KR",
+    "id": "65517913",
+    "url": "https://page.kakao.com/content/65517913",
+    "title": "악마에 입문했습니다! 이루마 군 : if Episode of 마피아",
+    "seriesTitle": "악마에 입문했습니다! 이루마 군 : if Episode of 마피아",
+    "authors": [
+      "히로자",
+      "Osamu Nishi"
+    ],
+    "cover": "https://dn-img-page.kakao.com/download/resource?kid=CQGTU/dJMcadVn988/Mx8nOAAUd9Fe1sMG7d8eLK&filename=th3",
+    "category": "웹툰 / 액션",
+    "rating": "all",
+    "rank": null,
+    "rankList": "lookup",
+    "releasedAt": null,
+    "updatedAt": "2026-11-30T15:01:05.000Z",
+    "price": {
+      "currency": "TICKET",
+      "current": null,
+      "regular": null,
+      "discountRate": 0,
+      "unit": "episode",
+      "ageGrade": 15
+    },
+    "promo": {
+      "waitFree": true,
+      "waitFreeHours": 24,
+      "freeEpisodes": 8,
+      "allFree": false,
+      "views": 398648
+    },
+    "titleKey": "악마에입문했습니다이루마군ifepisodeof마피아"
+  },
+  {
+    "source": "kakaopage",
+    "region": "KR",
+    "id": "63688942",
+    "url": "https://page.kakao.com/content/63688942",
+    "title": "악역 영식의 어떻게든 하고 싶은 일상",
+    "seriesTitle": "악역 영식의 어떻게든 하고 싶은 일상",
+    "authors": [
+      "우마노코에가키코에루",
+      "후와이 니무"
+    ],
+    "cover": "https://dn-img-page.kakao.com/download/resource?kid=ltRWV/hAC1UMD0cs/DEGg4hMOD2KCv9A9XBdKC1&filename=th3",
+    "category": "웹툰 / 드라마",
+    "rating": "all",
+    "rank": null,
+    "rankList": "lookup",
+    "releasedAt": null,
+    "updatedAt": "2026-06-05T01:01:03.000Z",
+    "price": {
+      "currency": "TICKET",
+      "current": null,
+      "regular": null,
+      "discountRate": 0,
+      "unit": "episode",
+      "ageGrade": 0
+    },
+    "promo": {
+      "waitFree": false,
+      "waitFreeHours": 24,
+      "freeEpisodes": 1,
+      "allFree": false,
+      "views": 16781
+    },
+    "titleKey": "악역영식의어떻게든하고싶은일상"
+  },
+  {
+    "source": "kakaopage",
+    "region": "KR",
     "id": "69362212",
     "url": "https://page.kakao.com/content/69362212",
     "title": "순경 씨와 나",
@@ -649,29 +721,27 @@
       "waitFreeHours": 24,
       "freeEpisodes": 1,
       "allFree": false,
-      "views": 5702
+      "views": 5713
     },
     "titleKey": "순경씨와나"
   },
   {
     "source": "kakaopage",
     "region": "KR",
-    "id": "70796043",
-    "url": "https://page.kakao.com/content/70796043",
-    "title": "최강자 공작님의 하나뿐인 손녀딸입니다",
-    "seriesTitle": "최강자 공작님의 하나뿐인 손녀딸입니다",
+    "id": "50272701",
+    "url": "https://page.kakao.com/content/50272701",
+    "title": "어제 뭐 먹었어?",
+    "seriesTitle": "어제 뭐 먹었어?",
     "authors": [
-      "미나",
-      "캐진",
-      "김노랑"
+      "Fumi Yoshinaga"
     ],
-    "cover": "https://dn-img-page.kakao.com/download/resource?kid=FcUWk/dJMcaiSs1LC/vOcawI145VZLwfk1FFsXqk&filename=th3",
-    "category": "웹툰 / 로판",
+    "cover": "https://dn-img-page.kakao.com/download/resource?kid=OjoDc/hzmU2gyo2a/vAA8Z9Juj8lJ4TJW5myJmk&filename=th3",
+    "category": "웹툰 / 드라마",
     "rating": "all",
     "rank": null,
     "rankList": "lookup",
     "releasedAt": null,
-    "updatedAt": "2026-11-30T13:01:04.000Z",
+    "updatedAt": "2026-05-07T01:01:02.000Z",
     "price": {
       "currency": "TICKET",
       "current": null,
@@ -681,13 +751,47 @@
       "ageGrade": 0
     },
     "promo": {
+      "waitFree": true,
+      "waitFreeHours": 72,
+      "freeEpisodes": 8,
+      "allFree": false,
+      "views": 3768742
+    },
+    "titleKey": "어제뭐먹었어"
+  },
+  {
+    "source": "kakaopage",
+    "region": "KR",
+    "id": "71077269",
+    "url": "https://page.kakao.com/content/71077269",
+    "title": "아오키 주모쿠 작품집 「방황하는 밤의 양들이여」 [단행본]",
+    "seriesTitle": "아오키 주모쿠 작품집 「방황하는 밤의 양들이여」 [단행본]",
+    "authors": [
+      "아오키 주모쿠"
+    ],
+    "cover": "https://dn-img-page.kakao.com/download/resource?kid=bSHNUG/dJMcafIArcQ/fTpV93q7izGSVAm5KzhdQk&filename=th3",
+    "category": "웹툰 / 로판",
+    "rating": "all",
+    "rank": null,
+    "rankList": "lookup",
+    "releasedAt": null,
+    "updatedAt": "2026-11-19T15:01:03.000Z",
+    "price": {
+      "currency": "TICKET",
+      "current": null,
+      "regular": null,
+      "discountRate": 0,
+      "unit": "episode",
+      "ageGrade": 15
+    },
+    "promo": {
       "waitFree": false,
       "waitFreeHours": 24,
-      "freeEpisodes": 2,
+      "freeEpisodes": 0,
       "allFree": false,
-      "views": 4301
+      "views": 1
     },
-    "titleKey": "최강자공작님의하나뿐인손녀딸입니다"
+    "titleKey": "아오키주모쿠작품집방황하는밤의양들이여"
   },
   {
     "source": "kakaopage",
@@ -719,9 +823,113 @@
       "waitFreeHours": 24,
       "freeEpisodes": 1,
       "allFree": false,
-      "views": 102355
+      "views": 102530
     },
     "titleKey": "쓰레기기둥서방하나군은죽고싶어해"
+  },
+  {
+    "source": "kakaopage",
+    "region": "KR",
+    "id": "51733030",
+    "url": "https://page.kakao.com/content/51733030",
+    "title": "블루 피리어드",
+    "seriesTitle": "블루 피리어드",
+    "authors": [
+      "야마구치 츠바사"
+    ],
+    "cover": "https://dn-img-page.kakao.com/download/resource?kid=bX6VSR/hzVqMRQGmZ/cpDCHYlQuZ09XYKnypYbb0&filename=th3",
+    "category": "웹툰 / 드라마",
+    "rating": "all",
+    "rank": null,
+    "rankList": "lookup",
+    "releasedAt": null,
+    "updatedAt": "2026-11-29T15:01:05.000Z",
+    "price": {
+      "currency": "TICKET",
+      "current": null,
+      "regular": null,
+      "discountRate": 0,
+      "unit": "episode",
+      "ageGrade": 0
+    },
+    "promo": {
+      "waitFree": true,
+      "waitFreeHours": 3,
+      "freeEpisodes": 2,
+      "allFree": false,
+      "views": 1090992
+    },
+    "titleKey": "블루피리어드"
+  },
+  {
+    "source": "kakaopage",
+    "region": "KR",
+    "id": "63163172",
+    "url": "https://page.kakao.com/content/63163172",
+    "title": "고릴라 신의 가호를 받은 영애는 왕립기사단의 사랑을 받는다",
+    "seriesTitle": "고릴라 신의 가호를 받은 영애는 왕립기사단의 사랑을 받는다",
+    "authors": [
+      "카미스 미카",
+      "시로히"
+    ],
+    "cover": "https://dn-img-page.kakao.com/download/resource?kid=tvNhk/hAd4stUDNE/bkpRhcI1M8WeqkPHevakfk&filename=th3",
+    "category": "웹툰 / 로판",
+    "rating": "all",
+    "rank": null,
+    "rankList": "lookup",
+    "releasedAt": null,
+    "updatedAt": "2026-09-20T15:01:07.000Z",
+    "price": {
+      "currency": "TICKET",
+      "current": null,
+      "regular": null,
+      "discountRate": 0,
+      "unit": "episode",
+      "ageGrade": 0
+    },
+    "promo": {
+      "waitFree": false,
+      "waitFreeHours": 24,
+      "freeEpisodes": 0,
+      "allFree": false,
+      "views": 7766
+    },
+    "titleKey": "고릴라신의가호를받은영애는왕립기사단의사랑을받는다"
+  },
+  {
+    "source": "kakaopage",
+    "region": "KR",
+    "id": "60383351",
+    "url": "https://page.kakao.com/content/60383351",
+    "title": "대충 연애하다가",
+    "seriesTitle": "대충 연애하다가",
+    "authors": [
+      "더덕이",
+      "주바"
+    ],
+    "cover": "https://dn-img-page.kakao.com/download/resource?kid=CVLAh/hyZIdx2G7J/oIeThGboWShheUMqDv4wA0&filename=th3",
+    "category": "웹툰 / 로맨스",
+    "rating": "all",
+    "rank": null,
+    "rankList": "lookup",
+    "releasedAt": null,
+    "updatedAt": "2023-09-22T13:00:10.000Z",
+    "price": {
+      "currency": "TICKET",
+      "current": null,
+      "regular": null,
+      "discountRate": 0,
+      "unit": "episode",
+      "ageGrade": 0
+    },
+    "promo": {
+      "waitFree": true,
+      "waitFreeHours": 24,
+      "freeEpisodes": 3,
+      "allFree": false,
+      "views": 1368701
+    },
+    "titleKey": "대충연애하다가"
   },
   {
     "source": "kakaopage",
@@ -755,100 +963,27 @@
       "waitFreeHours": 24,
       "freeEpisodes": 1,
       "allFree": false,
-      "views": 41519
+      "views": 41608
     },
     "titleKey": "악역영애세실리아실비는죽기싫으므로남장하기로했습니다"
   },
   {
     "source": "kakaopage",
     "region": "KR",
-    "id": "62645969",
-    "url": "https://page.kakao.com/content/62645969",
-    "title": "안녕하세요. 반한 사람에게 사랑의 묘약을 의뢰받은 마녀입니다.",
-    "seriesTitle": "안녕하세요. 반한 사람에게 사랑의 묘약을 의뢰받은 마녀입니다.",
+    "id": "51518011",
+    "url": "https://page.kakao.com/content/51518011",
+    "title": "푸른 강철의 아르페지오",
+    "seriesTitle": "푸른 강철의 아르페지오",
     "authors": [
-      "카마다",
-      "무츠하나 에이코"
+      "아크 퍼포먼스"
     ],
-    "cover": "https://dn-img-page.kakao.com/download/resource?kid=eb3eL/hzXatpg61L/hDXjpg1mVmMTmnj3GGvKZK&filename=th3",
-    "category": "웹툰 / 로판",
+    "cover": "https://dn-img-page.kakao.com/download/resource?kid=DiBfg/dJMcai6sDFM/h4qKo9umH0w7Z6GHHT8J0k&filename=th3",
+    "category": "웹툰 / 액션",
     "rating": "all",
     "rank": null,
     "rankList": "lookup",
     "releasedAt": null,
-    "updatedAt": "2025-08-24T15:00:04.000Z",
-    "price": {
-      "currency": "TICKET",
-      "current": null,
-      "regular": null,
-      "discountRate": 0,
-      "unit": "episode",
-      "ageGrade": 0
-    },
-    "promo": {
-      "waitFree": true,
-      "waitFreeHours": 3,
-      "freeEpisodes": 2,
-      "allFree": false,
-      "views": 96962
-    },
-    "titleKey": "안녕하세요반한사람에게사랑의묘약을의뢰받은마녀입니다"
-  },
-  {
-    "source": "kakaopage",
-    "region": "KR",
-    "id": "70076217",
-    "url": "https://page.kakao.com/content/70076217",
-    "title": "계약 남편에게서 집착남의 싹이 보인다",
-    "seriesTitle": "계약 남편에게서 집착남의 싹이 보인다",
-    "authors": [
-      "길영",
-      "초록이슬",
-      "로랑",
-      "은영경"
-    ],
-    "cover": "https://dn-img-page.kakao.com/download/resource?kid=bCLEmt/dJMcab6aWy7/c6p2LLMLDapnTlWH6aAIkk&filename=th3",
-    "category": "웹툰 / 로판",
-    "rating": "all",
-    "rank": null,
-    "rankList": "lookup",
-    "releasedAt": null,
-    "updatedAt": "2026-08-13T13:01:03.000Z",
-    "price": {
-      "currency": "TICKET",
-      "current": null,
-      "regular": null,
-      "discountRate": 0,
-      "unit": "episode",
-      "ageGrade": 15
-    },
-    "promo": {
-      "waitFree": false,
-      "waitFreeHours": 24,
-      "freeEpisodes": 3,
-      "allFree": false,
-      "views": 4070
-    },
-    "titleKey": "계약남편에게서집착남의싹이보인다"
-  },
-  {
-    "source": "kakaopage",
-    "region": "KR",
-    "id": "68911372",
-    "url": "https://page.kakao.com/content/68911372",
-    "title": "눈먼 짐승의 시간",
-    "seriesTitle": "눈먼 짐승의 시간",
-    "authors": [
-      "Team Mayday",
-      "홍유라"
-    ],
-    "cover": "https://dn-img-page.kakao.com/download/resource?kid=uP1tg/dJMcabYaIDa/5FgMhu2Hladt9QDafMx1y0&filename=th3",
-    "category": "웹툰 / 로판",
-    "rating": "all",
-    "rank": null,
-    "rankList": "lookup",
-    "releasedAt": null,
-    "updatedAt": "2026-11-29T13:01:04.000Z",
+    "updatedAt": "2026-11-10T15:01:05.000Z",
     "price": {
       "currency": "TICKET",
       "current": null,
@@ -859,31 +994,31 @@
     },
     "promo": {
       "waitFree": true,
-      "waitFreeHours": 24,
-      "freeEpisodes": 3,
+      "waitFreeHours": 72,
+      "freeEpisodes": 5,
       "allFree": false,
-      "views": 368114
+      "views": 116226
     },
-    "titleKey": "눈먼짐승의시간"
+    "titleKey": "푸른강철의아르페지오"
   },
   {
     "source": "kakaopage",
     "region": "KR",
-    "id": "64922999",
-    "url": "https://page.kakao.com/content/64922999",
-    "title": "죽음에서 돌아온 박복한 영애, 이번 생에는 최종 보스 오라버니에게 사랑받고 있어요",
-    "seriesTitle": "죽음에서 돌아온 박복한 영애, 이번 생에는 최종 보스 오라버니에게 사랑받고 있어요",
+    "id": "49864467",
+    "url": "https://page.kakao.com/content/49864467",
+    "title": "원펀맨",
+    "seriesTitle": "원펀맨",
     "authors": [
-      "야마이모 산타로",
-      "유즈 레몬"
+      "ONE",
+      "무라타 유스케"
     ],
-    "cover": "https://dn-img-page.kakao.com/download/resource?kid=cRoVXH/hAFrQO4kNg/kZk8dNXhT9oDzq0mVSTd80&filename=th3",
-    "category": "웹툰 / 로판",
+    "cover": "https://dn-img-page.kakao.com/download/resource?kid=Khj9n/dJMcagH0BTe/mYgx0KVN0uNJkMFwsWify1&filename=th3",
+    "category": "웹툰 / 액션",
     "rating": "all",
     "rank": null,
     "rankList": "lookup",
     "releasedAt": null,
-    "updatedAt": "2026-06-02T01:01:03.000Z",
+    "updatedAt": "2026-11-25T15:01:05.000Z",
     "price": {
       "currency": "TICKET",
       "current": null,
@@ -894,11 +1029,11 @@
     },
     "promo": {
       "waitFree": false,
-      "waitFreeHours": 24,
-      "freeEpisodes": 1,
+      "waitFreeHours": 48,
+      "freeEpisodes": 3,
       "allFree": false,
-      "views": 4823
+      "views": 1560990
     },
-    "titleKey": "죽음에서돌아온박복한영애이번생에는최종보스오라버니에게사랑받고있어요"
+    "titleKey": "원펀맨"
   }
 ]
