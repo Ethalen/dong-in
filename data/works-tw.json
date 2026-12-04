@@ -484,13 +484,13 @@
       "renta_tw"
     ],
     "multiStore": true,
-    "bestRank": 22,
+    "bestRank": 21,
     "offers": [
       {
         "source": "renta_tw",
         "url": "https://tw.myrenta.com/item/290091",
         "title": "最後可以再拜託您一件事嗎？",
-        "rank": 22,
+        "rank": 21,
         "rankList": "month",
         "releasedAt": "2024-04-02T00:00:00.000Z",
         "updatedAt": "2026-10-23T00:00:00.000Z",
@@ -1177,7 +1177,7 @@
     ],
     "category": "漫畫",
     "releasedAt": "2026-07-16T00:00:00.000Z",
-    "updatedAt": "2026-08-20T00:00:00.000Z",
+    "updatedAt": "2026-12-05T00:00:00.000Z",
     "sources": [
       "bookwalker_tw",
       "renta_tw"
@@ -1212,14 +1212,14 @@
         "rank": null,
         "rankList": "lookup",
         "releasedAt": "2026-07-16T00:00:00.000Z",
-        "updatedAt": "2026-08-20T00:00:00.000Z",
+        "updatedAt": "2026-12-05T00:00:00.000Z",
         "price": {
           "currency": "TWD",
           "current": 80,
           "regular": 80,
           "discountRate": 0,
           "unit": "volume",
-          "volume": 11
+          "volume": 12
         },
         "promo": null
       }
@@ -1474,6 +1474,44 @@
     ]
   },
   {
+    "key": "眷顧之子的結婚明明是偽裝契約精英騎士大人卻很寵愛我",
+    "region": "TW",
+    "title": "眷顧之子的結婚～明明是偽裝契約，精英騎士大人卻很寵愛我～",
+    "cover": "https://cover.myrenta.com/1847411.jpg",
+    "authors": [
+      "大空あいか",
+      "露原そら"
+    ],
+    "category": "少女漫畫",
+    "releasedAt": "2026-10-25T00:00:00.000Z",
+    "updatedAt": "2026-11-20T00:00:00.000Z",
+    "sources": [
+      "renta_tw"
+    ],
+    "multiStore": false,
+    "bestRank": 9,
+    "offers": [
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/981831",
+        "title": "眷顧之子的結婚～明明是偽裝契約，精英騎士大人卻很寵愛我～",
+        "rank": 9,
+        "rankList": "month",
+        "releasedAt": "2026-10-25T00:00:00.000Z",
+        "updatedAt": "2026-11-20T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 39,
+          "regular": 39,
+          "discountRate": 0,
+          "unit": "episode",
+          "volume": 11
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
     "key": "轉生成壞人大小姐之後決定成為尼特族",
     "region": "TW",
     "title": "轉生成壞人大小姐之後決定成為尼特族",
@@ -1525,13 +1563,13 @@
       "renta_tw"
     ],
     "multiStore": false,
-    "bestRank": 12,
+    "bestRank": 13,
     "offers": [
       {
         "source": "renta_tw",
         "url": "https://tw.myrenta.com/item/885341",
         "title": "躲在超市後門抽菸的兩人",
-        "rank": 12,
+        "rank": 13,
         "rankList": "week",
         "releasedAt": "2026-06-04T00:00:00.000Z",
         "updatedAt": "2026-11-19T00:00:00.000Z",
@@ -1542,44 +1580,6 @@
           "discountRate": 0,
           "unit": "volume",
           "volume": 8
-        },
-        "promo": null
-      }
-    ]
-  },
-  {
-    "key": "眷顧之子的結婚明明是偽裝契約精英騎士大人卻很寵愛我",
-    "region": "TW",
-    "title": "眷顧之子的結婚～明明是偽裝契約，精英騎士大人卻很寵愛我～",
-    "cover": "https://cover.myrenta.com/1847411.jpg",
-    "authors": [
-      "大空あいか",
-      "露原そら"
-    ],
-    "category": "少女漫畫",
-    "releasedAt": "2026-10-25T00:00:00.000Z",
-    "updatedAt": "2026-11-20T00:00:00.000Z",
-    "sources": [
-      "renta_tw"
-    ],
-    "multiStore": false,
-    "bestRank": 13,
-    "offers": [
-      {
-        "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/981831",
-        "title": "眷顧之子的結婚～明明是偽裝契約，精英騎士大人卻很寵愛我～",
-        "rank": 13,
-        "rankList": "month",
-        "releasedAt": "2026-10-25T00:00:00.000Z",
-        "updatedAt": "2026-11-20T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 39,
-          "regular": 39,
-          "discountRate": 0,
-          "unit": "episode",
-          "volume": 11
         },
         "promo": null
       }
@@ -1623,81 +1623,6 @@
     ]
   },
   {
-    "key": "你認真要結這種婚嗎",
-    "region": "TW",
-    "title": "你認真要結這種婚嗎？",
-    "cover": "https://cover.myrenta.com/580441.jpg",
-    "authors": [
-      "AKIRA"
-    ],
-    "category": "少女漫畫",
-    "releasedAt": "2023-04-13T00:00:00.000Z",
-    "updatedAt": "2026-04-06T00:00:00.000Z",
-    "sources": [
-      "renta_tw"
-    ],
-    "multiStore": false,
-    "bestRank": 14,
-    "offers": [
-      {
-        "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/221791",
-        "title": "你認真要結這種婚嗎？",
-        "rank": 14,
-        "rankList": "week",
-        "releasedAt": "2023-04-13T00:00:00.000Z",
-        "updatedAt": "2026-04-06T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 39,
-          "regular": 39,
-          "discountRate": 0,
-          "unit": "episode",
-          "volume": 40
-        },
-        "promo": null
-      }
-    ]
-  },
-  {
-    "key": "致我深愛的未婚夫我們就此別過吧",
-    "region": "TW",
-    "title": "致我深愛的未婚夫，我們就此別過吧",
-    "cover": "https://cover.myrenta.com/1825001.jpg",
-    "authors": [
-      "維澄ヨウ",
-      "曽根原ツタ"
-    ],
-    "category": "少女漫畫",
-    "releasedAt": "2026-09-25T00:00:00.000Z",
-    "updatedAt": "2026-11-06T00:00:00.000Z",
-    "sources": [
-      "renta_tw"
-    ],
-    "multiStore": false,
-    "bestRank": 15,
-    "offers": [
-      {
-        "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/966971",
-        "title": "致我深愛的未婚夫，我們就此別過吧",
-        "rank": 15,
-        "rankList": "month",
-        "releasedAt": "2026-09-25T00:00:00.000Z",
-        "updatedAt": "2026-11-06T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 39,
-          "regular": 39,
-          "discountRate": 0,
-          "unit": "episode",
-          "volume": 11
-        },
-        "promo": null
-      }
-    ]
-  },
-  {
     "key": "反派角色只有死亡結局",
     "region": "TW",
     "title": "反派角色只有死亡結局 漫畫版",
@@ -1712,13 +1637,13 @@
       "renta_tw"
     ],
     "multiStore": false,
-    "bestRank": 16,
+    "bestRank": 15,
     "offers": [
       {
         "source": "renta_tw",
         "url": "https://tw.myrenta.com/item/256561",
         "title": "反派角色只有死亡結局 漫畫版",
-        "rank": 16,
+        "rank": 15,
         "rankList": "month",
         "releasedAt": "2023-11-08T00:00:00.000Z",
         "updatedAt": "2026-10-20T00:00:00.000Z",
@@ -1729,6 +1654,43 @@
           "discountRate": 0,
           "unit": "volume",
           "volume": 8
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
+    "key": "青春之箱",
+    "region": "TW",
+    "title": "青春之箱",
+    "cover": "https://cover.myrenta.com/669081.jpg",
+    "authors": [
+      "三浦 糀"
+    ],
+    "category": "少年漫畫",
+    "releasedAt": "2023-11-02T00:00:00.000Z",
+    "updatedAt": "2026-11-05T00:00:00.000Z",
+    "sources": [
+      "renta_tw"
+    ],
+    "multiStore": false,
+    "bestRank": 15,
+    "offers": [
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/256001",
+        "title": "青春之箱",
+        "rank": 15,
+        "rankList": "week",
+        "releasedAt": "2023-11-02T00:00:00.000Z",
+        "updatedAt": "2026-11-05T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 80,
+          "regular": 80,
+          "discountRate": 0,
+          "unit": "volume",
+          "volume": 25
         },
         "promo": null
       }
@@ -1749,13 +1711,13 @@
       "renta_tw"
     ],
     "multiStore": false,
-    "bestRank": 17,
+    "bestRank": 16,
     "offers": [
       {
         "source": "renta_tw",
         "url": "https://tw.myrenta.com/item/666901",
         "title": "橡樹之下",
-        "rank": 17,
+        "rank": 16,
         "rankList": "month",
         "releasedAt": "2025-07-25T00:00:00.000Z",
         "updatedAt": "2026-07-24T00:00:00.000Z",
@@ -1766,6 +1728,43 @@
           "discountRate": 21,
           "unit": "volume",
           "volume": 3
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
+    "key": "皎潔深宵之月",
+    "region": "TW",
+    "title": "皎潔深宵之月",
+    "cover": "https://cover.myrenta.com/503831.jpg",
+    "authors": [
+      "山森三香"
+    ],
+    "category": "少女漫畫",
+    "releasedAt": "2022-04-14T00:00:00.000Z",
+    "updatedAt": "2026-09-17T00:00:00.000Z",
+    "sources": [
+      "renta_tw"
+    ],
+    "multiStore": false,
+    "bestRank": 16,
+    "offers": [
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/197051",
+        "title": "皎潔深宵之月",
+        "rank": 16,
+        "rankList": "week",
+        "releasedAt": "2022-04-14T00:00:00.000Z",
+        "updatedAt": "2026-09-17T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 80,
+          "regular": 80,
+          "discountRate": 0,
+          "unit": "volume",
+          "volume": 10
         },
         "promo": null
       }
@@ -1787,13 +1786,13 @@
       "renta_tw"
     ],
     "multiStore": false,
-    "bestRank": 18,
+    "bestRank": 17,
     "offers": [
       {
         "source": "renta_tw",
         "url": "https://tw.myrenta.com/item/44602",
         "title": "奉子離婚 身為無色人種的我會盡早生下孩子，讓你從我身邊解脫！",
-        "rank": 18,
+        "rank": 17,
         "rankList": "month",
         "releasedAt": "2022-11-29T00:00:00.000Z",
         "updatedAt": "2026-11-15T00:00:00.000Z",
@@ -1804,80 +1803,6 @@
           "discountRate": 0,
           "unit": "episode",
           "volume": 46
-        },
-        "promo": null
-      }
-    ]
-  },
-  {
-    "key": "我的男友之所以成為我姐夫的理由",
-    "region": "TW",
-    "title": "我的男友之所以成為我姐夫的理由",
-    "cover": "https://cover.myrenta.com/744991.jpg",
-    "authors": [
-      "美桜せりな"
-    ],
-    "category": "少女漫畫",
-    "releasedAt": "2024-03-21T00:00:00.000Z",
-    "updatedAt": "2026-11-30T00:00:00.000Z",
-    "sources": [
-      "renta_tw"
-    ],
-    "multiStore": false,
-    "bestRank": 18,
-    "offers": [
-      {
-        "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/284091",
-        "title": "我的男友之所以成為我姐夫的理由",
-        "rank": 18,
-        "rankList": "week",
-        "releasedAt": "2024-03-21T00:00:00.000Z",
-        "updatedAt": "2026-11-30T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 39,
-          "regular": 39,
-          "discountRate": 0,
-          "unit": "episode",
-          "volume": 39
-        },
-        "promo": null
-      }
-    ]
-  },
-  {
-    "key": "替嫁新娘的我卻被不擅示愛的邊境伯爵溺愛有加",
-    "region": "TW",
-    "title": "替嫁新娘的我，卻被不擅示愛的邊境伯爵溺愛有加（單話）",
-    "cover": "https://cover.myrenta.com/1698911.jpg",
-    "authors": [
-      "一ノ瀬かおる"
-    ],
-    "category": "少女漫畫",
-    "releasedAt": "2026-06-09T00:00:00.000Z",
-    "updatedAt": "2026-11-27T00:00:00.000Z",
-    "sources": [
-      "renta_tw"
-    ],
-    "multiStore": false,
-    "bestRank": 20,
-    "offers": [
-      {
-        "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/885901",
-        "title": "替嫁新娘的我，卻被不擅示愛的邊境伯爵溺愛有加（單話）",
-        "rank": 20,
-        "rankList": "week",
-        "releasedAt": "2026-06-09T00:00:00.000Z",
-        "updatedAt": "2026-11-27T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 30,
-          "regular": 30,
-          "discountRate": 0,
-          "unit": "episode",
-          "volume": 9
         },
         "promo": null
       }
@@ -1899,13 +1824,13 @@
       "renta_tw"
     ],
     "multiStore": false,
-    "bestRank": 21,
+    "bestRank": 18,
     "offers": [
       {
         "source": "renta_tw",
         "url": "https://tw.myrenta.com/item/55022",
         "title": "一對一的甜點課程",
-        "rank": 21,
+        "rank": 18,
         "rankList": "month",
         "releasedAt": "2025-09-08T00:00:00.000Z",
         "updatedAt": "2026-11-23T00:00:00.000Z",
@@ -1916,6 +1841,80 @@
           "discountRate": 0,
           "unit": "episode",
           "volume": 7
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
+    "key": "替嫁新娘的我卻被不擅示愛的邊境伯爵溺愛有加",
+    "region": "TW",
+    "title": "替嫁新娘的我，卻被不擅示愛的邊境伯爵溺愛有加（單話）",
+    "cover": "https://cover.myrenta.com/1698911.jpg",
+    "authors": [
+      "一ノ瀬かおる"
+    ],
+    "category": "少女漫畫",
+    "releasedAt": "2026-06-09T00:00:00.000Z",
+    "updatedAt": "2026-11-27T00:00:00.000Z",
+    "sources": [
+      "renta_tw"
+    ],
+    "multiStore": false,
+    "bestRank": 19,
+    "offers": [
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/885901",
+        "title": "替嫁新娘的我，卻被不擅示愛的邊境伯爵溺愛有加（單話）",
+        "rank": 19,
+        "rankList": "week",
+        "releasedAt": "2026-06-09T00:00:00.000Z",
+        "updatedAt": "2026-11-27T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 30,
+          "regular": 30,
+          "discountRate": 0,
+          "unit": "episode",
+          "volume": 9
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
+    "key": "姍姍來遲的青春",
+    "region": "TW",
+    "title": "姍姍來遲的青春",
+    "cover": "https://cover.myrenta.com/1662171.jpg",
+    "authors": [
+      "吉良 はなまる"
+    ],
+    "category": "少女漫畫",
+    "releasedAt": "2026-05-07T00:00:00.000Z",
+    "updatedAt": "2026-12-03T00:00:00.000Z",
+    "sources": [
+      "renta_tw"
+    ],
+    "multiStore": false,
+    "bestRank": 21,
+    "offers": [
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/861691",
+        "title": "姍姍來遲的青春",
+        "rank": 21,
+        "rankList": "week",
+        "releasedAt": "2026-05-07T00:00:00.000Z",
+        "updatedAt": "2026-12-03T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 86,
+          "regular": 98,
+          "discountRate": 12,
+          "unit": "volume",
+          "volume": 2
         },
         "promo": null
       }
@@ -1937,13 +1936,13 @@
       "renta_tw"
     ],
     "multiStore": false,
-    "bestRank": 23,
+    "bestRank": 22,
     "offers": [
       {
         "source": "renta_tw",
         "url": "https://tw.myrenta.com/item/179661",
         "title": "葬送的芙莉蓮",
-        "rank": 23,
+        "rank": 22,
         "rankList": "month",
         "releasedAt": "2021-08-12T00:00:00.000Z",
         "updatedAt": "2026-04-16T00:00:00.000Z",
@@ -1975,13 +1974,13 @@
       "renta_tw"
     ],
     "multiStore": false,
-    "bestRank": 24,
+    "bestRank": 23,
     "offers": [
       {
         "source": "renta_tw",
         "url": "https://tw.myrenta.com/item/625611",
         "title": "拯救替身千金的是冷酷無情冰之王子的愛",
-        "rank": 24,
+        "rank": 23,
         "rankList": "month",
         "releasedAt": "2025-05-25T00:00:00.000Z",
         "updatedAt": "2026-12-01T00:00:00.000Z",
@@ -2012,13 +2011,13 @@
       "renta_tw"
     ],
     "multiStore": false,
-    "bestRank": 24,
+    "bestRank": 23,
     "offers": [
       {
         "source": "renta_tw",
         "url": "https://tw.myrenta.com/item/684221",
         "title": "對人生感到疲憊的最強魔術師決定放下心去睡覺（單話）",
-        "rank": 24,
+        "rank": 23,
         "rankList": "week",
         "releasedAt": "2025-09-09T00:00:00.000Z",
         "updatedAt": "2026-05-27T00:00:00.000Z",
