@@ -45,9 +45,9 @@
         "updatedAt": "2026-10-15T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 88,
+          "current": 112,
           "regular": 112,
-          "discountRate": 21,
+          "discountRate": 0,
           "unit": "volume",
           "rental": 14,
           "isbn": "9786260303785",
@@ -116,6 +116,66 @@
     ]
   },
   {
+    "key": "異世界的處置依社畜而定漫畫",
+    "region": "TW",
+    "title": "異世界的處置依社畜而定(漫畫)",
+    "cover": "https://taiwan-image.bookwalker.com.tw/product/308709/308709_1.jpg",
+    "authors": [
+      "采和輝",
+      "八月八",
+      "大橋キッカ"
+    ],
+    "category": "漫畫",
+    "releasedAt": "2022-11-16T00:00:00.000Z",
+    "updatedAt": "2026-10-01T00:00:00.000Z",
+    "sources": [
+      "bookwalker_tw",
+      "renta_tw"
+    ],
+    "multiStore": true,
+    "bestRank": 4,
+    "offers": [
+      {
+        "source": "bookwalker_tw",
+        "url": "https://www.bookwalker.com.tw/product/308709",
+        "title": "異世界的處置依社畜而定(07)",
+        "rank": 4,
+        "rankList": "rank",
+        "releasedAt": "2026-10-01T00:00:00.000Z",
+        "updatedAt": "2026-10-01T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 98,
+          "regular": 98,
+          "discountRate": 0,
+          "unit": "volume",
+          "rental": 12,
+          "isbn": "9786260302245",
+          "volume": 7
+        },
+        "promo": null
+      },
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/212691",
+        "title": "異世界的處置依社畜而定(漫畫)",
+        "rank": null,
+        "rankList": "lookup",
+        "releasedAt": "2022-11-16T00:00:00.000Z",
+        "updatedAt": "2026-10-01T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 98,
+          "regular": 98,
+          "discountRate": 0,
+          "unit": "volume",
+          "volume": 7
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
     "key": "你好身為魔女的我被心上人委託製作迷情藥",
     "region": "TW",
     "title": "你好，身為魔女的我，被心上人委託製作迷情藥",
@@ -132,13 +192,13 @@
       "renta_tw"
     ],
     "multiStore": true,
-    "bestRank": 3,
+    "bestRank": 4,
     "offers": [
       {
         "source": "renta_tw",
         "url": "https://tw.myrenta.com/item/207011",
         "title": "你好，身為魔女的我，被心上人委託製作迷情藥",
-        "rank": 3,
+        "rank": 4,
         "rankList": "month",
         "releasedAt": "2022-08-01T00:00:00.000Z",
         "updatedAt": "2026-10-06T00:00:00.000Z",
@@ -169,66 +229,6 @@
           "rental": 13,
           "isbn": "9786264682589",
           "volume": 5
-        },
-        "promo": null
-      }
-    ]
-  },
-  {
-    "key": "異世界的處置依社畜而定漫畫",
-    "region": "TW",
-    "title": "異世界的處置依社畜而定(漫畫)",
-    "cover": "https://taiwan-image.bookwalker.com.tw/product/308709/308709_1.jpg",
-    "authors": [
-      "采和輝",
-      "八月八",
-      "大橋キッカ"
-    ],
-    "category": "漫畫",
-    "releasedAt": "2022-11-16T00:00:00.000Z",
-    "updatedAt": "2026-10-01T00:00:00.000Z",
-    "sources": [
-      "bookwalker_tw",
-      "renta_tw"
-    ],
-    "multiStore": true,
-    "bestRank": 4,
-    "offers": [
-      {
-        "source": "bookwalker_tw",
-        "url": "https://www.bookwalker.com.tw/product/308709",
-        "title": "異世界的處置依社畜而定(07)",
-        "rank": 4,
-        "rankList": "rank",
-        "releasedAt": "2026-10-01T00:00:00.000Z",
-        "updatedAt": "2026-10-01T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 77,
-          "regular": 98,
-          "discountRate": 21,
-          "unit": "volume",
-          "rental": 12,
-          "isbn": "9786260302245",
-          "volume": 7
-        },
-        "promo": null
-      },
-      {
-        "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/212691",
-        "title": "異世界的處置依社畜而定(漫畫)",
-        "rank": null,
-        "rankList": "lookup",
-        "releasedAt": "2022-11-16T00:00:00.000Z",
-        "updatedAt": "2026-10-01T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 98,
-          "regular": 98,
-          "discountRate": 0,
-          "unit": "volume",
-          "volume": 7
         },
         "promo": null
       }
@@ -280,9 +280,9 @@
         "updatedAt": "2026-11-05T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 101,
+          "current": 120,
           "regular": 120,
-          "discountRate": 16,
+          "discountRate": 0,
           "unit": "volume",
           "rental": 15,
           "isbn": null,
@@ -308,13 +308,13 @@
       "renta_tw"
     ],
     "multiStore": true,
-    "bestRank": 9,
+    "bestRank": 8,
     "offers": [
       {
         "source": "renta_tw",
         "url": "https://tw.myrenta.com/item/452211",
         "title": "愚者之夜",
-        "rank": 9,
+        "rank": 8,
         "rankList": "month",
         "releasedAt": "2024-10-18T00:00:00.000Z",
         "updatedAt": "2026-10-20T00:00:00.000Z",
@@ -338,9 +338,9 @@
         "updatedAt": "2026-10-20T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 77,
+          "current": 88,
           "regular": 98,
-          "discountRate": 21,
+          "discountRate": 10,
           "unit": "volume",
           "rental": 12,
           "isbn": "9786264555494",
@@ -379,9 +379,9 @@
         "updatedAt": "2026-10-01T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 67,
+          "current": 68,
           "regular": 80,
-          "discountRate": 16,
+          "discountRate": 15,
           "unit": "volume",
           "rental": 10,
           "isbn": null,
@@ -455,9 +455,9 @@
         "updatedAt": "2026-11-05T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 88,
+          "current": 89,
           "regular": 105,
-          "discountRate": 16,
+          "discountRate": 15,
           "unit": "volume",
           "rental": 13,
           "isbn": null,
@@ -484,13 +484,13 @@
       "renta_tw"
     ],
     "multiStore": true,
-    "bestRank": 21,
+    "bestRank": 22,
     "offers": [
       {
         "source": "renta_tw",
         "url": "https://tw.myrenta.com/item/290091",
         "title": "最後可以再拜託您一件事嗎？",
-        "rank": 21,
+        "rank": 22,
         "rankList": "month",
         "releasedAt": "2024-04-02T00:00:00.000Z",
         "updatedAt": "2026-10-23T00:00:00.000Z",
@@ -514,9 +514,9 @@
         "updatedAt": "2026-10-21T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 91,
+          "current": 115,
           "regular": 115,
-          "discountRate": 21,
+          "discountRate": 0,
           "unit": "volume",
           "rental": 14,
           "isbn": "9786264536424",
@@ -554,9 +554,9 @@
         "updatedAt": "2026-09-25T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 91,
+          "current": 98,
           "regular": 115,
-          "discountRate": 21,
+          "discountRate": 15,
           "unit": "volume",
           "rental": 14,
           "isbn": "9786264682374",
@@ -612,9 +612,9 @@
         "updatedAt": "2026-10-01T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 88,
+          "current": 105,
           "regular": 105,
-          "discountRate": 16,
+          "discountRate": 0,
           "unit": "volume",
           "rental": 13,
           "isbn": null,
@@ -670,9 +670,9 @@
         "updatedAt": "2026-09-22T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 77,
+          "current": 98,
           "regular": 98,
-          "discountRate": 21,
+          "discountRate": 0,
           "unit": "volume",
           "rental": 12,
           "isbn": "9786264497725",
@@ -729,9 +729,9 @@
         "updatedAt": "2026-10-01T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 88,
+          "current": 105,
           "regular": 105,
-          "discountRate": 16,
+          "discountRate": 0,
           "unit": "volume",
           "rental": 13,
           "isbn": null,
@@ -845,9 +845,9 @@
         "updatedAt": "2026-10-15T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 134,
+          "current": 160,
           "regular": 160,
-          "discountRate": 16,
+          "discountRate": 0,
           "unit": "volume",
           "rental": 20,
           "isbn": null,
@@ -903,9 +903,9 @@
         "updatedAt": "2026-10-20T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 31,
+          "current": 39,
           "regular": 39,
-          "discountRate": 21,
+          "discountRate": 0,
           "unit": "volume",
           "rental": 5,
           "isbn": null,
@@ -961,9 +961,9 @@
         "updatedAt": "2026-10-01T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 67,
+          "current": 68,
           "regular": 80,
-          "discountRate": 16,
+          "discountRate": 15,
           "unit": "volume",
           "rental": 10,
           "isbn": null,
@@ -1019,9 +1019,9 @@
         "updatedAt": "2026-10-15T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 67,
+          "current": 80,
           "regular": 80,
-          "discountRate": 16,
+          "discountRate": 0,
           "unit": "volume",
           "rental": 10,
           "isbn": null,
@@ -1136,9 +1136,9 @@
         "updatedAt": "2026-10-20T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 31,
+          "current": 39,
           "regular": 39,
-          "discountRate": 21,
+          "discountRate": 0,
           "unit": "volume",
           "rental": 5,
           "isbn": null,
@@ -1195,9 +1195,9 @@
         "updatedAt": "2026-08-20T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 67,
+          "current": 68,
           "regular": 80,
-          "discountRate": 16,
+          "discountRate": 15,
           "unit": "volume",
           "rental": 10,
           "isbn": null,
@@ -1336,13 +1336,13 @@
       "renta_tw"
     ],
     "multiStore": false,
-    "bestRank": 4,
+    "bestRank": 3,
     "offers": [
       {
         "source": "renta_tw",
         "url": "https://tw.myrenta.com/item/953481",
         "title": "我又不會吃了妳～我和前不良少年的戀愛情事",
-        "rank": 4,
+        "rank": 3,
         "rankList": "month",
         "releasedAt": "2026-08-25T00:00:00.000Z",
         "updatedAt": "2026-11-13T00:00:00.000Z",
@@ -1435,18 +1435,16 @@
     ]
   },
   {
-    "key": "雖然作為救世主被召喚到異世界但因年過30只好來偷開咖啡廳",
+    "key": "姍姍來遲的青春",
     "region": "TW",
-    "title": "雖然作為救世主被召喚到異世界，但因年過30，只好來偷開咖啡廳。",
-    "cover": "https://cover.myrenta.com/483031.jpg",
+    "title": "姍姍來遲的青春",
+    "cover": "https://cover.myrenta.com/1662171.jpg",
     "authors": [
-      "近江谷",
-      "櫻田靈子",
-      "和泉杏花"
+      "吉良 はなまる"
     ],
-    "category": "少年漫畫",
-    "releasedAt": "2021-12-30T00:00:00.000Z",
-    "updatedAt": "2026-08-26T00:00:00.000Z",
+    "category": "少女漫畫",
+    "releasedAt": "2026-05-07T00:00:00.000Z",
+    "updatedAt": "2026-12-03T00:00:00.000Z",
     "sources": [
       "renta_tw"
     ],
@@ -1455,19 +1453,19 @@
     "offers": [
       {
         "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/189491",
-        "title": "雖然作為救世主被召喚到異世界，但因年過30，只好來偷開咖啡廳。",
+        "url": "https://tw.myrenta.com/item/861691",
+        "title": "姍姍來遲的青春",
         "rank": 8,
-        "rankList": "month",
-        "releasedAt": "2021-12-30T00:00:00.000Z",
-        "updatedAt": "2026-08-26T00:00:00.000Z",
+        "rankList": "week",
+        "releasedAt": "2026-05-07T00:00:00.000Z",
+        "updatedAt": "2026-12-03T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 105,
-          "regular": 105,
-          "discountRate": 0,
+          "current": 86,
+          "regular": 98,
+          "discountRate": 12,
           "unit": "volume",
-          "volume": 5
+          "volume": 2
         },
         "promo": null
       }
@@ -1488,13 +1486,13 @@
       "renta_tw"
     ],
     "multiStore": false,
-    "bestRank": 11,
+    "bestRank": 9,
     "offers": [
       {
         "source": "renta_tw",
         "url": "https://tw.myrenta.com/item/340151",
         "title": "轉生成壞人大小姐之後決定成為尼特族",
-        "rank": 11,
+        "rank": 9,
         "rankList": "month",
         "releasedAt": "2024-05-29T00:00:00.000Z",
         "updatedAt": "2026-11-18T00:00:00.000Z",
@@ -1505,6 +1503,158 @@
           "discountRate": 0,
           "unit": "volume",
           "volume": 3
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
+    "key": "gachiakuta",
+    "region": "TW",
+    "title": "GACHIAKUTA",
+    "cover": "https://cover.myrenta.com/570281.jpg",
+    "authors": [
+      "裏那圭",
+      "晏童秀吉(graffiti design)"
+    ],
+    "category": "少年漫畫",
+    "releasedAt": "2023-02-23T00:00:00.000Z",
+    "updatedAt": "2026-11-19T00:00:00.000Z",
+    "sources": [
+      "renta_tw"
+    ],
+    "multiStore": false,
+    "bestRank": 9,
+    "offers": [
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/219521",
+        "title": "GACHIAKUTA",
+        "rank": 9,
+        "rankList": "week",
+        "releasedAt": "2023-02-23T00:00:00.000Z",
+        "updatedAt": "2026-11-19T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 80,
+          "regular": 80,
+          "discountRate": 0,
+          "unit": "volume",
+          "volume": 18
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
+    "key": "雖然作為救世主被召喚到異世界但因年過30只好來偷開咖啡廳",
+    "region": "TW",
+    "title": "雖然作為救世主被召喚到異世界，但因年過30，只好來偷開咖啡廳。",
+    "cover": "https://cover.myrenta.com/483031.jpg",
+    "authors": [
+      "近江谷",
+      "櫻田靈子",
+      "和泉杏花"
+    ],
+    "category": "少年漫畫",
+    "releasedAt": "2021-12-30T00:00:00.000Z",
+    "updatedAt": "2026-08-26T00:00:00.000Z",
+    "sources": [
+      "renta_tw"
+    ],
+    "multiStore": false,
+    "bestRank": 10,
+    "offers": [
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/189491",
+        "title": "雖然作為救世主被召喚到異世界，但因年過30，只好來偷開咖啡廳。",
+        "rank": 10,
+        "rankList": "month",
+        "releasedAt": "2021-12-30T00:00:00.000Z",
+        "updatedAt": "2026-08-26T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 105,
+          "regular": 105,
+          "discountRate": 0,
+          "unit": "volume",
+          "volume": 5
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
+    "key": "橡樹之下",
+    "region": "TW",
+    "title": "橡樹之下",
+    "cover": "https://cover.myrenta.com/1352981.jpg",
+    "authors": [
+      "P"
+    ],
+    "category": "少女漫畫",
+    "releasedAt": "2025-07-25T00:00:00.000Z",
+    "updatedAt": "2026-07-24T00:00:00.000Z",
+    "sources": [
+      "renta_tw"
+    ],
+    "multiStore": false,
+    "bestRank": 12,
+    "offers": [
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/666901",
+        "title": "橡樹之下",
+        "rank": 12,
+        "rankList": "month",
+        "releasedAt": "2025-07-25T00:00:00.000Z",
+        "updatedAt": "2026-07-24T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 225,
+          "regular": 285,
+          "discountRate": 21,
+          "unit": "volume",
+          "volume": 3
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
+    "key": "藥師少女的獨語",
+    "region": "TW",
+    "title": "藥師少女的獨語",
+    "cover": "https://cover.myrenta.com/1702001.jpg",
+    "authors": [
+      "日向夏",
+      "ねこクラゲ"
+    ],
+    "category": "少年漫畫",
+    "releasedAt": "2026-06-18T00:00:00.000Z",
+    "updatedAt": "2026-08-06T00:00:00.000Z",
+    "sources": [
+      "renta_tw"
+    ],
+    "multiStore": false,
+    "bestRank": 13,
+    "offers": [
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/886441",
+        "title": "藥師少女的獨語",
+        "rank": 13,
+        "rankList": "week",
+        "releasedAt": "2026-06-18T00:00:00.000Z",
+        "updatedAt": "2026-08-06T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 105,
+          "regular": 105,
+          "discountRate": 0,
+          "unit": "volume",
+          "volume": 16
         },
         "promo": null
       }
@@ -1526,13 +1676,13 @@
       "renta_tw"
     ],
     "multiStore": false,
-    "bestRank": 12,
+    "bestRank": 14,
     "offers": [
       {
         "source": "renta_tw",
         "url": "https://tw.myrenta.com/item/981831",
         "title": "眷顧之子的結婚～明明是偽裝契約，精英騎士大人卻很寵愛我～",
-        "rank": 12,
+        "rank": 14,
         "rankList": "month",
         "releasedAt": "2026-10-25T00:00:00.000Z",
         "updatedAt": "2026-11-20T00:00:00.000Z",
@@ -1543,43 +1693,6 @@
           "discountRate": 0,
           "unit": "episode",
           "volume": 11
-        },
-        "promo": null
-      }
-    ]
-  },
-  {
-    "key": "綠蔭之冠",
-    "region": "TW",
-    "title": "綠蔭之冠",
-    "cover": "https://cover.myrenta.com/1547731.jpg",
-    "authors": [
-      "Binu"
-    ],
-    "category": "少女漫畫",
-    "releasedAt": "2026-02-06T00:00:00.000Z",
-    "updatedAt": "2026-06-26T00:00:00.000Z",
-    "sources": [
-      "renta_tw"
-    ],
-    "multiStore": false,
-    "bestRank": 13,
-    "offers": [
-      {
-        "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/789631",
-        "title": "綠蔭之冠",
-        "rank": 13,
-        "rankList": "week",
-        "releasedAt": "2026-02-06T00:00:00.000Z",
-        "updatedAt": "2026-06-26T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 225,
-          "regular": 285,
-          "discountRate": 21,
-          "unit": "volume",
-          "volume": 4
         },
         "promo": null
       }
@@ -1600,13 +1713,13 @@
       "renta_tw"
     ],
     "multiStore": false,
-    "bestRank": 14,
+    "bestRank": 15,
     "offers": [
       {
         "source": "renta_tw",
         "url": "https://tw.myrenta.com/item/114711",
         "title": "SKIP‧BEAT！─華麗的挑戰─",
-        "rank": 14,
+        "rank": 15,
         "rankList": "month",
         "releasedAt": "2019-07-11T00:00:00.000Z",
         "updatedAt": "2026-07-16T00:00:00.000Z",
@@ -1623,127 +1736,17 @@
     ]
   },
   {
-    "key": "躲在超市後門抽菸的兩人",
+    "key": "葬送的芙莉蓮",
     "region": "TW",
-    "title": "躲在超市後門抽菸的兩人",
-    "cover": "https://cover.myrenta.com/1697001.jpg",
+    "title": "葬送的芙莉蓮",
+    "cover": "https://cover.myrenta.com/458761.jpg",
     "authors": [
-      "地主"
+      "山田鐘人",
+      "阿部司"
     ],
     "category": "少年漫畫",
-    "releasedAt": "2026-06-04T00:00:00.000Z",
-    "updatedAt": "2026-11-19T00:00:00.000Z",
-    "sources": [
-      "renta_tw"
-    ],
-    "multiStore": false,
-    "bestRank": 14,
-    "offers": [
-      {
-        "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/885341",
-        "title": "躲在超市後門抽菸的兩人",
-        "rank": 14,
-        "rankList": "week",
-        "releasedAt": "2026-06-04T00:00:00.000Z",
-        "updatedAt": "2026-11-19T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 120,
-          "regular": 120,
-          "discountRate": 0,
-          "unit": "volume",
-          "volume": 8
-        },
-        "promo": null
-      }
-    ]
-  },
-  {
-    "key": "橡樹之下",
-    "region": "TW",
-    "title": "橡樹之下",
-    "cover": "https://cover.myrenta.com/1352981.jpg",
-    "authors": [
-      "P"
-    ],
-    "category": "少女漫畫",
-    "releasedAt": "2025-07-25T00:00:00.000Z",
-    "updatedAt": "2026-07-24T00:00:00.000Z",
-    "sources": [
-      "renta_tw"
-    ],
-    "multiStore": false,
-    "bestRank": 15,
-    "offers": [
-      {
-        "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/666901",
-        "title": "橡樹之下",
-        "rank": 15,
-        "rankList": "month",
-        "releasedAt": "2025-07-25T00:00:00.000Z",
-        "updatedAt": "2026-07-24T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 225,
-          "regular": 285,
-          "discountRate": 21,
-          "unit": "volume",
-          "volume": 3
-        },
-        "promo": null
-      }
-    ]
-  },
-  {
-    "key": "姍姍來遲的青春",
-    "region": "TW",
-    "title": "姍姍來遲的青春",
-    "cover": "https://cover.myrenta.com/1662171.jpg",
-    "authors": [
-      "吉良 はなまる"
-    ],
-    "category": "少女漫畫",
-    "releasedAt": "2026-05-07T00:00:00.000Z",
-    "updatedAt": "2026-12-03T00:00:00.000Z",
-    "sources": [
-      "renta_tw"
-    ],
-    "multiStore": false,
-    "bestRank": 15,
-    "offers": [
-      {
-        "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/861691",
-        "title": "姍姍來遲的青春",
-        "rank": 15,
-        "rankList": "week",
-        "releasedAt": "2026-05-07T00:00:00.000Z",
-        "updatedAt": "2026-12-03T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 86,
-          "regular": 98,
-          "discountRate": 12,
-          "unit": "volume",
-          "volume": 2
-        },
-        "promo": null
-      }
-    ]
-  },
-  {
-    "key": "反派角色只有死亡結局",
-    "region": "TW",
-    "title": "反派角色只有死亡結局 漫畫版",
-    "cover": "https://cover.myrenta.com/671701.jpg",
-    "authors": [
-      "SUOL"
-    ],
-    "category": "少女漫畫",
-    "releasedAt": "2023-11-08T00:00:00.000Z",
-    "updatedAt": "2026-10-20T00:00:00.000Z",
+    "releasedAt": "2021-08-12T00:00:00.000Z",
+    "updatedAt": "2026-04-16T00:00:00.000Z",
     "sources": [
       "renta_tw"
     ],
@@ -1752,95 +1755,19 @@
     "offers": [
       {
         "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/256561",
-        "title": "反派角色只有死亡結局 漫畫版",
+        "url": "https://tw.myrenta.com/item/179661",
+        "title": "葬送的芙莉蓮",
         "rank": 16,
         "rankList": "month",
-        "releasedAt": "2023-11-08T00:00:00.000Z",
-        "updatedAt": "2026-10-20T00:00:00.000Z",
+        "releasedAt": "2021-08-12T00:00:00.000Z",
+        "updatedAt": "2026-04-16T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 320,
-          "regular": 320,
+          "current": 80,
+          "regular": 80,
           "discountRate": 0,
           "unit": "volume",
-          "volume": 8
-        },
-        "promo": null
-      }
-    ]
-  },
-  {
-    "key": "修羅幼女的英雄傳被嘲諷為半吊子的傭兵轉生成幼女後登上頂點",
-    "region": "TW",
-    "title": "修羅幼女的英雄傳～被嘲諷為半吊子的傭兵，轉生成幼女後登上頂點～",
-    "cover": "https://cover.myrenta.com/1406521.jpg",
-    "authors": [
-      "むらたん",
-      "沙城 流"
-    ],
-    "category": "少年漫畫",
-    "releasedAt": "2025-09-25T00:00:00.000Z",
-    "updatedAt": "2026-12-03T00:00:00.000Z",
-    "sources": [
-      "renta_tw"
-    ],
-    "multiStore": false,
-    "bestRank": 16,
-    "offers": [
-      {
-        "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/695471",
-        "title": "修羅幼女的英雄傳～被嘲諷為半吊子的傭兵，轉生成幼女後登上頂點～",
-        "rank": 16,
-        "rankList": "week",
-        "releasedAt": "2025-09-25T00:00:00.000Z",
-        "updatedAt": "2026-12-03T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 39,
-          "regular": 39,
-          "discountRate": 0,
-          "unit": "episode",
-          "volume": 23
-        },
-        "promo": null
-      }
-    ]
-  },
-  {
-    "key": "一對一的甜點課程",
-    "region": "TW",
-    "title": "一對一的甜點課程",
-    "cover": "https://cover.myrenta.com/396942.jpg",
-    "authors": [
-      "富絵",
-      "姫月鏡香"
-    ],
-    "category": "少女漫畫",
-    "releasedAt": "2025-09-08T00:00:00.000Z",
-    "updatedAt": "2026-11-23T00:00:00.000Z",
-    "sources": [
-      "renta_tw"
-    ],
-    "multiStore": false,
-    "bestRank": 17,
-    "offers": [
-      {
-        "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/55022",
-        "title": "一對一的甜點課程",
-        "rank": 17,
-        "rankList": "month",
-        "releasedAt": "2025-09-08T00:00:00.000Z",
-        "updatedAt": "2026-11-23T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 40,
-          "regular": 40,
-          "discountRate": 0,
-          "unit": "episode",
-          "volume": 7
+          "volume": 15
         },
         "promo": null
       }
@@ -1861,13 +1788,13 @@
       "renta_tw"
     ],
     "multiStore": false,
-    "bestRank": 17,
+    "bestRank": 16,
     "offers": [
       {
         "source": "renta_tw",
         "url": "https://tw.myrenta.com/item/234941",
         "title": "大蛇的新娘",
-        "rank": 17,
+        "rank": 16,
         "rankList": "week",
         "releasedAt": "2023-09-12T00:00:00.000Z",
         "updatedAt": "2026-04-16T00:00:00.000Z",
@@ -1899,13 +1826,13 @@
       "renta_tw"
     ],
     "multiStore": false,
-    "bestRank": 18,
+    "bestRank": 17,
     "offers": [
       {
         "source": "renta_tw",
         "url": "https://tw.myrenta.com/item/44602",
         "title": "奉子離婚 身為無色人種的我會盡早生下孩子，讓你從我身邊解脫！",
-        "rank": 18,
+        "rank": 17,
         "rankList": "month",
         "releasedAt": "2022-11-29T00:00:00.000Z",
         "updatedAt": "2026-11-15T00:00:00.000Z",
@@ -1922,109 +1849,34 @@
     ]
   },
   {
-    "key": "皎潔深宵之月",
+    "key": "躲在超市後門抽菸的兩人",
     "region": "TW",
-    "title": "皎潔深宵之月",
-    "cover": "https://cover.myrenta.com/503831.jpg",
+    "title": "躲在超市後門抽菸的兩人",
+    "cover": "https://cover.myrenta.com/1697001.jpg",
     "authors": [
-      "山森三香"
-    ],
-    "category": "少女漫畫",
-    "releasedAt": "2022-04-14T00:00:00.000Z",
-    "updatedAt": "2026-09-17T00:00:00.000Z",
-    "sources": [
-      "renta_tw"
-    ],
-    "multiStore": false,
-    "bestRank": 19,
-    "offers": [
-      {
-        "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/197051",
-        "title": "皎潔深宵之月",
-        "rank": 19,
-        "rankList": "week",
-        "releasedAt": "2022-04-14T00:00:00.000Z",
-        "updatedAt": "2026-09-17T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 80,
-          "regular": 80,
-          "discountRate": 0,
-          "unit": "volume",
-          "volume": 10
-        },
-        "promo": null
-      }
-    ]
-  },
-  {
-    "key": "葬送的芙莉蓮",
-    "region": "TW",
-    "title": "葬送的芙莉蓮",
-    "cover": "https://cover.myrenta.com/458761.jpg",
-    "authors": [
-      "山田鐘人",
-      "阿部司"
+      "地主"
     ],
     "category": "少年漫畫",
-    "releasedAt": "2021-08-12T00:00:00.000Z",
-    "updatedAt": "2026-04-16T00:00:00.000Z",
+    "releasedAt": "2026-06-04T00:00:00.000Z",
+    "updatedAt": "2026-11-19T00:00:00.000Z",
     "sources": [
       "renta_tw"
     ],
     "multiStore": false,
-    "bestRank": 22,
+    "bestRank": 17,
     "offers": [
       {
         "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/179661",
-        "title": "葬送的芙莉蓮",
-        "rank": 22,
-        "rankList": "month",
-        "releasedAt": "2021-08-12T00:00:00.000Z",
-        "updatedAt": "2026-04-16T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 80,
-          "regular": 80,
-          "discountRate": 0,
-          "unit": "volume",
-          "volume": 15
-        },
-        "promo": null
-      }
-    ]
-  },
-  {
-    "key": "fategrandorderepicofremnant亞種特異點ex深海電腦樂土seraph",
-    "region": "TW",
-    "title": "Fate/Grand Order ‐Epic of Remnant‐亞種特異點EX 深海電腦樂土 SE.RA.PH",
-    "cover": "https://cover.myrenta.com/383351.jpg",
-    "authors": [
-      "西出ケンゴロー"
-    ],
-    "category": "少年漫畫",
-    "releasedAt": "2020-09-25T00:00:00.000Z",
-    "updatedAt": "2026-07-04T00:00:00.000Z",
-    "sources": [
-      "renta_tw"
-    ],
-    "multiStore": false,
-    "bestRank": 22,
-    "offers": [
-      {
-        "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/154451",
-        "title": "Fate/Grand Order ‐Epic of Remnant‐亞種特異點EX 深海電腦樂土 SE.RA.PH",
-        "rank": 22,
+        "url": "https://tw.myrenta.com/item/885341",
+        "title": "躲在超市後門抽菸的兩人",
+        "rank": 17,
         "rankList": "week",
-        "releasedAt": "2020-09-25T00:00:00.000Z",
-        "updatedAt": "2026-07-04T00:00:00.000Z",
+        "releasedAt": "2026-06-04T00:00:00.000Z",
+        "updatedAt": "2026-11-19T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 105,
-          "regular": 105,
+          "current": 120,
+          "regular": 120,
           "discountRate": 0,
           "unit": "volume",
           "volume": 8
@@ -2034,38 +1886,150 @@
     ]
   },
   {
-    "key": "拯救替身千金的是冷酷無情冰之王子的愛",
+    "key": "一對一的甜點課程",
     "region": "TW",
-    "title": "拯救替身千金的是冷酷無情冰之王子的愛",
-    "cover": "https://cover.myrenta.com/1254161.jpg",
+    "title": "一對一的甜點課程",
+    "cover": "https://cover.myrenta.com/396942.jpg",
     "authors": [
-      "黒川くさび",
-      "やきいもほくほく"
+      "富絵",
+      "姫月鏡香"
     ],
     "category": "少女漫畫",
-    "releasedAt": "2025-05-25T00:00:00.000Z",
-    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "releasedAt": "2025-09-08T00:00:00.000Z",
+    "updatedAt": "2026-11-23T00:00:00.000Z",
     "sources": [
       "renta_tw"
     ],
     "multiStore": false,
-    "bestRank": 23,
+    "bestRank": 18,
     "offers": [
       {
         "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/625611",
-        "title": "拯救替身千金的是冷酷無情冰之王子的愛",
-        "rank": 23,
+        "url": "https://tw.myrenta.com/item/55022",
+        "title": "一對一的甜點課程",
+        "rank": 18,
         "rankList": "month",
-        "releasedAt": "2025-05-25T00:00:00.000Z",
-        "updatedAt": "2026-12-01T00:00:00.000Z",
+        "releasedAt": "2025-09-08T00:00:00.000Z",
+        "updatedAt": "2026-11-23T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 40,
+          "regular": 40,
+          "discountRate": 0,
+          "unit": "episode",
+          "volume": 7
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
+    "key": "修羅幼女的英雄傳被嘲諷為半吊子的傭兵轉生成幼女後登上頂點",
+    "region": "TW",
+    "title": "修羅幼女的英雄傳～被嘲諷為半吊子的傭兵，轉生成幼女後登上頂點～",
+    "cover": "https://cover.myrenta.com/1406521.jpg",
+    "authors": [
+      "むらたん",
+      "沙城 流"
+    ],
+    "category": "少年漫畫",
+    "releasedAt": "2025-09-25T00:00:00.000Z",
+    "updatedAt": "2026-12-03T00:00:00.000Z",
+    "sources": [
+      "renta_tw"
+    ],
+    "multiStore": false,
+    "bestRank": 18,
+    "offers": [
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/695471",
+        "title": "修羅幼女的英雄傳～被嘲諷為半吊子的傭兵，轉生成幼女後登上頂點～",
+        "rank": 18,
+        "rankList": "week",
+        "releasedAt": "2025-09-25T00:00:00.000Z",
+        "updatedAt": "2026-12-03T00:00:00.000Z",
         "price": {
           "currency": "TWD",
           "current": 39,
           "regular": 39,
           "discountRate": 0,
           "unit": "episode",
-          "volume": 24
+          "volume": 23
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
+    "key": "綠蔭之冠",
+    "region": "TW",
+    "title": "綠蔭之冠",
+    "cover": "https://cover.myrenta.com/1547731.jpg",
+    "authors": [
+      "Binu"
+    ],
+    "category": "少女漫畫",
+    "releasedAt": "2026-02-06T00:00:00.000Z",
+    "updatedAt": "2026-06-26T00:00:00.000Z",
+    "sources": [
+      "renta_tw"
+    ],
+    "multiStore": false,
+    "bestRank": 19,
+    "offers": [
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/789631",
+        "title": "綠蔭之冠",
+        "rank": 19,
+        "rankList": "week",
+        "releasedAt": "2026-02-06T00:00:00.000Z",
+        "updatedAt": "2026-06-26T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 225,
+          "regular": 285,
+          "discountRate": 21,
+          "unit": "volume",
+          "volume": 4
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
+    "key": "反派角色只有死亡結局",
+    "region": "TW",
+    "title": "反派角色只有死亡結局 漫畫版",
+    "cover": "https://cover.myrenta.com/671701.jpg",
+    "authors": [
+      "SUOL"
+    ],
+    "category": "少女漫畫",
+    "releasedAt": "2023-11-08T00:00:00.000Z",
+    "updatedAt": "2026-10-20T00:00:00.000Z",
+    "sources": [
+      "renta_tw"
+    ],
+    "multiStore": false,
+    "bestRank": 21,
+    "offers": [
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/256561",
+        "title": "反派角色只有死亡結局 漫畫版",
+        "rank": 21,
+        "rankList": "month",
+        "releasedAt": "2023-11-08T00:00:00.000Z",
+        "updatedAt": "2026-10-20T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 320,
+          "regular": 320,
+          "discountRate": 0,
+          "unit": "volume",
+          "volume": 8
         },
         "promo": null
       }
@@ -2086,13 +2050,13 @@
       "renta_tw"
     ],
     "multiStore": false,
-    "bestRank": 24,
+    "bestRank": 22,
     "offers": [
       {
         "source": "renta_tw",
         "url": "https://tw.myrenta.com/item/839511",
         "title": "邂逅命定之人",
-        "rank": 24,
+        "rank": 22,
         "rankList": "week",
         "releasedAt": "2026-04-09T00:00:00.000Z",
         "updatedAt": "2026-12-03T00:00:00.000Z",
@@ -2103,6 +2067,80 @@
           "discountRate": 12,
           "unit": "volume",
           "volume": 2
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
+    "key": "皎潔深宵之月",
+    "region": "TW",
+    "title": "皎潔深宵之月",
+    "cover": "https://cover.myrenta.com/503831.jpg",
+    "authors": [
+      "山森三香"
+    ],
+    "category": "少女漫畫",
+    "releasedAt": "2022-04-14T00:00:00.000Z",
+    "updatedAt": "2026-09-17T00:00:00.000Z",
+    "sources": [
+      "renta_tw"
+    ],
+    "multiStore": false,
+    "bestRank": 23,
+    "offers": [
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/197051",
+        "title": "皎潔深宵之月",
+        "rank": 23,
+        "rankList": "month",
+        "releasedAt": "2022-04-14T00:00:00.000Z",
+        "updatedAt": "2026-09-17T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 80,
+          "regular": 80,
+          "discountRate": 0,
+          "unit": "volume",
+          "volume": 10
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
+    "key": "fategrandorderepicofremnant亞種特異點ex深海電腦樂土seraph",
+    "region": "TW",
+    "title": "Fate/Grand Order ‐Epic of Remnant‐亞種特異點EX 深海電腦樂土 SE.RA.PH",
+    "cover": "https://cover.myrenta.com/383351.jpg",
+    "authors": [
+      "西出ケンゴロー"
+    ],
+    "category": "少年漫畫",
+    "releasedAt": "2020-09-25T00:00:00.000Z",
+    "updatedAt": "2026-07-04T00:00:00.000Z",
+    "sources": [
+      "renta_tw"
+    ],
+    "multiStore": false,
+    "bestRank": 23,
+    "offers": [
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/154451",
+        "title": "Fate/Grand Order ‐Epic of Remnant‐亞種特異點EX 深海電腦樂土 SE.RA.PH",
+        "rank": 23,
+        "rankList": "week",
+        "releasedAt": "2020-09-25T00:00:00.000Z",
+        "updatedAt": "2026-07-04T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 105,
+          "regular": 105,
+          "discountRate": 0,
+          "unit": "volume",
+          "volume": 8
         },
         "promo": null
       }
@@ -2135,9 +2173,9 @@
         "updatedAt": "2026-10-20T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 31,
+          "current": 39,
           "regular": 39,
-          "discountRate": 21,
+          "discountRate": 0,
           "unit": "volume",
           "rental": 5,
           "isbn": null,
@@ -2174,9 +2212,9 @@
         "updatedAt": "2026-10-07T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 100,
+          "current": 126,
           "regular": 126,
-          "discountRate": 21,
+          "discountRate": 0,
           "unit": "volume",
           "rental": 16,
           "isbn": "9786267963159",
