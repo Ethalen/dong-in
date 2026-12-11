@@ -127,14 +127,14 @@
     "rank": 5,
     "rankList": "month",
     "releasedAt": "2024-10-18T00:00:00.000Z",
-    "updatedAt": "2026-10-20T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z",
     "price": {
       "currency": "TWD",
-      "current": 88,
+      "current": 98,
       "regular": 98,
-      "discountRate": 10,
+      "discountRate": 0,
       "unit": "volume",
-      "volume": 11
+      "volume": 12
     },
     "promo": null,
     "titleKey": "愚者之夜"
@@ -342,35 +342,6 @@
   {
     "source": "renta_tw",
     "region": "TW",
-    "id": "981831",
-    "url": "https://tw.myrenta.com/item/981831",
-    "title": "眷顧之子的結婚～明明是偽裝契約，精英騎士大人卻很寵愛我～",
-    "seriesTitle": "眷顧之子的結婚～明明是偽裝契約，精英騎士大人卻很寵愛我～",
-    "authors": [
-      "大空あいか",
-      "露原そら"
-    ],
-    "cover": "https://cover.myrenta.com/1847411.jpg",
-    "category": "少女漫畫",
-    "rating": "all",
-    "rank": 14,
-    "rankList": "month",
-    "releasedAt": "2026-10-25T00:00:00.000Z",
-    "updatedAt": "2026-11-20T00:00:00.000Z",
-    "price": {
-      "currency": "TWD",
-      "current": 39,
-      "regular": 39,
-      "discountRate": 0,
-      "unit": "episode",
-      "volume": 11
-    },
-    "promo": null,
-    "titleKey": "眷顧之子的結婚明明是偽裝契約精英騎士大人卻很寵愛我"
-  },
-  {
-    "source": "renta_tw",
-    "region": "TW",
     "id": "362051",
     "url": "https://tw.myrenta.com/item/362051",
     "title": "重生之後與前世戀人重新展開魔法學校生活※可是好感度為0",
@@ -384,7 +355,7 @@
     "cover": "https://cover.myrenta.com/852271.jpg",
     "category": "少女漫畫",
     "rating": "all",
-    "rank": 15,
+    "rank": 14,
     "rankList": "month",
     "releasedAt": "2024-06-27T00:00:00.000Z",
     "updatedAt": "2026-03-05T00:00:00.000Z",
@@ -402,34 +373,6 @@
   {
     "source": "renta_tw",
     "region": "TW",
-    "id": "256561",
-    "url": "https://tw.myrenta.com/item/256561",
-    "title": "反派角色只有死亡結局 漫畫版",
-    "seriesTitle": "反派角色只有死亡結局 漫畫版",
-    "authors": [
-      "SUOL"
-    ],
-    "cover": "https://cover.myrenta.com/671701.jpg",
-    "category": "少女漫畫",
-    "rating": "all",
-    "rank": 16,
-    "rankList": "month",
-    "releasedAt": "2023-11-08T00:00:00.000Z",
-    "updatedAt": "2026-10-20T00:00:00.000Z",
-    "price": {
-      "currency": "TWD",
-      "current": 320,
-      "regular": 320,
-      "discountRate": 0,
-      "unit": "volume",
-      "volume": 8
-    },
-    "promo": null,
-    "titleKey": "反派角色只有死亡結局"
-  },
-  {
-    "source": "renta_tw",
-    "region": "TW",
     "id": "142941",
     "url": "https://tw.myrenta.com/item/142941",
     "title": "胖子與愛情以及過錯！",
@@ -440,7 +383,7 @@
     "cover": "https://cover.myrenta.com/346781.jpg",
     "category": "少女漫畫",
     "rating": "all",
-    "rank": 17,
+    "rank": 15,
     "rankList": "month",
     "releasedAt": "2020-05-04T00:00:00.000Z",
     "updatedAt": "2026-10-22T00:00:00.000Z",
@@ -469,7 +412,7 @@
     "cover": "https://cover.myrenta.com/262912.jpg",
     "category": "少女漫畫",
     "rating": "all",
-    "rank": 18,
+    "rank": 16,
     "rankList": "month",
     "releasedAt": "2022-11-29T00:00:00.000Z",
     "updatedAt": "2026-11-15T00:00:00.000Z",
@@ -483,6 +426,63 @@
     },
     "promo": null,
     "titleKey": "奉子離婚身為無色人種的我會盡早生下孩子讓你從我身邊解脫"
+  },
+  {
+    "source": "renta_tw",
+    "region": "TW",
+    "id": "256561",
+    "url": "https://tw.myrenta.com/item/256561",
+    "title": "反派角色只有死亡結局 漫畫版",
+    "seriesTitle": "反派角色只有死亡結局 漫畫版",
+    "authors": [
+      "SUOL"
+    ],
+    "cover": "https://cover.myrenta.com/671701.jpg",
+    "category": "少女漫畫",
+    "rating": "all",
+    "rank": 18,
+    "rankList": "month",
+    "releasedAt": "2023-11-08T00:00:00.000Z",
+    "updatedAt": "2026-10-20T00:00:00.000Z",
+    "price": {
+      "currency": "TWD",
+      "current": 320,
+      "regular": 320,
+      "discountRate": 0,
+      "unit": "volume",
+      "volume": 8
+    },
+    "promo": null,
+    "titleKey": "反派角色只有死亡結局"
+  },
+  {
+    "source": "renta_tw",
+    "region": "TW",
+    "id": "981831",
+    "url": "https://tw.myrenta.com/item/981831",
+    "title": "眷顧之子的結婚～明明是偽裝契約，精英騎士大人卻很寵愛我～",
+    "seriesTitle": "眷顧之子的結婚～明明是偽裝契約，精英騎士大人卻很寵愛我～",
+    "authors": [
+      "大空あいか",
+      "露原そら"
+    ],
+    "cover": "https://cover.myrenta.com/1847411.jpg",
+    "category": "少女漫畫",
+    "rating": "all",
+    "rank": 19,
+    "rankList": "month",
+    "releasedAt": "2026-10-25T00:00:00.000Z",
+    "updatedAt": "2026-11-20T00:00:00.000Z",
+    "price": {
+      "currency": "TWD",
+      "current": 39,
+      "regular": 39,
+      "discountRate": 0,
+      "unit": "episode",
+      "volume": 11
+    },
+    "promo": null,
+    "titleKey": "眷顧之子的結婚明明是偽裝契約精英騎士大人卻很寵愛我"
   },
   {
     "source": "renta_tw",
@@ -640,7 +640,7 @@
     "cover": "https://cover.myrenta.com/1662171.jpg",
     "category": "少女漫畫",
     "rating": "all",
-    "rank": 9,
+    "rank": 8,
     "rankList": "week",
     "releasedAt": "2026-05-07T00:00:00.000Z",
     "updatedAt": "2026-12-03T00:00:00.000Z",
@@ -668,7 +668,7 @@
     "cover": "https://cover.myrenta.com/626291.jpg",
     "category": "少年漫畫",
     "rating": "all",
-    "rank": 11,
+    "rank": 10,
     "rankList": "week",
     "releasedAt": "2023-09-12T00:00:00.000Z",
     "updatedAt": "2026-04-16T00:00:00.000Z",
@@ -682,6 +682,35 @@
     },
     "promo": null,
     "titleKey": "大蛇的新娘"
+  },
+  {
+    "source": "renta_tw",
+    "region": "TW",
+    "id": "886441",
+    "url": "https://tw.myrenta.com/item/886441",
+    "title": "藥師少女的獨語",
+    "seriesTitle": "藥師少女的獨語",
+    "authors": [
+      "日向夏",
+      "ねこクラゲ"
+    ],
+    "cover": "https://cover.myrenta.com/1702001.jpg",
+    "category": "少年漫畫",
+    "rating": "all",
+    "rank": 11,
+    "rankList": "week",
+    "releasedAt": "2026-06-18T00:00:00.000Z",
+    "updatedAt": "2026-08-06T00:00:00.000Z",
+    "price": {
+      "currency": "TWD",
+      "current": 105,
+      "regular": 105,
+      "discountRate": 0,
+      "unit": "volume",
+      "volume": 16
+    },
+    "promo": null,
+    "titleKey": "藥師少女的獨語"
   },
   {
     "source": "renta_tw",
@@ -742,35 +771,6 @@
   {
     "source": "renta_tw",
     "region": "TW",
-    "id": "886441",
-    "url": "https://tw.myrenta.com/item/886441",
-    "title": "藥師少女的獨語",
-    "seriesTitle": "藥師少女的獨語",
-    "authors": [
-      "日向夏",
-      "ねこクラゲ"
-    ],
-    "cover": "https://cover.myrenta.com/1702001.jpg",
-    "category": "少年漫畫",
-    "rating": "all",
-    "rank": 14,
-    "rankList": "week",
-    "releasedAt": "2026-06-18T00:00:00.000Z",
-    "updatedAt": "2026-08-06T00:00:00.000Z",
-    "price": {
-      "currency": "TWD",
-      "current": 105,
-      "regular": 105,
-      "discountRate": 0,
-      "unit": "volume",
-      "volume": 16
-    },
-    "promo": null,
-    "titleKey": "藥師少女的獨語"
-  },
-  {
-    "source": "renta_tw",
-    "region": "TW",
     "id": "219521",
     "url": "https://tw.myrenta.com/item/219521",
     "title": "GACHIAKUTA",
@@ -782,7 +782,7 @@
     "cover": "https://cover.myrenta.com/570281.jpg",
     "category": "少年漫畫",
     "rating": "all",
-    "rank": 15,
+    "rank": 14,
     "rankList": "week",
     "releasedAt": "2023-02-23T00:00:00.000Z",
     "updatedAt": "2026-11-19T00:00:00.000Z",
@@ -810,7 +810,7 @@
     "cover": "https://cover.myrenta.com/503831.jpg",
     "category": "少女漫畫",
     "rating": "all",
-    "rank": 17,
+    "rank": 15,
     "rankList": "week",
     "releasedAt": "2022-04-14T00:00:00.000Z",
     "updatedAt": "2026-09-17T00:00:00.000Z",
@@ -828,30 +828,30 @@
   {
     "source": "renta_tw",
     "region": "TW",
-    "id": "169661",
-    "url": "https://tw.myrenta.com/item/169661",
-    "title": "百鬼夜行抄",
-    "seriesTitle": "百鬼夜行抄",
+    "id": "839511",
+    "url": "https://tw.myrenta.com/item/839511",
+    "title": "邂逅命定之人",
+    "seriesTitle": "邂逅命定之人",
     "authors": [
-      "今市子"
+      "あなしん"
     ],
-    "cover": "https://cover.myrenta.com/434081.jpg",
-    "category": "青年漫畫",
+    "cover": "https://cover.myrenta.com/1627741.jpg",
+    "category": "少女漫畫",
     "rating": "all",
-    "rank": 19,
+    "rank": 18,
     "rankList": "week",
-    "releasedAt": "2021-04-08T00:00:00.000Z",
-    "updatedAt": "2026-11-19T00:00:00.000Z",
+    "releasedAt": "2026-04-09T00:00:00.000Z",
+    "updatedAt": "2026-12-03T00:00:00.000Z",
     "price": {
       "currency": "TWD",
-      "current": 120,
-      "regular": 120,
-      "discountRate": 0,
+      "current": 92,
+      "regular": 105,
+      "discountRate": 12,
       "unit": "volume",
-      "volume": 31
+      "volume": 2
     },
     "promo": null,
-    "titleKey": "百鬼夜行抄"
+    "titleKey": "邂逅命定之人"
   },
   {
     "source": "renta_tw",
@@ -885,62 +885,6 @@
   {
     "source": "renta_tw",
     "region": "TW",
-    "id": "839511",
-    "url": "https://tw.myrenta.com/item/839511",
-    "title": "邂逅命定之人",
-    "seriesTitle": "邂逅命定之人",
-    "authors": [
-      "あなしん"
-    ],
-    "cover": "https://cover.myrenta.com/1627741.jpg",
-    "category": "少女漫畫",
-    "rating": "all",
-    "rank": 21,
-    "rankList": "week",
-    "releasedAt": "2026-04-09T00:00:00.000Z",
-    "updatedAt": "2026-12-03T00:00:00.000Z",
-    "price": {
-      "currency": "TWD",
-      "current": 92,
-      "regular": 105,
-      "discountRate": 12,
-      "unit": "volume",
-      "volume": 2
-    },
-    "promo": null,
-    "titleKey": "邂逅命定之人"
-  },
-  {
-    "source": "renta_tw",
-    "region": "TW",
-    "id": "885341",
-    "url": "https://tw.myrenta.com/item/885341",
-    "title": "躲在超市後門抽菸的兩人",
-    "seriesTitle": "躲在超市後門抽菸的兩人",
-    "authors": [
-      "地主"
-    ],
-    "cover": "https://cover.myrenta.com/1697001.jpg",
-    "category": "少年漫畫",
-    "rating": "all",
-    "rank": 22,
-    "rankList": "week",
-    "releasedAt": "2026-06-04T00:00:00.000Z",
-    "updatedAt": "2026-11-19T00:00:00.000Z",
-    "price": {
-      "currency": "TWD",
-      "current": 120,
-      "regular": 120,
-      "discountRate": 0,
-      "unit": "volume",
-      "volume": 8
-    },
-    "promo": null,
-    "titleKey": "躲在超市後門抽菸的兩人"
-  },
-  {
-    "source": "renta_tw",
-    "region": "TW",
     "id": "625611",
     "url": "https://tw.myrenta.com/item/625611",
     "title": "拯救替身千金的是冷酷無情冰之王子的愛",
@@ -952,7 +896,7 @@
     "cover": "https://cover.myrenta.com/1254161.jpg",
     "category": "少女漫畫",
     "rating": "all",
-    "rank": 24,
+    "rank": 21,
     "rankList": "week",
     "releasedAt": "2025-05-25T00:00:00.000Z",
     "updatedAt": "2026-12-01T00:00:00.000Z",
@@ -966,5 +910,61 @@
     },
     "promo": null,
     "titleKey": "拯救替身千金的是冷酷無情冰之王子的愛"
+  },
+  {
+    "source": "renta_tw",
+    "region": "TW",
+    "id": "169661",
+    "url": "https://tw.myrenta.com/item/169661",
+    "title": "百鬼夜行抄",
+    "seriesTitle": "百鬼夜行抄",
+    "authors": [
+      "今市子"
+    ],
+    "cover": "https://cover.myrenta.com/434081.jpg",
+    "category": "青年漫畫",
+    "rating": "all",
+    "rank": 22,
+    "rankList": "week",
+    "releasedAt": "2021-04-08T00:00:00.000Z",
+    "updatedAt": "2026-11-19T00:00:00.000Z",
+    "price": {
+      "currency": "TWD",
+      "current": 120,
+      "regular": 120,
+      "discountRate": 0,
+      "unit": "volume",
+      "volume": 31
+    },
+    "promo": null,
+    "titleKey": "百鬼夜行抄"
+  },
+  {
+    "source": "renta_tw",
+    "region": "TW",
+    "id": "990861",
+    "url": "https://tw.myrenta.com/item/990861",
+    "title": "反派千金與反派少爺若是在相遇後墜入情網 (漫畫)",
+    "seriesTitle": "反派千金與反派少爺若是在相遇後墜入情網 (漫畫)",
+    "authors": [
+      "迂回チル"
+    ],
+    "cover": "https://cover.myrenta.com/1863241.jpg",
+    "category": "少年漫畫",
+    "rating": "all",
+    "rank": 23,
+    "rankList": "week",
+    "releasedAt": "2026-11-15T00:00:00.000Z",
+    "updatedAt": "2026-11-15T00:00:00.000Z",
+    "price": {
+      "currency": "TWD",
+      "current": 83,
+      "regular": 105,
+      "discountRate": 21,
+      "unit": "volume",
+      "volume": 4
+    },
+    "promo": null,
+    "titleKey": "反派千金與反派少爺若是在相遇後墜入情網漫畫"
   }
 ]
