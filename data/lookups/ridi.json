@@ -2,46 +2,6 @@
   {
     "source": "ridi",
     "region": "KR",
-    "id": "1180016510",
-    "url": "https://ridibooks.com/books/1180016510",
-    "title": "모든 조건이 동일할 때 [개정판] 1화",
-    "seriesTitle": "모든 조건이 동일할 때 [개정판]",
-    "authors": [
-      "김수진",
-      "카이피라"
-    ],
-    "cover": "https://img.ridicdn.net/cover/1180016510/large#1",
-    "category": "BL 웹툰",
-    "rating": "all",
-    "rank": null,
-    "rankList": "lookup",
-    "releasedAt": "2026-12-10T15:00:00.000Z",
-    "updatedAt": "2026-12-10T15:00:00.000Z",
-    "price": {
-      "currency": "KRW",
-      "current": 400,
-      "regular": 500,
-      "discountRate": 20,
-      "unit": "episode",
-      "seriesTotal": {
-        "current": 4000,
-        "regular": 5000,
-        "count": 10
-      },
-      "rentalTotal": {
-        "current": 1800,
-        "regular": 1800
-      }
-    },
-    "promo": {
-      "freeEpisodes": 4,
-      "waitFree": false
-    },
-    "titleKey": "모든조건이동일할때"
-  },
-  {
-    "source": "ridi",
-    "region": "KR",
     "id": "5078003035",
     "url": "https://ridibooks.com/books/5078003035",
     "title": "신데렐라의 마법이 풀린 후 프롤로그",
@@ -153,22 +113,61 @@
   {
     "source": "ridi",
     "region": "KR",
-    "id": "2968005365",
-    "url": "https://ridibooks.com/books/2968005365",
-    "title": "레가스 1화",
-    "seriesTitle": "레가스",
+    "id": "840022385",
+    "url": "https://ridibooks.com/books/840022385",
+    "title": "신의 신부 프롤로그",
+    "seriesTitle": "신의 신부",
     "authors": [
-      "댕멍",
-      "이끗",
-      "samk"
+      "이후추"
     ],
-    "cover": "https://img.ridicdn.net/cover/2968005365/large#1",
-    "category": "BL 웹툰",
+    "cover": "https://img.ridicdn.net/cover/840022385/large#1",
+    "category": "GL",
     "rating": "all",
     "rank": null,
     "rankList": "lookup",
-    "releasedAt": "2023-11-12T15:00:00.000Z",
-    "updatedAt": "2026-12-06T15:00:00.000Z",
+    "releasedAt": "2019-02-27T15:00:00.000Z",
+    "updatedAt": "2019-02-27T15:00:00.000Z",
+    "price": {
+      "currency": "KRW",
+      "current": 0,
+      "regular": 0,
+      "discountRate": 0,
+      "unit": "episode",
+      "seriesTotal": {
+        "current": 5400,
+        "regular": 5400,
+        "count": 21
+      },
+      "rentalTotal": {
+        "current": 3600,
+        "regular": 3600
+      }
+    },
+    "promo": {
+      "freeEpisodes": 3,
+      "waitFree": false
+    },
+    "titleKey": "신의신부"
+  },
+  {
+    "source": "ridi",
+    "region": "KR",
+    "id": "5078003711",
+    "url": "https://ridibooks.com/books/5078003711",
+    "title": "극악한 그대를 살리기 위해 1화",
+    "seriesTitle": "극악한 그대를 살리기 위해",
+    "authors": [
+      "그느리",
+      "권수리",
+      "유은비"
+    ],
+    "cover": "https://img.ridicdn.net/cover/5078003711/large#1",
+    "category": "로판",
+    "rating": "all",
+    "rank": null,
+    "rankList": "lookup",
+    "releasedAt": "2025-02-16T15:00:00.000Z",
+    "updatedAt": "2025-02-16T15:00:00.000Z",
     "price": {
       "currency": "KRW",
       "current": 500,
@@ -176,20 +175,95 @@
       "discountRate": 0,
       "unit": "episode",
       "seriesTotal": {
-        "current": 60500,
-        "regular": 60500,
-        "count": 123
+        "current": 30000,
+        "regular": 30000,
+        "count": 60
       },
       "rentalTotal": {
-        "current": 34800,
-        "regular": 34800
+        "current": 11400,
+        "regular": 11400
       }
     },
     "promo": {
-      "freeEpisodes": 7,
-      "waitFree": false
+      "freeEpisodes": 3,
+      "waitFree": true
     },
-    "titleKey": "레가스"
+    "titleKey": "극악한그대를살리기위해"
+  },
+  {
+    "source": "ridi",
+    "region": "KR",
+    "id": "2066008893",
+    "url": "https://ridibooks.com/books/2066008893",
+    "title": "아멜리아의 호기심 많은 로맨스 1권",
+    "seriesTitle": "아멜리아의 호기심 많은 로맨스",
+    "authors": [
+      "코하쿠 요루"
+    ],
+    "cover": "https://img.ridicdn.net/cover/2066008893/large#1",
+    "category": "해외 순정",
+    "rating": "all",
+    "rank": null,
+    "rankList": "lookup",
+    "releasedAt": "2026-03-02T15:00:00.000Z",
+    "updatedAt": "2026-10-01T15:00:00.000Z",
+    "price": {
+      "currency": "KRW",
+      "current": 4500,
+      "regular": 4500,
+      "discountRate": 0,
+      "unit": "volume",
+      "seriesTotal": {
+        "current": 13500,
+        "regular": 13500,
+        "count": 3
+      },
+      "rentalTotal": null
+    },
+    "promo": null,
+    "titleKey": "아멜리아의호기심많은로맨스"
+  },
+  {
+    "source": "ridi",
+    "region": "KR",
+    "id": "5285003055",
+    "url": "https://ridibooks.com/books/5285003055",
+    "title": "거짓 임신 [개정판] 1화",
+    "seriesTitle": "거짓 임신 [개정판]",
+    "authors": [
+      "메타툰",
+      "iMA",
+      "콘티메이커",
+      "강해주"
+    ],
+    "cover": "https://img.ridicdn.net/cover/5285003055/large#1",
+    "category": "로맨스",
+    "rating": "all",
+    "rank": null,
+    "rankList": "lookup",
+    "releasedAt": "2026-10-28T15:00:00.000Z",
+    "updatedAt": "2026-12-07T15:00:00.000Z",
+    "price": {
+      "currency": "KRW",
+      "current": 500,
+      "regular": 500,
+      "discountRate": 0,
+      "unit": "episode",
+      "seriesTotal": {
+        "current": 10500,
+        "regular": 10500,
+        "count": 21
+      },
+      "rentalTotal": {
+        "current": 6000,
+        "regular": 6000
+      }
+    },
+    "promo": {
+      "freeEpisodes": 1,
+      "waitFree": true
+    },
+    "titleKey": "거짓임신"
   },
   {
     "source": "ridi",
@@ -236,63 +310,22 @@
   {
     "source": "ridi",
     "region": "KR",
-    "id": "5078002742",
-    "url": "https://ridibooks.com/books/5078002742",
-    "title": "날 버린 황제의 집착은 거절합니다 1화",
-    "seriesTitle": "날 버린 황제의 집착은 거절합니다",
+    "id": "2968005365",
+    "url": "https://ridibooks.com/books/2968005365",
+    "title": "레가스 1화",
+    "seriesTitle": "레가스",
     "authors": [
-      "연못",
-      "다지",
-      "푸뿌"
+      "댕멍",
+      "이끗",
+      "samk"
     ],
-    "cover": "https://img.ridicdn.net/cover/5078002742/large#1",
-    "category": "로판",
-    "rating": "all",
-    "rank": null,
-    "rankList": "lookup",
-    "releasedAt": "2024-06-13T15:00:00.000Z",
-    "updatedAt": "2025-03-14T15:00:00.000Z",
-    "price": {
-      "currency": "KRW",
-      "current": 500,
-      "regular": 500,
-      "discountRate": 0,
-      "unit": "episode",
-      "seriesTotal": {
-        "current": 34000,
-        "regular": 34000,
-        "count": 68
-      },
-      "rentalTotal": {
-        "current": 19500,
-        "regular": 19500
-      }
-    },
-    "promo": {
-      "freeEpisodes": 3,
-      "waitFree": true
-    },
-    "titleKey": "날버린황제의집착은거절합니다"
-  },
-  {
-    "source": "ridi",
-    "region": "KR",
-    "id": "2968006706",
-    "url": "https://ridibooks.com/books/2968006706",
-    "title": "센차 레플리카 [개정판] 1화",
-    "seriesTitle": "센차 레플리카 [개정판]",
-    "authors": [
-      "하얀",
-      "ham",
-      "서니주"
-    ],
-    "cover": "https://img.ridicdn.net/cover/2968006706/large#1",
+    "cover": "https://img.ridicdn.net/cover/2968005365/large#1",
     "category": "BL 웹툰",
     "rating": "all",
     "rank": null,
     "rankList": "lookup",
-    "releasedAt": "2024-05-02T15:00:00.000Z",
-    "updatedAt": "2026-08-14T15:00:00.000Z",
+    "releasedAt": "2023-11-12T15:00:00.000Z",
+    "updatedAt": "2026-12-06T15:00:00.000Z",
     "price": {
       "currency": "KRW",
       "current": 500,
@@ -300,156 +333,100 @@
       "discountRate": 0,
       "unit": "episode",
       "seriesTotal": {
-        "current": 47000,
-        "regular": 47000,
-        "count": 95
+        "current": 60500,
+        "regular": 60500,
+        "count": 123
       },
       "rentalTotal": {
-        "current": 27600,
-        "regular": 27600
+        "current": 34800,
+        "regular": 34800
       }
     },
     "promo": {
-      "freeEpisodes": 3,
+      "freeEpisodes": 7,
       "waitFree": false
     },
-    "titleKey": "센차레플리카"
+    "titleKey": "레가스"
   },
   {
     "source": "ridi",
     "region": "KR",
-    "id": "5078000957",
-    "url": "https://ridibooks.com/books/5078000957",
-    "title": "세계관 최강자를 너무 귀여워하면 1화",
-    "seriesTitle": "세계관 최강자를 너무 귀여워하면",
+    "id": "565028228",
+    "url": "https://ridibooks.com/books/565028228",
+    "title": "로열 메리지 1화",
+    "seriesTitle": "로열 메리지",
     "authors": [
-      "케피",
-      "모진",
-      "십삼월의새벽"
+      "강렬",
+      "희야",
+      "포르토피노"
     ],
-    "cover": "https://img.ridicdn.net/cover/5078000957/large#1",
+    "cover": "https://img.ridicdn.net/cover/565028228/large#1",
     "category": "로판",
     "rating": "all",
     "rank": null,
     "rankList": "lookup",
-    "releasedAt": "2023-07-23T15:00:00.000Z",
-    "updatedAt": "2024-08-07T15:00:00.000Z",
+    "releasedAt": "2022-06-29T15:00:00.000Z",
+    "updatedAt": "2026-12-07T15:00:00.000Z",
     "price": {
       "currency": "KRW",
-      "current": 500,
-      "regular": 500,
+      "current": 0,
+      "regular": 0,
       "discountRate": 0,
       "unit": "episode",
       "seriesTotal": {
-        "current": 45500,
-        "regular": 45500,
-        "count": 91
+        "current": 51000,
+        "regular": 51000,
+        "count": 105
       },
       "rentalTotal": {
-        "current": 17600,
-        "regular": 17600
+        "current": 30600,
+        "regular": 30600
       }
     },
     "promo": {
       "freeEpisodes": 3,
       "waitFree": true
     },
-    "titleKey": "세계관최강자를너무귀여워하면"
+    "titleKey": "로열메리지"
   },
   {
     "source": "ridi",
     "region": "KR",
-    "id": "806013859",
-    "url": "https://ridibooks.com/books/806013859",
-    "title": "전부 부수고 지옥에서 사랑해줘 1권",
-    "seriesTitle": "전부 부수고 지옥에서 사랑해줘",
+    "id": "2404002667",
+    "url": "https://ridibooks.com/books/2404002667",
+    "title": "별과 별 사이 1화",
+    "seriesTitle": "별과 별 사이",
     "authors": [
-      "쿠와바라 타모츠"
+      "스리"
     ],
-    "cover": "https://img.ridicdn.net/cover/806013859/large#1",
-    "category": "GL / 드라마",
+    "cover": "https://img.ridicdn.net/cover/2404002667/large#1",
+    "category": "BL 웹툰",
     "rating": "all",
     "rank": null,
     "rankList": "lookup",
-    "releasedAt": "2024-04-14T15:00:00.000Z",
-    "updatedAt": "2026-09-27T15:00:00.000Z",
+    "releasedAt": "2021-08-17T15:00:00.000Z",
+    "updatedAt": "2026-01-26T15:00:00.000Z",
     "price": {
       "currency": "KRW",
-      "current": 3000,
-      "regular": 3000,
+      "current": 600,
+      "regular": 600,
       "discountRate": 0,
-      "unit": "volume",
+      "unit": "episode",
       "seriesTotal": {
-        "current": 15000,
-        "regular": 15000,
-        "count": 5
+        "current": 68400,
+        "regular": 68400,
+        "count": 118
       },
-      "rentalTotal": null
+      "rentalTotal": {
+        "current": 31800,
+        "regular": 31800
+      }
     },
-    "promo": null,
-    "titleKey": "전부부수고지옥에서사랑해줘"
-  },
-  {
-    "source": "ridi",
-    "region": "KR",
-    "id": "1690002571",
-    "url": "https://ridibooks.com/books/1690002571",
-    "title": "100일 후에 피는 백합",
-    "seriesTitle": "100일 후에 피는 백합",
-    "authors": [
-      "무로마키"
-    ],
-    "cover": "https://img.ridicdn.net/cover/1690002571/large#1",
-    "category": "GL",
-    "rating": "all",
-    "rank": null,
-    "rankList": "lookup",
-    "releasedAt": "2024-03-28T15:00:00.000Z",
-    "updatedAt": "2024-03-28T15:00:00.000Z",
-    "price": {
-      "currency": "KRW",
-      "current": 7000,
-      "regular": 7000,
-      "discountRate": 0,
-      "unit": "volume",
-      "seriesTotal": null,
-      "rentalTotal": null
+    "promo": {
+      "freeEpisodes": 12,
+      "waitFree": false
     },
-    "promo": null,
-    "titleKey": "100일후에피는백합"
-  },
-  {
-    "source": "ridi",
-    "region": "KR",
-    "id": "777192811",
-    "url": "https://ridibooks.com/books/777192811",
-    "title": "이윽고 문어가 되는 너와 1권",
-    "seriesTitle": "이윽고 문어가 되는 너와",
-    "authors": [
-      "코지마 아바시리"
-    ],
-    "cover": "https://img.ridicdn.net/cover/777192811/large#1",
-    "category": "해외 순정 / 드라마",
-    "rating": "all",
-    "rank": null,
-    "rankList": "lookup",
-    "releasedAt": "2026-10-12T15:00:00.000Z",
-    "updatedAt": "2026-10-12T15:00:00.000Z",
-    "price": {
-      "currency": "KRW",
-      "current": 3000,
-      "regular": 3000,
-      "discountRate": 0,
-      "unit": "volume",
-      "seriesTotal": {
-        "current": 6000,
-        "regular": 6000,
-        "count": 2
-      },
-      "rentalTotal": null
-    },
-    "promo": null,
-    "titleKey": "이윽고문어가되는너와"
+    "titleKey": "별과별사이"
   },
   {
     "source": "ridi",
@@ -535,22 +512,23 @@
   {
     "source": "ridi",
     "region": "KR",
-    "id": "565028228",
-    "url": "https://ridibooks.com/books/565028228",
-    "title": "로열 메리지 1화",
-    "seriesTitle": "로열 메리지",
+    "id": "4644005497",
+    "url": "https://ridibooks.com/books/4644005497",
+    "title": "페럴 킨(Feral Kin) 1화",
+    "seriesTitle": "페럴 킨(Feral Kin)",
     "authors": [
-      "강렬",
-      "희야",
-      "포르토피노"
+      "SHI XIN·An ball",
+      "Meki",
+      "L：zZ Studio·BILIBILI COMICS",
+      "큐비씨앤엠"
     ],
-    "cover": "https://img.ridicdn.net/cover/565028228/large#1",
-    "category": "로판",
+    "cover": "https://img.ridicdn.net/cover/4644005497/large#1",
+    "category": "BL 웹툰",
     "rating": "all",
     "rank": null,
     "rankList": "lookup",
-    "releasedAt": "2022-06-29T15:00:00.000Z",
-    "updatedAt": "2026-12-07T15:00:00.000Z",
+    "releasedAt": "2026-08-24T15:00:00.000Z",
+    "updatedAt": "2026-12-03T15:00:00.000Z",
     "price": {
       "currency": "KRW",
       "current": 0,
@@ -558,20 +536,20 @@
       "discountRate": 0,
       "unit": "episode",
       "seriesTotal": {
-        "current": 51000,
-        "regular": 51000,
-        "count": 105
+        "current": 12000,
+        "regular": 12000,
+        "count": 23
       },
       "rentalTotal": {
-        "current": 30600,
-        "regular": 30600
+        "current": 3600,
+        "regular": 3600
       }
     },
     "promo": {
-      "freeEpisodes": 3,
-      "waitFree": true
+      "freeEpisodes": 11,
+      "waitFree": false
     },
-    "titleKey": "로열메리지"
+    "titleKey": "페럴킨feralkin"
   },
   {
     "source": "ridi",
@@ -616,103 +594,130 @@
   {
     "source": "ridi",
     "region": "KR",
-    "id": "4921002612",
-    "url": "https://ridibooks.com/books/4921002612",
-    "title": "결혼하고 합시다 프롤로그",
-    "seriesTitle": "결혼하고 합시다",
+    "id": "840081332",
+    "url": "https://ridibooks.com/books/840081332",
+    "title": "독연의 신부 1화",
+    "seriesTitle": "독연의 신부",
     "authors": [
-      "보파민",
-      "해린",
-      "고라",
-      "강달콩"
+      "후지모토 로쿠"
     ],
-    "cover": "https://img.ridicdn.net/cover/4921002612/large#1",
-    "category": "로맨스",
+    "cover": "https://img.ridicdn.net/cover/840081332/large#1",
+    "category": "해외 순정",
     "rating": "all",
     "rank": null,
     "rankList": "lookup",
-    "releasedAt": "2024-02-08T15:00:00.000Z",
-    "updatedAt": "2024-01-10T15:00:00.000Z",
+    "releasedAt": "2026-09-10T15:00:00.000Z",
+    "updatedAt": "2026-09-10T15:00:00.000Z",
     "price": {
       "currency": "KRW",
-      "current": 500,
-      "regular": 500,
+      "current": 400,
+      "regular": 400,
       "discountRate": 0,
       "unit": "episode",
       "seriesTotal": {
-        "current": 25000,
-        "regular": 25000,
-        "count": 50
+        "current": 4000,
+        "regular": 4000,
+        "count": 10
       },
       "rentalTotal": {
-        "current": 9400,
-        "regular": 9400
+        "current": 1800,
+        "regular": 1800
       }
     },
     "promo": {
-      "freeEpisodes": 3,
-      "waitFree": true
+      "freeEpisodes": 1,
+      "waitFree": false
     },
-    "titleKey": "결혼하고합시다"
+    "titleKey": "독연의신부"
   },
   {
     "source": "ridi",
     "region": "KR",
-    "id": "505055033",
-    "url": "https://ridibooks.com/books/505055033",
-    "title": "영원한 계약 프롤로그",
-    "seriesTitle": "영원한 계약",
+    "id": "6052000660",
+    "url": "https://ridibooks.com/books/6052000660",
+    "title": "이웃집 할아버지 1권",
+    "seriesTitle": "이웃집 할아버지",
     "authors": [
-      "해진"
+      "코이케 노쿠토"
     ],
-    "cover": "https://img.ridicdn.net/cover/505055033/large#1",
+    "cover": "https://img.ridicdn.net/cover/6052000660/large#1",
+    "category": "공포/추리",
+    "rating": "all",
+    "rank": null,
+    "rankList": "lookup",
+    "releasedAt": "2025-10-23T15:00:00.000Z",
+    "updatedAt": "2026-05-27T15:00:00.000Z",
+    "price": {
+      "currency": "KRW",
+      "current": 3500,
+      "regular": 3500,
+      "discountRate": 0,
+      "unit": "volume",
+      "seriesTotal": {
+        "current": 10500,
+        "regular": 10500,
+        "count": 3
+      },
+      "rentalTotal": {
+        "current": 5400,
+        "regular": 5400
+      }
+    },
+    "promo": null,
+    "titleKey": "이웃집할아버지"
+  },
+  {
+    "source": "ridi",
+    "region": "KR",
+    "id": "297020037",
+    "url": "https://ridibooks.com/books/297020037",
+    "title": "아르테 1권",
+    "seriesTitle": "아르테",
+    "authors": [
+      "오쿠보 케이"
+    ],
+    "cover": "https://img.ridicdn.net/cover/297020037/large#1",
+    "category": "드라마",
+    "rating": "all",
+    "rank": null,
+    "rankList": "lookup",
+    "releasedAt": "2018-04-26T15:00:00.000Z",
+    "updatedAt": "2026-04-23T15:00:00.000Z",
+    "price": {
+      "currency": "KRW",
+      "current": 3000,
+      "regular": 3000,
+      "discountRate": 0,
+      "unit": "volume",
+      "seriesTotal": {
+        "current": 63000,
+        "regular": 63000,
+        "count": 21
+      },
+      "rentalTotal": null
+    },
+    "promo": null,
+    "titleKey": "아르테"
+  },
+  {
+    "source": "ridi",
+    "region": "KR",
+    "id": "4644005233",
+    "url": "https://ridibooks.com/books/4644005233",
+    "title": "악역, 나 못 하겠어 1화",
+    "seriesTitle": "악역, 나 못 하겠어",
+    "authors": [
+      "Mu huoran・Yun zhong",
+      "BILIBILI",
+      "큐비씨앤엠"
+    ],
+    "cover": "https://img.ridicdn.net/cover/4644005233/large#1",
     "category": "BL 웹툰",
     "rating": "all",
     "rank": null,
     "rankList": "lookup",
-    "releasedAt": "2021-11-30T15:00:00.000Z",
-    "updatedAt": "2026-12-08T15:00:00.000Z",
-    "price": {
-      "currency": "KRW",
-      "current": 600,
-      "regular": 600,
-      "discountRate": 0,
-      "unit": "episode",
-      "seriesTotal": {
-        "current": 85800,
-        "regular": 85800,
-        "count": 143
-      },
-      "rentalTotal": {
-        "current": 41700,
-        "regular": 41700
-      }
-    },
-    "promo": {
-      "freeEpisodes": 4,
-      "waitFree": false
-    },
-    "titleKey": "영원한계약"
-  },
-  {
-    "source": "ridi",
-    "region": "KR",
-    "id": "3075003887",
-    "url": "https://ridibooks.com/books/3075003887",
-    "title": "[플래이 단편선] 소꿉친구와 옷장에서 [개정판] 프롤로그",
-    "seriesTitle": "[플래이 단편선] 소꿉친구와 옷장에서 [개정판]",
-    "authors": [
-      "룍",
-      "금굼비",
-      "호두알"
-    ],
-    "cover": "https://img.ridicdn.net/cover/3075003887/large#1",
-    "category": "로맨스",
-    "rating": "all",
-    "rank": null,
-    "rankList": "lookup",
-    "releasedAt": "2026-09-17T15:00:00.000Z",
-    "updatedAt": "2026-09-17T15:00:00.000Z",
+    "releasedAt": "2025-10-20T15:00:00.000Z",
+    "updatedAt": "2026-12-03T15:00:00.000Z",
     "price": {
       "currency": "KRW",
       "current": 0,
@@ -720,137 +725,58 @@
       "discountRate": 0,
       "unit": "episode",
       "seriesTotal": {
-        "current": 2500,
-        "regular": 2500,
-        "count": 6
+        "current": 48800,
+        "regular": 48800,
+        "count": 127
       },
       "rentalTotal": {
-        "current": 1500,
-        "regular": 1500
+        "current": 24400,
+        "regular": 24400
       }
     },
     "promo": {
-      "freeEpisodes": 1,
+      "freeEpisodes": 5,
       "waitFree": false
     },
-    "titleKey": "플래이단편선소꿉친구와옷장에서"
+    "titleKey": "악역나못하겠어"
   },
   {
     "source": "ridi",
     "region": "KR",
-    "id": "2404002667",
-    "url": "https://ridibooks.com/books/2404002667",
-    "title": "별과 별 사이 1화",
-    "seriesTitle": "별과 별 사이",
+    "id": "3000013793",
+    "url": "https://ridibooks.com/books/3000013793",
+    "title": "애증의 밤 1화",
+    "seriesTitle": "애증의 밤",
     "authors": [
-      "스리"
+      "Cynnie"
     ],
-    "cover": "https://img.ridicdn.net/cover/2404002667/large#1",
+    "cover": "https://img.ridicdn.net/cover/3000013793/large#1",
     "category": "BL 웹툰",
     "rating": "all",
     "rank": null,
     "rankList": "lookup",
-    "releasedAt": "2021-08-17T15:00:00.000Z",
-    "updatedAt": "2026-01-26T15:00:00.000Z",
+    "releasedAt": "2024-09-04T15:00:00.000Z",
+    "updatedAt": "2026-02-02T15:00:00.000Z",
     "price": {
       "currency": "KRW",
-      "current": 600,
-      "regular": 600,
+      "current": 400,
+      "regular": 400,
       "discountRate": 0,
       "unit": "episode",
       "seriesTotal": {
-        "current": 68400,
-        "regular": 68400,
-        "count": 118
+        "current": 36800,
+        "regular": 36800,
+        "count": 92
       },
       "rentalTotal": {
-        "current": 31800,
-        "regular": 31800
-      }
-    },
-    "promo": {
-      "freeEpisodes": 12,
-      "waitFree": false
-    },
-    "titleKey": "별과별사이"
-  },
-  {
-    "source": "ridi",
-    "region": "KR",
-    "id": "5103000358",
-    "url": "https://ridibooks.com/books/5103000358",
-    "title": "역살 [개정판] 1화",
-    "seriesTitle": "역살 [개정판]",
-    "authors": [
-      "킨고",
-      "당밀"
-    ],
-    "cover": "https://img.ridicdn.net/cover/5103000358/large#1",
-    "category": "BL 웹툰",
-    "rating": "all",
-    "rank": null,
-    "rankList": "lookup",
-    "releasedAt": "2025-09-17T15:00:00.000Z",
-    "updatedAt": "2026-05-06T15:00:00.000Z",
-    "price": {
-      "currency": "KRW",
-      "current": 500,
-      "regular": 500,
-      "discountRate": 0,
-      "unit": "episode",
-      "seriesTotal": {
-        "current": 19000,
-        "regular": 19000,
-        "count": 38
-      },
-      "rentalTotal": {
-        "current": 10800,
-        "regular": 10800
+        "current": 18000,
+        "regular": 18000
       }
     },
     "promo": {
       "freeEpisodes": 2,
-      "waitFree": false
+      "waitFree": true
     },
-    "titleKey": "역살"
-  },
-  {
-    "source": "ridi",
-    "region": "KR",
-    "id": "6052000464",
-    "url": "https://ridibooks.com/books/6052000464",
-    "title": "오즈카 부장님, 같이 식사 하실래요? 1화",
-    "seriesTitle": "오즈카 부장님, 같이 식사 하실래요?",
-    "authors": [
-      "구리코"
-    ],
-    "cover": "https://img.ridicdn.net/cover/6052000464/large#1",
-    "category": "드라마",
-    "rating": "all",
-    "rank": null,
-    "rankList": "lookup",
-    "releasedAt": "2024-05-02T15:00:00.000Z",
-    "updatedAt": "2025-12-18T15:00:00.000Z",
-    "price": {
-      "currency": "KRW",
-      "current": 500,
-      "regular": 500,
-      "discountRate": 0,
-      "unit": "episode",
-      "seriesTotal": {
-        "current": 19500,
-        "regular": 19500,
-        "count": 39
-      },
-      "rentalTotal": {
-        "current": 10800,
-        "regular": 10800
-      }
-    },
-    "promo": {
-      "freeEpisodes": 3,
-      "waitFree": false
-    },
-    "titleKey": "오즈카부장님같이식사하실래요"
+    "titleKey": "애증의밤"
   }
 ]
