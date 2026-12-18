@@ -117,6 +117,64 @@
     ]
   },
   {
+    "key": "愚者之夜",
+    "region": "TW",
+    "title": "愚者之夜",
+    "cover": "https://cover.myrenta.com/978771.jpg",
+    "authors": [
+      "安田佳澄"
+    ],
+    "category": "青年漫畫",
+    "releasedAt": "2024-10-18T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z",
+    "sources": [
+      "bookwalker_tw",
+      "renta_tw"
+    ],
+    "multiStore": true,
+    "bestRank": 5,
+    "offers": [
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/452211",
+        "title": "愚者之夜",
+        "rank": 5,
+        "rankList": "month",
+        "releasedAt": "2024-10-18T00:00:00.000Z",
+        "updatedAt": "2026-12-11T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 98,
+          "regular": 98,
+          "discountRate": 0,
+          "unit": "volume",
+          "volume": 12
+        },
+        "promo": null
+      },
+      {
+        "source": "bookwalker_tw",
+        "url": "https://www.bookwalker.com.tw/product/311983",
+        "title": "愚者之夜(11)",
+        "rank": 40,
+        "rankList": "rank",
+        "releasedAt": "2026-10-20T00:00:00.000Z",
+        "updatedAt": "2026-10-20T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 98,
+          "regular": 98,
+          "discountRate": 0,
+          "unit": "volume",
+          "rental": 12,
+          "isbn": "9786264555494",
+          "volume": 12
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
     "key": "去家庭餐廳吧",
     "region": "TW",
     "title": "去家庭餐廳吧。",
@@ -158,7 +216,7 @@
         "source": "renta_tw",
         "url": "https://tw.myrenta.com/item/501741",
         "title": "去家庭餐廳吧。",
-        "rank": 15,
+        "rank": 22,
         "rankList": "month",
         "releasedAt": "2024-12-19T00:00:00.000Z",
         "updatedAt": "2026-11-05T00:00:00.000Z",
@@ -169,64 +227,6 @@
           "discountRate": 0,
           "unit": "volume",
           "volume": 2
-        },
-        "promo": null
-      }
-    ]
-  },
-  {
-    "key": "愚者之夜",
-    "region": "TW",
-    "title": "愚者之夜",
-    "cover": "https://cover.myrenta.com/978771.jpg",
-    "authors": [
-      "安田佳澄"
-    ],
-    "category": "青年漫畫",
-    "releasedAt": "2024-10-18T00:00:00.000Z",
-    "updatedAt": "2026-12-11T00:00:00.000Z",
-    "sources": [
-      "bookwalker_tw",
-      "renta_tw"
-    ],
-    "multiStore": true,
-    "bestRank": 6,
-    "offers": [
-      {
-        "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/452211",
-        "title": "愚者之夜",
-        "rank": 6,
-        "rankList": "month",
-        "releasedAt": "2024-10-18T00:00:00.000Z",
-        "updatedAt": "2026-12-11T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 98,
-          "regular": 98,
-          "discountRate": 0,
-          "unit": "volume",
-          "volume": 12
-        },
-        "promo": null
-      },
-      {
-        "source": "bookwalker_tw",
-        "url": "https://www.bookwalker.com.tw/product/311983",
-        "title": "愚者之夜(11)",
-        "rank": 40,
-        "rankList": "rank",
-        "releasedAt": "2026-10-20T00:00:00.000Z",
-        "updatedAt": "2026-10-20T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 98,
-          "regular": 98,
-          "discountRate": 0,
-          "unit": "volume",
-          "rental": 12,
-          "isbn": "9786264555494",
-          "volume": 12
         },
         "promo": null
       }
@@ -1371,13 +1371,13 @@
       "renta_tw"
     ],
     "multiStore": false,
-    "bestRank": 5,
+    "bestRank": 6,
     "offers": [
       {
         "source": "renta_tw",
         "url": "https://tw.myrenta.com/item/825111",
         "title": "H2 和你在一起的日子 豪華版",
-        "rank": 5,
+        "rank": 6,
         "rankList": "month",
         "releasedAt": "2026-04-16T00:00:00.000Z",
         "updatedAt": "2026-04-16T00:00:00.000Z",
@@ -1431,43 +1431,6 @@
     ]
   },
   {
-    "key": "外送推友推誠不工",
-    "region": "TW",
-    "title": "外送推友推誠不工",
-    "cover": "https://cover.myrenta.com/1475081.jpg",
-    "authors": [
-      "青島小虎"
-    ],
-    "category": "少年漫畫",
-    "releasedAt": "2025-12-01T00:00:00.000Z",
-    "updatedAt": "2026-12-09T00:00:00.000Z",
-    "sources": [
-      "renta_tw"
-    ],
-    "multiStore": false,
-    "bestRank": 7,
-    "offers": [
-      {
-        "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/740151",
-        "title": "外送推友推誠不工",
-        "rank": 7,
-        "rankList": "week",
-        "releasedAt": "2025-12-01T00:00:00.000Z",
-        "updatedAt": "2026-12-09T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 86,
-          "regular": 98,
-          "discountRate": 12,
-          "unit": "volume",
-          "volume": 3
-        },
-        "promo": null
-      }
-    ]
-  },
-  {
     "key": "地縛少年花子君",
     "region": "TW",
     "title": "地縛少年花子君",
@@ -1505,16 +1468,16 @@
     ]
   },
   {
-    "key": "轉生成壞人大小姐之後決定成為尼特族",
+    "key": "skipbeat華麗的挑戰",
     "region": "TW",
-    "title": "轉生成壞人大小姐之後決定成為尼特族",
-    "cover": "https://cover.myrenta.com/816371.jpg",
+    "title": "SKIP‧BEAT！─華麗的挑戰─",
+    "cover": "https://cover.myrenta.com/205511.jpg",
     "authors": [
-      "炬とうや"
+      "仲村佳樹"
     ],
     "category": "少女漫畫",
-    "releasedAt": "2024-05-29T00:00:00.000Z",
-    "updatedAt": "2026-11-18T00:00:00.000Z",
+    "releasedAt": "2019-07-11T00:00:00.000Z",
+    "updatedAt": "2026-07-16T00:00:00.000Z",
     "sources": [
       "renta_tw"
     ],
@@ -1523,19 +1486,19 @@
     "offers": [
       {
         "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/340151",
-        "title": "轉生成壞人大小姐之後決定成為尼特族",
+        "url": "https://tw.myrenta.com/item/114711",
+        "title": "SKIP‧BEAT！─華麗的挑戰─",
         "rank": 9,
         "rankList": "month",
-        "releasedAt": "2024-05-29T00:00:00.000Z",
-        "updatedAt": "2026-11-18T00:00:00.000Z",
+        "releasedAt": "2019-07-11T00:00:00.000Z",
+        "updatedAt": "2026-07-16T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 98,
-          "regular": 98,
+          "current": 80,
+          "regular": 80,
           "discountRate": 0,
           "unit": "volume",
-          "volume": 3
+          "volume": 52
         },
         "promo": null
       }
@@ -1579,16 +1542,16 @@
     ]
   },
   {
-    "key": "skipbeat華麗的挑戰",
+    "key": "轉生成壞人大小姐之後決定成為尼特族",
     "region": "TW",
-    "title": "SKIP‧BEAT！─華麗的挑戰─",
-    "cover": "https://cover.myrenta.com/205511.jpg",
+    "title": "轉生成壞人大小姐之後決定成為尼特族",
+    "cover": "https://cover.myrenta.com/816371.jpg",
     "authors": [
-      "仲村佳樹"
+      "炬とうや"
     ],
     "category": "少女漫畫",
-    "releasedAt": "2019-07-11T00:00:00.000Z",
-    "updatedAt": "2026-07-16T00:00:00.000Z",
+    "releasedAt": "2024-05-29T00:00:00.000Z",
+    "updatedAt": "2026-11-18T00:00:00.000Z",
     "sources": [
       "renta_tw"
     ],
@@ -1597,56 +1560,19 @@
     "offers": [
       {
         "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/114711",
-        "title": "SKIP‧BEAT！─華麗的挑戰─",
+        "url": "https://tw.myrenta.com/item/340151",
+        "title": "轉生成壞人大小姐之後決定成為尼特族",
         "rank": 10,
         "rankList": "month",
-        "releasedAt": "2019-07-11T00:00:00.000Z",
-        "updatedAt": "2026-07-16T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 80,
-          "regular": 80,
-          "discountRate": 0,
-          "unit": "volume",
-          "volume": 52
-        },
-        "promo": null
-      }
-    ]
-  },
-  {
-    "key": "去參加聯誼卻發現完全沒有女生在場",
-    "region": "TW",
-    "title": "去參加聯誼，卻發現完全沒有女生在場",
-    "cover": "https://cover.myrenta.com/932041.jpg",
-    "authors": [
-      "蒼川なな"
-    ],
-    "category": "少年漫畫",
-    "releasedAt": "2024-10-02T00:00:00.000Z",
-    "updatedAt": "2026-12-09T00:00:00.000Z",
-    "sources": [
-      "renta_tw"
-    ],
-    "multiStore": false,
-    "bestRank": 10,
-    "offers": [
-      {
-        "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/418671",
-        "title": "去參加聯誼，卻發現完全沒有女生在場",
-        "rank": 10,
-        "rankList": "week",
-        "releasedAt": "2024-10-02T00:00:00.000Z",
-        "updatedAt": "2026-12-09T00:00:00.000Z",
+        "releasedAt": "2024-05-29T00:00:00.000Z",
+        "updatedAt": "2026-11-18T00:00:00.000Z",
         "price": {
           "currency": "TWD",
           "current": 98,
           "regular": 98,
           "discountRate": 0,
           "unit": "volume",
-          "volume": 11
+          "volume": 3
         },
         "promo": null
       }
@@ -1690,37 +1616,76 @@
     ]
   },
   {
-    "key": "胖子與愛情以及過錯",
+    "key": "藥屋少女的呢喃貓貓的後宮解謎手帳",
     "region": "TW",
-    "title": "胖子與愛情以及過錯！",
-    "cover": "https://cover.myrenta.com/346781.jpg",
+    "title": "藥屋少女的呢喃～貓貓的後宮解謎手帳～",
+    "cover": "https://cover.myrenta.com/388531.jpg",
     "authors": [
-      "mamakari"
+      "倉田三之路",
+      "日向夏",
+      "篠冬子"
     ],
-    "category": "少女漫畫",
-    "releasedAt": "2020-05-04T00:00:00.000Z",
-    "updatedAt": "2026-10-22T00:00:00.000Z",
+    "category": "少年漫畫",
+    "releasedAt": "2020-10-12T00:00:00.000Z",
+    "updatedAt": "2026-12-16T00:00:00.000Z",
     "sources": [
       "renta_tw"
     ],
     "multiStore": false,
-    "bestRank": 13,
+    "bestRank": 11,
     "offers": [
       {
         "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/142941",
-        "title": "胖子與愛情以及過錯！",
-        "rank": 13,
-        "rankList": "month",
-        "releasedAt": "2020-05-04T00:00:00.000Z",
-        "updatedAt": "2026-10-22T00:00:00.000Z",
+        "url": "https://tw.myrenta.com/item/156401",
+        "title": "藥屋少女的呢喃～貓貓的後宮解謎手帳～",
+        "rank": 11,
+        "rankList": "week",
+        "releasedAt": "2020-10-12T00:00:00.000Z",
+        "updatedAt": "2026-12-16T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 39,
-          "regular": 39,
+          "current": 100,
+          "regular": 100,
           "discountRate": 0,
-          "unit": "episode",
-          "volume": 79
+          "unit": "volume",
+          "volume": 20
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
+    "key": "我在意的對象並不是男人",
+    "region": "TW",
+    "title": "我在意的對象並不是男人",
+    "cover": "https://cover.myrenta.com/733491.jpg",
+    "authors": [
+      "新井すみこ"
+    ],
+    "category": "百合漫畫",
+    "releasedAt": "2024-02-25T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z",
+    "sources": [
+      "renta_tw"
+    ],
+    "multiStore": false,
+    "bestRank": 12,
+    "offers": [
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/277691",
+        "title": "我在意的對象並不是男人",
+        "rank": 12,
+        "rankList": "month",
+        "releasedAt": "2024-02-25T00:00:00.000Z",
+        "updatedAt": "2026-12-11T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 179,
+          "regular": 210,
+          "discountRate": 15,
+          "unit": "volume",
+          "volume": 4
         },
         "promo": null
       }
@@ -1802,16 +1767,16 @@
     ]
   },
   {
-    "key": "我在意的對象並不是男人",
+    "key": "胖子與愛情以及過錯",
     "region": "TW",
-    "title": "我在意的對象並不是男人",
-    "cover": "https://cover.myrenta.com/733491.jpg",
+    "title": "胖子與愛情以及過錯！",
+    "cover": "https://cover.myrenta.com/346781.jpg",
     "authors": [
-      "新井すみこ"
+      "mamakari"
     ],
-    "category": "百合漫畫",
-    "releasedAt": "2024-02-25T00:00:00.000Z",
-    "updatedAt": "2026-12-11T00:00:00.000Z",
+    "category": "少女漫畫",
+    "releasedAt": "2020-05-04T00:00:00.000Z",
+    "updatedAt": "2026-10-22T00:00:00.000Z",
     "sources": [
       "renta_tw"
     ],
@@ -1820,19 +1785,19 @@
     "offers": [
       {
         "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/277691",
-        "title": "我在意的對象並不是男人",
+        "url": "https://tw.myrenta.com/item/142941",
+        "title": "胖子與愛情以及過錯！",
         "rank": 16,
         "rankList": "month",
-        "releasedAt": "2024-02-25T00:00:00.000Z",
-        "updatedAt": "2026-12-11T00:00:00.000Z",
+        "releasedAt": "2020-05-04T00:00:00.000Z",
+        "updatedAt": "2026-10-22T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 179,
-          "regular": 210,
-          "discountRate": 15,
-          "unit": "volume",
-          "volume": 4
+          "current": 39,
+          "regular": 39,
+          "discountRate": 0,
+          "unit": "episode",
+          "volume": 79
         },
         "promo": null
       }
@@ -1890,13 +1855,13 @@
       "renta_tw"
     ],
     "multiStore": false,
-    "bestRank": 19,
+    "bestRank": 18,
     "offers": [
       {
         "source": "renta_tw",
         "url": "https://tw.myrenta.com/item/207191",
         "title": "WIND BREAKER—防風少年—",
-        "rank": 19,
+        "rank": 18,
         "rankList": "month",
         "releasedAt": "2022-08-08T00:00:00.000Z",
         "updatedAt": "2026-12-08T00:00:00.000Z",
@@ -1907,6 +1872,80 @@
           "discountRate": 0,
           "unit": "volume",
           "volume": 24
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
+    "key": "去參加聯誼卻發現完全沒有女生在場",
+    "region": "TW",
+    "title": "去參加聯誼，卻發現完全沒有女生在場",
+    "cover": "https://cover.myrenta.com/932041.jpg",
+    "authors": [
+      "蒼川なな"
+    ],
+    "category": "少年漫畫",
+    "releasedAt": "2024-10-02T00:00:00.000Z",
+    "updatedAt": "2026-12-09T00:00:00.000Z",
+    "sources": [
+      "renta_tw"
+    ],
+    "multiStore": false,
+    "bestRank": 18,
+    "offers": [
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/418671",
+        "title": "去參加聯誼，卻發現完全沒有女生在場",
+        "rank": 18,
+        "rankList": "week",
+        "releasedAt": "2024-10-02T00:00:00.000Z",
+        "updatedAt": "2026-12-09T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 98,
+          "regular": 98,
+          "discountRate": 0,
+          "unit": "volume",
+          "volume": 11
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
+    "key": "外送推友推誠不工",
+    "region": "TW",
+    "title": "外送推友推誠不工",
+    "cover": "https://cover.myrenta.com/1475081.jpg",
+    "authors": [
+      "青島小虎"
+    ],
+    "category": "少年漫畫",
+    "releasedAt": "2025-12-01T00:00:00.000Z",
+    "updatedAt": "2026-12-09T00:00:00.000Z",
+    "sources": [
+      "renta_tw"
+    ],
+    "multiStore": false,
+    "bestRank": 19,
+    "offers": [
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/740151",
+        "title": "外送推友推誠不工",
+        "rank": 19,
+        "rankList": "month",
+        "releasedAt": "2025-12-01T00:00:00.000Z",
+        "updatedAt": "2026-12-09T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 86,
+          "regular": 98,
+          "discountRate": 12,
+          "unit": "volume",
+          "volume": 3
         },
         "promo": null
       }
@@ -1950,44 +1989,6 @@
     ]
   },
   {
-    "key": "奉子離婚身為無色人種的我會盡早生下孩子讓你從我身邊解脫",
-    "region": "TW",
-    "title": "奉子離婚 身為無色人種的我會盡早生下孩子，讓你從我身邊解脫！",
-    "cover": "https://cover.myrenta.com/262912.jpg",
-    "authors": [
-      "かんべあきら",
-      "長野雪"
-    ],
-    "category": "少女漫畫",
-    "releasedAt": "2022-11-29T00:00:00.000Z",
-    "updatedAt": "2026-11-15T00:00:00.000Z",
-    "sources": [
-      "renta_tw"
-    ],
-    "multiStore": false,
-    "bestRank": 20,
-    "offers": [
-      {
-        "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/44602",
-        "title": "奉子離婚 身為無色人種的我會盡早生下孩子，讓你從我身邊解脫！",
-        "rank": 20,
-        "rankList": "month",
-        "releasedAt": "2022-11-29T00:00:00.000Z",
-        "updatedAt": "2026-11-15T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 40,
-          "regular": 40,
-          "discountRate": 0,
-          "unit": "episode",
-          "volume": 46
-        },
-        "promo": null
-      }
-    ]
-  },
-  {
     "key": "拯救替身千金的是冷酷無情冰之王子的愛",
     "region": "TW",
     "title": "拯救替身千金的是冷酷無情冰之王子的愛",
@@ -2003,13 +2004,13 @@
       "renta_tw"
     ],
     "multiStore": false,
-    "bestRank": 21,
+    "bestRank": 20,
     "offers": [
       {
         "source": "renta_tw",
         "url": "https://tw.myrenta.com/item/625611",
         "title": "拯救替身千金的是冷酷無情冰之王子的愛",
-        "rank": 21,
+        "rank": 20,
         "rankList": "month",
         "releasedAt": "2025-05-25T00:00:00.000Z",
         "updatedAt": "2026-12-01T00:00:00.000Z",
@@ -2026,37 +2027,75 @@
     ]
   },
   {
-    "key": "我們了",
+    "key": "八男別鬧了",
     "region": "TW",
-    "title": "我們××了",
-    "cover": "https://cover.myrenta.com/446781.jpg",
+    "title": "八男？別鬧了！",
+    "cover": "https://cover.myrenta.com/360961.jpg",
     "authors": [
-      "空あすか"
+      "楠本弘樹"
     ],
-    "category": "少女漫畫",
-    "releasedAt": "2021-06-22T00:00:00.000Z",
-    "updatedAt": "2026-12-09T00:00:00.000Z",
+    "category": "少年漫畫",
+    "releasedAt": "2020-06-23T00:00:00.000Z",
+    "updatedAt": "2026-01-23T00:00:00.000Z",
     "sources": [
       "renta_tw"
     ],
     "multiStore": false,
-    "bestRank": 21,
+    "bestRank": 22,
     "offers": [
       {
         "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/175331",
-        "title": "我們××了",
-        "rank": 21,
+        "url": "https://tw.myrenta.com/item/146841",
+        "title": "八男？別鬧了！",
+        "rank": 22,
         "rankList": "week",
-        "releasedAt": "2021-06-22T00:00:00.000Z",
-        "updatedAt": "2026-12-09T00:00:00.000Z",
+        "releasedAt": "2020-06-23T00:00:00.000Z",
+        "updatedAt": "2026-01-23T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 100,
-          "regular": 100,
-          "discountRate": 0,
+          "current": 83,
+          "regular": 105,
+          "discountRate": 21,
           "unit": "volume",
-          "volume": 5
+          "volume": 15
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
+    "key": "奉子離婚身為無色人種的我會盡早生下孩子讓你從我身邊解脫",
+    "region": "TW",
+    "title": "奉子離婚 身為無色人種的我會盡早生下孩子，讓你從我身邊解脫！",
+    "cover": "https://cover.myrenta.com/262912.jpg",
+    "authors": [
+      "かんべあきら",
+      "長野雪"
+    ],
+    "category": "少女漫畫",
+    "releasedAt": "2022-11-29T00:00:00.000Z",
+    "updatedAt": "2026-11-15T00:00:00.000Z",
+    "sources": [
+      "renta_tw"
+    ],
+    "multiStore": false,
+    "bestRank": 23,
+    "offers": [
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/44602",
+        "title": "奉子離婚 身為無色人種的我會盡早生下孩子，讓你從我身邊解脫！",
+        "rank": 23,
+        "rankList": "month",
+        "releasedAt": "2022-11-29T00:00:00.000Z",
+        "updatedAt": "2026-11-15T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 40,
+          "regular": 40,
+          "discountRate": 0,
+          "unit": "episode",
+          "volume": 46
         },
         "promo": null
       }
@@ -2077,13 +2116,13 @@
       "renta_tw"
     ],
     "multiStore": false,
-    "bestRank": 22,
+    "bestRank": 24,
     "offers": [
       {
         "source": "renta_tw",
         "url": "https://tw.myrenta.com/item/262421",
         "title": "被低體溫男子纏上了。",
-        "rank": 22,
+        "rank": 24,
         "rankList": "month",
         "releasedAt": "2023-12-07T00:00:00.000Z",
         "updatedAt": "2026-11-17T00:00:00.000Z",
@@ -2094,43 +2133,6 @@
           "discountRate": 0,
           "unit": "episode",
           "volume": 33
-        },
-        "promo": null
-      }
-    ]
-  },
-  {
-    "key": "綠蔭之冠",
-    "region": "TW",
-    "title": "綠蔭之冠",
-    "cover": "https://cover.myrenta.com/1547731.jpg",
-    "authors": [
-      "Binu"
-    ],
-    "category": "少女漫畫",
-    "releasedAt": "2026-02-06T00:00:00.000Z",
-    "updatedAt": "2026-06-26T00:00:00.000Z",
-    "sources": [
-      "renta_tw"
-    ],
-    "multiStore": false,
-    "bestRank": 24,
-    "offers": [
-      {
-        "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/789631",
-        "title": "綠蔭之冠",
-        "rank": 24,
-        "rankList": "week",
-        "releasedAt": "2026-02-06T00:00:00.000Z",
-        "updatedAt": "2026-06-26T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 225,
-          "regular": 285,
-          "discountRate": 21,
-          "unit": "volume",
-          "volume": 4
         },
         "promo": null
       }
