@@ -1943,12 +1943,12 @@
     "updatedAt": "2026-11-24T15:00:00.000Z",
     "price": {
       "currency": "KRW",
-      "current": 3150,
+      "current": 3500,
       "regular": 3500,
-      "discountRate": 10,
+      "discountRate": 0,
       "unit": "volume",
       "seriesTotal": {
-        "current": 27000,
+        "current": 30000,
         "regular": 30000,
         "count": 8
       },
