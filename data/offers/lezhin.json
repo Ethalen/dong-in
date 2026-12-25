@@ -2,97 +2,65 @@
   {
     "source": "lezhin",
     "region": "KR",
-    "id": "error_zone",
-    "url": "https://www.lezhin.com/ko/comic/error_zone",
-    "title": "오류탐구영역",
-    "seriesTitle": "오류탐구영역",
+    "id": "gamesal",
+    "url": "https://www.lezhin.com/ko/comic/gamesal",
+    "title": "게임은 살인이다",
+    "seriesTitle": "게임은 살인이다",
     "authors": [
-      "사자",
-      "진월",
-      "망고곰"
+      "우왕이",
+      "핫핑크"
     ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011737621132804/images/tall.webp?updated=1796027619921&width=440",
-    "category": "bl",
+    "cover": "https://ccdn.lezhin.com/v2/comics/4948172147064832/images/tall.webp?updated=1798078620428&width=440",
+    "category": "fantasy",
     "rating": "all",
     "rank": 1,
     "rankList": "realtime:all",
-    "releasedAt": "2025-02-06T15:00:00.000Z",
-    "updatedAt": "2026-12-24T15:00:00.000Z",
+    "releasedAt": "2023-10-06T15:00:00.000Z",
+    "updatedAt": "2026-12-25T15:00:00.000Z",
     "price": {
       "currency": "COIN",
-      "current": 3,
-      "regular": 3,
+      "current": 2,
+      "regular": 2,
       "discountRate": 0,
       "unit": "episode"
     },
     "promo": {
-      "freeEpisodes": 2,
+      "freeEpisodes": 5,
       "completed": false,
-      "text": null
+      "text": "코인백 대상 (12/24 정오~12/31 정오, *유료회차 구매 한정)"
     },
-    "titleKey": "오류탐구영역"
+    "titleKey": "게임은살인이다"
   },
   {
     "source": "lezhin",
     "region": "KR",
-    "id": "killer",
-    "url": "https://www.lezhin.com/ko/comic/killer",
-    "title": "킬러가 사랑에 빠졌을 때",
-    "seriesTitle": "킬러가 사랑에 빠졌을 때",
+    "id": "misfit_in_paradise",
+    "url": "https://www.lezhin.com/ko/comic/misfit_in_paradise",
+    "title": "지상낙원의 부적응자",
+    "seriesTitle": "지상낙원의 부적응자",
     "authors": [
-      "에레세모"
+      "정원사"
     ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/6181022497832960/images/tall.webp?updated=1797352432145&width=440",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011785139197610/images/tall.webp?updated=1785396104313&width=440",
     "category": "bl",
     "rating": "all",
-    "rank": 3,
+    "rank": 2,
     "rankList": "realtime:all",
-    "releasedAt": "2021-09-02T15:00:00.000Z",
-    "updatedAt": "2026-07-10T15:00:00.000Z",
+    "releasedAt": "2026-08-14T15:00:00.000Z",
+    "updatedAt": "2026-12-25T15:00:00.000Z",
     "price": {
       "currency": "COIN",
-      "current": 3,
-      "regular": 3,
-      "discountRate": 0,
-      "unit": "episode"
-    },
-    "promo": {
-      "freeEpisodes": 13,
-      "completed": false,
-      "text": "이벤트! 10화 무료 (12/28 월요일 정오까지)"
-    },
-    "titleKey": "킬러가사랑에빠졌을때"
-  },
-  {
-    "source": "lezhin",
-    "region": "KR",
-    "id": "cantskiprabbit",
-    "url": "https://www.lezhin.com/ko/comic/cantskiprabbit",
-    "title": "거북이는 잠자는 토끼를 지나칠 수 없어!",
-    "seriesTitle": "거북이는 잠자는 토끼를 지나칠 수 없어!",
-    "authors": [
-      "MOSEI"
-    ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011777435659027/images/tall.webp?updated=1798078656698&width=440",
-    "category": "fantasy",
-    "rating": "all",
-    "rank": 4,
-    "rankList": "realtime:all",
-    "releasedAt": "2026-05-14T15:00:00.000Z",
-    "updatedAt": "2026-12-24T15:00:00.000Z",
-    "price": {
-      "currency": "COIN",
-      "current": 3,
-      "regular": 3,
+      "current": 1,
+      "regular": 1,
       "discountRate": 0,
       "unit": "episode"
     },
     "promo": {
       "freeEpisodes": 1,
       "completed": false,
-      "text": "코인백 대상 (12/24 정오~12/31 정오, *유료회차 구매 한정)"
+      "text": "[3 → 1코인] 파격할인 이벤트! (12/31 목요일 정오까지)"
     },
-    "titleKey": "거북이는잠자는토끼를지나칠수없어"
+    "titleKey": "지상낙원의부적응자"
   },
   {
     "source": "lezhin",
@@ -107,7 +75,7 @@
     "cover": "https://ccdn.lezhin.com/v2/comics/5082862571421696/images/tall.webp?updated=1798078506432&width=440",
     "category": "school",
     "rating": "all",
-    "rank": 5,
+    "rank": 3,
     "rankList": "realtime:all",
     "releasedAt": "2023-12-23T15:00:00.000Z",
     "updatedAt": "2026-12-19T15:00:00.000Z",
@@ -128,51 +96,116 @@
   {
     "source": "lezhin",
     "region": "KR",
-    "id": "rebootsystem",
-    "url": "https://www.lezhin.com/ko/comic/rebootsystem",
-    "title": "리부트 시스템 [연재]",
-    "seriesTitle": "리부트 시스템 [연재]",
+    "id": "error_zone",
+    "url": "https://www.lezhin.com/ko/comic/error_zone",
+    "title": "오류탐구영역",
+    "seriesTitle": "오류탐구영역",
     "authors": [
-      "추산",
-      "이수"
+      "사자",
+      "진월",
+      "망고곰"
     ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/5645196374900736/images/tall.webp?updated=1747014020129&width=440",
-    "category": "action",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011737621132804/images/tall.webp?updated=1796027619921&width=440",
+    "category": "bl",
     "rating": "all",
-    "rank": 6,
+    "rank": 5,
     "rankList": "realtime:all",
-    "releasedAt": "2023-10-20T15:00:00.000Z",
-    "updatedAt": "2026-12-21T15:00:00.000Z",
+    "releasedAt": "2025-02-06T15:00:00.000Z",
+    "updatedAt": "2026-12-24T15:00:00.000Z",
     "price": {
       "currency": "COIN",
-      "current": 4,
-      "regular": 4,
+      "current": 3,
+      "regular": 3,
       "discountRate": 0,
       "unit": "episode"
     },
     "promo": {
-      "freeEpisodes": 4,
+      "freeEpisodes": 2,
       "completed": false,
       "text": null
     },
-    "titleKey": "리부트시스템"
+    "titleKey": "오류탐구영역"
   },
   {
     "source": "lezhin",
     "region": "KR",
-    "id": "wall_neighbor_15",
-    "url": "https://www.lezhin.com/ko/comic/wall_neighbor_15",
-    "title": "벽 너머 아저씨 [개정판]",
-    "seriesTitle": "벽 너머 아저씨 [개정판]",
+    "id": "different_worlds_us",
+    "url": "https://www.lezhin.com/ko/comic/different_worlds_us",
+    "title": "당신과 나는 사는 세계가 다르다",
+    "seriesTitle": "당신과 나는 사는 세계가 다르다",
     "authors": [
-      "마루 더 레드",
-      "뱀달팽이",
-      "산자고"
+      "미세초",
+      "치울",
+      "서모린"
     ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011796032087450/images/tall.webp?updated=1797574430934&width=440",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011745282449096/images/tall.webp?updated=1778652330300&width=440",
+    "category": "romance",
+    "rating": "all",
+    "rank": 6,
+    "rankList": "realtime:all",
+    "releasedAt": "2025-05-28T15:00:00.000Z",
+    "updatedAt": "2026-05-06T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 1,
+      "regular": 1,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 3,
+      "completed": true,
+      "text": "[3 → 1코인] 파격할인 이벤트! (12/31 목요일 정오까지)"
+    },
+    "titleKey": "당신과나는사는세계가다르다"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "dont_want_love",
+    "url": "https://www.lezhin.com/ko/comic/dont_want_love",
+    "title": "사랑받기 원하지 않는다",
+    "seriesTitle": "사랑받기 원하지 않는다",
+    "authors": [
+      "돌로랜드",
+      "NAE",
+      "starlight"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011766383038367/images/tall.webp?updated=1767842023950&width=440",
     "category": "romance",
     "rating": "all",
     "rank": 7,
+    "rankList": "realtime:all",
+    "releasedAt": "2026-01-08T15:00:00.000Z",
+    "updatedAt": "2026-01-08T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 1,
+      "regular": 1,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 3,
+      "completed": true,
+      "text": "[3 → 1코인] 파격할인 이벤트! (12/31 목요일 정오까지)"
+    },
+    "titleKey": "사랑받기원하지않는다"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "ghost_tales",
+    "url": "https://www.lezhin.com/ko/comic/ghost_tales",
+    "title": "설공찬전",
+    "seriesTitle": "설공찬전",
+    "authors": [
+      "YSE"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011796567657471/images/tall.webp?updated=1797575217988&width=440",
+    "category": "bl",
+    "rating": "all",
+    "rank": 8,
     "rankList": "realtime:all",
     "releasedAt": "2026-12-20T15:00:00.000Z",
     "updatedAt": "2026-12-20T15:00:00.000Z",
@@ -184,94 +217,91 @@
       "unit": "episode"
     },
     "promo": {
-      "freeEpisodes": 1,
+      "freeEpisodes": 7,
       "completed": true,
-      "text": "[3 → 2코인] 파격할인 이벤트! (1/4 월요일 정오까지)"
+      "text": "[3 → 2코인] 파격할인 이벤트! (12/28 월요일 정오까지)"
     },
-    "titleKey": "벽너머아저씨"
+    "titleKey": "설공찬전"
   },
   {
     "source": "lezhin",
     "region": "KR",
-    "id": "bisque_doll",
-    "url": "https://www.lezhin.com/ko/comic/bisque_doll",
-    "title": "그 비스크 돌은 사랑을 한다",
-    "seriesTitle": "그 비스크 돌은 사랑을 한다",
+    "id": "ImmortalDays",
+    "url": "https://www.lezhin.com/ko/comic/ImmortalDays",
+    "title": "불멸의 날들",
+    "seriesTitle": "불멸의 날들",
     "authors": [
-      "후쿠다 신이치"
+      "허긴개"
     ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/5491321637240832/images/tall.webp?updated=1770871341310&width=440",
-    "category": "school",
-    "rating": "all",
-    "rank": 8,
-    "rankList": "realtime:all",
-    "releasedAt": "2020-07-25T15:00:00.000Z",
-    "updatedAt": "2026-02-03T15:00:00.000Z",
-    "price": {
-      "currency": "COIN",
-      "current": 3,
-      "regular": 3,
-      "discountRate": 0,
-      "unit": "episode"
-    },
-    "promo": {
-      "freeEpisodes": 1,
-      "completed": true,
-      "text": null
-    },
-    "titleKey": "그비스크돌은사랑을한다"
-  },
-  {
-    "source": "lezhin",
-    "region": "KR",
-    "id": "blind_beast",
-    "url": "https://www.lezhin.com/ko/comic/blind_beast",
-    "title": "눈먼 짐승의 시간",
-    "seriesTitle": "눈먼 짐승의 시간",
-    "authors": [
-      "Team Mayday",
-      "홍유라"
-    ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011768195441450/images/tall.webp?updated=1798104884415&width=440",
-    "category": "romance",
-    "rating": "all",
-    "rank": 9,
-    "rankList": "realtime:all",
-    "releasedAt": "2026-01-18T15:00:00.000Z",
-    "updatedAt": "2026-12-20T15:00:00.000Z",
-    "price": {
-      "currency": "COIN",
-      "current": 3,
-      "regular": 3,
-      "discountRate": 0,
-      "unit": "episode"
-    },
-    "promo": {
-      "freeEpisodes": 3,
-      "completed": true,
-      "text": null
-    },
-    "titleKey": "눈먼짐승의시간"
-  },
-  {
-    "source": "lezhin",
-    "region": "KR",
-    "id": "empress_scandal",
-    "url": "https://www.lezhin.com/ko/comic/empress_scandal",
-    "title": "황후 애첩 스캔들 [연재]",
-    "seriesTitle": "황후 애첩 스캔들 [연재]",
-    "authors": [
-      "물만물",
-      "영신",
-      "은려원"
-    ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011762399287469/images/tall.webp?updated=1785287328226&width=440",
-    "category": "romance",
+    "cover": "https://ccdn.lezhin.com/v2/comics/5308438415671296/images/tall.webp?updated=1798078408610&width=440",
+    "category": "action",
     "rating": "all",
     "rank": 10,
     "rankList": "realtime:all",
-    "releasedAt": "2025-11-20T15:00:00.000Z",
-    "updatedAt": "2026-11-26T15:00:00.000Z",
+    "releasedAt": "2016-10-07T15:00:00.000Z",
+    "updatedAt": "2026-12-25T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 3,
+      "regular": 3,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 259,
+      "completed": false,
+      "text": "코인백 대상 (12/24 정오~12/31 정오, *유료회차 구매 한정)"
+    },
+    "titleKey": "불멸의날들"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "fox_fire",
+    "url": "https://www.lezhin.com/ko/comic/fox_fire",
+    "title": "봄불은 여우불이어라",
+    "seriesTitle": "봄불은 여우불이어라",
+    "authors": [
+      "파다닭"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011777373973626/images/tall.webp?updated=1779272916234&width=440",
+    "category": "romance",
+    "rating": "all",
+    "rank": 11,
+    "rankList": "realtime:all",
+    "releasedAt": "2026-05-20T15:00:00.000Z",
+    "updatedAt": "2026-12-16T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 3,
+      "regular": 3,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 2,
+      "completed": false,
+      "text": null
+    },
+    "titleKey": "봄불은여우불이어라"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "heart_of_andaka",
+    "url": "https://www.lezhin.com/ko/comic/heart_of_andaka",
+    "title": "안다카의 심장",
+    "seriesTitle": "안다카의 심장",
+    "authors": [
+      "희명"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011794897661281/images/tall.webp?updated=1797298614300&width=440",
+    "category": "fantasy",
+    "rating": "all",
+    "rank": 13,
+    "rankList": "realtime:all",
+    "releasedAt": "2026-12-14T15:00:00.000Z",
+    "updatedAt": "2026-12-21T15:00:00.000Z",
     "price": {
       "currency": "COIN",
       "current": 1,
@@ -280,60 +310,31 @@
       "unit": "episode"
     },
     "promo": {
-      "freeEpisodes": 3,
+      "freeEpisodes": 1,
       "completed": false,
-      "text": "[3 → 1코인] 파격할인 이벤트! (12/31 목요일 정오까지)"
+      "text": "이벤트! 3화 이상 구매 시 최대 9코인 지급 (12/21 정오~12/28 정오)"
     },
-    "titleKey": "황후애첩스캔들"
+    "titleKey": "안다카의심장"
   },
   {
     "source": "lezhin",
     "region": "KR",
-    "id": "secretofjjak",
-    "url": "https://www.lezhin.com/ko/comic/secretofjjak",
-    "title": "옆자리 짝꿍의 비밀",
-    "seriesTitle": "옆자리 짝꿍의 비밀",
+    "id": "iri_15",
+    "url": "https://www.lezhin.com/ko/comic/iri_15",
+    "title": "이리 [개정판]",
+    "seriesTitle": "이리 [개정판]",
     "authors": [
-      "채군"
+      "지은수",
+      "재히몬",
+      "피숙혜"
     ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/6127795410632704/images/tall.webp?updated=1798078391122&width=440",
-    "category": "school",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011755698478374/images/tall.webp?updated=1782351350479&width=440",
+    "category": "romance",
     "rating": "all",
     "rank": 14,
     "rankList": "realtime:all",
-    "releasedAt": "2022-05-20T15:00:00.000Z",
-    "updatedAt": "2026-04-10T15:00:00.000Z",
-    "price": {
-      "currency": "COIN",
-      "current": 2,
-      "regular": 2,
-      "discountRate": 0,
-      "unit": "episode"
-    },
-    "promo": {
-      "freeEpisodes": 16,
-      "completed": true,
-      "text": "코인백 대상 (12/24 정오~12/31 정오, *유료회차 구매 한정)"
-    },
-    "titleKey": "옆자리짝꿍의비밀"
-  },
-  {
-    "source": "lezhin",
-    "region": "KR",
-    "id": "shady_research_report",
-    "url": "https://www.lezhin.com/ko/comic/shady_research_report",
-    "title": "음지탐구보고서",
-    "seriesTitle": "음지탐구보고서",
-    "authors": [
-      "양말젤리"
-    ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/5596969058500608/images/tall.webp?updated=1798078217113&width=440",
-    "category": "gag",
-    "rating": "all",
-    "rank": 15,
-    "rankList": "realtime:all",
-    "releasedAt": "2023-01-28T15:00:00.000Z",
-    "updatedAt": "2026-09-10T15:00:00.000Z",
+    "releasedAt": "2025-08-25T15:00:00.000Z",
+    "updatedAt": "2026-01-14T15:00:00.000Z",
     "price": {
       "currency": "COIN",
       "current": 3,
@@ -342,73 +343,104 @@
       "unit": "episode"
     },
     "promo": {
-      "freeEpisodes": 4,
+      "freeEpisodes": 1,
       "completed": false,
-      "text": "코인백 대상 (12/24 정오~12/31 정오, *유료회차 구매 한정)"
-    },
-    "titleKey": "음지탐구보고서"
-  },
-  {
-    "source": "lezhin",
-    "region": "KR",
-    "id": "brianoslab",
-    "url": "https://www.lezhin.com/ko/comic/brianoslab",
-    "title": "브리아노의 연구소",
-    "seriesTitle": "브리아노의 연구소",
-    "authors": [
-      "엉덩국"
-    ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/5794272204095488/images/tall.webp?updated=1771299039981&width=440",
-    "category": "gag",
-    "rating": "all",
-    "rank": 16,
-    "rankList": "realtime:all",
-    "releasedAt": "2022-06-24T15:00:00.000Z",
-    "updatedAt": "2026-02-25T15:00:00.000Z",
-    "price": {
-      "currency": "COIN",
-      "current": 2,
-      "regular": 2,
-      "discountRate": 0,
-      "unit": "episode"
-    },
-    "promo": {
-      "freeEpisodes": 21,
-      "completed": true,
       "text": null
     },
-    "titleKey": "브리아노의연구소"
+    "titleKey": "이리"
   },
   {
     "source": "lezhin",
     "region": "KR",
-    "id": "hotcouple",
-    "url": "https://www.lezhin.com/ko/comic/hotcouple",
-    "title": "매운맛 커플",
-    "seriesTitle": "매운맛 커플",
+    "id": "girls_cocoon",
+    "url": "https://www.lezhin.com/ko/comic/girls_cocoon",
+    "title": "소녀의 고치",
+    "seriesTitle": "소녀의 고치",
     "authors": [
-      "깜지루"
+      "후유무시 카이코"
     ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/5758960471965696/images/tall.webp?updated=1798078466313&width=440",
-    "category": "day",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011797473174215/images/tall.webp?updated=1797925132617&width=440",
+    "category": "gl",
     "rating": "all",
-    "rank": 17,
+    "rank": 15,
     "rankList": "realtime:all",
-    "releasedAt": "2022-04-07T15:00:00.000Z",
+    "releasedAt": "2026-12-23T15:00:00.000Z",
     "updatedAt": "2026-12-23T15:00:00.000Z",
     "price": {
       "currency": "COIN",
+      "current": 1,
+      "regular": 1,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 1,
+      "completed": true,
+      "text": "[2 → 1코인] 파격할인 이벤트! (12/31 목요일 정오까지)"
+    },
+    "titleKey": "소녀의고치"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "cheonjihae",
+    "url": "https://www.lezhin.com/ko/comic/cheonjihae",
+    "title": "천지해",
+    "seriesTitle": "천지해",
+    "authors": [
+      "핑푸"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/59/images/tall.webp?updated=1762862966152&width=440",
+    "category": "fantasy",
+    "rating": "all",
+    "rank": 16,
+    "rankList": "realtime:all",
+    "releasedAt": "2013-07-05T15:00:00.000Z",
+    "updatedAt": "2026-09-12T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
       "current": 2,
       "regular": 2,
       "discountRate": 0,
       "unit": "episode"
     },
     "promo": {
-      "freeEpisodes": 16,
-      "completed": false,
-      "text": "코인백 대상 (12/24 정오~12/31 정오, *유료회차 구매 한정)"
+      "freeEpisodes": 23,
+      "completed": true,
+      "text": null
     },
-    "titleKey": "매운맛커플"
+    "titleKey": "천지해"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "killer",
+    "url": "https://www.lezhin.com/ko/comic/killer",
+    "title": "킬러가 사랑에 빠졌을 때",
+    "seriesTitle": "킬러가 사랑에 빠졌을 때",
+    "authors": [
+      "에레세모"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/6181022497832960/images/tall.webp?updated=1797352432145&width=440",
+    "category": "bl",
+    "rating": "all",
+    "rank": 18,
+    "rankList": "realtime:all",
+    "releasedAt": "2021-09-02T15:00:00.000Z",
+    "updatedAt": "2026-07-10T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 3,
+      "regular": 3,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 13,
+      "completed": false,
+      "text": "이벤트! 10화 무료 (12/28 월요일 정오까지)"
+    },
+    "titleKey": "킬러가사랑에빠졌을때"
   },
   {
     "source": "lezhin",
@@ -424,7 +456,7 @@
     "cover": "https://ccdn.lezhin.com/v2/comics/5321419002281984/images/tall.webp?updated=1794897801403&width=440",
     "category": "bl",
     "rating": "all",
-    "rank": 18,
+    "rank": 20,
     "rankList": "realtime:all",
     "releasedAt": "2021-11-30T15:00:00.000Z",
     "updatedAt": "2026-12-22T15:00:00.000Z",
@@ -445,52 +477,20 @@
   {
     "source": "lezhin",
     "region": "KR",
-    "id": "tarou_dont_escape",
-    "url": "https://www.lezhin.com/ko/comic/tarou_dont_escape",
-    "title": "타로 DON’T ESCAPE! [iHertZ]",
-    "seriesTitle": "타로 DON’T ESCAPE! [iHertZ]",
+    "id": "hotcouple",
+    "url": "https://www.lezhin.com/ko/comic/hotcouple",
+    "title": "매운맛 커플",
+    "seriesTitle": "매운맛 커플",
     "authors": [
-      "mememe",
-      "인디고"
+      "깜지루"
     ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011782374034757/images/tall.webp?updated=1783645991247&width=440",
-    "category": "bl",
+    "cover": "https://ccdn.lezhin.com/v2/comics/5758960471965696/images/tall.webp?updated=1798078466313&width=440",
+    "category": "day",
     "rating": "all",
     "rank": 21,
     "rankList": "realtime:all",
-    "releasedAt": "2026-07-13T15:00:00.000Z",
-    "updatedAt": "2026-07-13T15:00:00.000Z",
-    "price": {
-      "currency": "COIN",
-      "current": 7,
-      "regular": 7,
-      "discountRate": 0,
-      "unit": "episode"
-    },
-    "promo": {
-      "freeEpisodes": 1,
-      "completed": true,
-      "text": null
-    },
-    "titleKey": "타로dontescapeihertz"
-  },
-  {
-    "source": "lezhin",
-    "region": "KR",
-    "id": "aritown",
-    "url": "https://www.lezhin.com/ko/comic/aritown",
-    "title": "이상하고 아리타운",
-    "seriesTitle": "이상하고 아리타운",
-    "authors": [
-      "대빵"
-    ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011785917531892/images/tall.webp?updated=1798078339329&width=440",
-    "category": "romance",
-    "rating": "all",
-    "rank": 22,
-    "rankList": "realtime:all",
-    "releasedAt": "2026-08-31T15:00:00.000Z",
-    "updatedAt": "2026-12-21T15:00:00.000Z",
+    "releasedAt": "2022-04-07T15:00:00.000Z",
+    "updatedAt": "2026-12-23T15:00:00.000Z",
     "price": {
       "currency": "COIN",
       "current": 2,
@@ -499,29 +499,346 @@
       "unit": "episode"
     },
     "promo": {
-      "freeEpisodes": 1,
+      "freeEpisodes": 16,
       "completed": false,
       "text": "코인백 대상 (12/24 정오~12/31 정오, *유료회차 구매 한정)"
     },
-    "titleKey": "이상하고아리타운"
+    "titleKey": "매운맛커플"
   },
   {
     "source": "lezhin",
     "region": "KR",
-    "id": "misfit_in_paradise",
-    "url": "https://www.lezhin.com/ko/comic/misfit_in_paradise",
-    "title": "지상낙원의 부적응자",
-    "seriesTitle": "지상낙원의 부적응자",
+    "id": "into_the_rose_garden_15",
+    "url": "https://www.lezhin.com/ko/comic/into_the_rose_garden_15",
+    "title": "인투 더 로즈 가든(Into the Rose Garden) [개정판][연재]",
+    "seriesTitle": "인투 더 로즈 가든(Into the Rose Garden) [개정판][연재]",
     "authors": [
-      "정원사"
+      "MEG",
+      "가잴",
+      "Winterbaum",
+      "앤드비"
     ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011785139197610/images/tall.webp?updated=1785396104313&width=440",
+    "cover": "https://ccdn.lezhin.com/v2/comics/5311951734112256/images/tall.webp?updated=1750309943400&width=440",
     "category": "bl",
     "rating": "all",
-    "rank": 28,
+    "rank": 23,
     "rankList": "realtime:all",
-    "releasedAt": "2026-08-14T15:00:00.000Z",
-    "updatedAt": "2026-12-18T15:00:00.000Z",
+    "releasedAt": "2023-04-27T15:00:00.000Z",
+    "updatedAt": "2026-12-19T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 5,
+      "regular": 5,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 5,
+      "completed": false,
+      "text": null
+    },
+    "titleKey": "인투더로즈가든intotherosegarden"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "brianoslab",
+    "url": "https://www.lezhin.com/ko/comic/brianoslab",
+    "title": "브리아노의 연구소",
+    "seriesTitle": "브리아노의 연구소",
+    "authors": [
+      "엉덩국"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/5794272204095488/images/tall.webp?updated=1771299039981&width=440",
+    "category": "gag",
+    "rating": "all",
+    "rank": 25,
+    "rankList": "realtime:all",
+    "releasedAt": "2022-06-24T15:00:00.000Z",
+    "updatedAt": "2026-02-25T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 2,
+      "regular": 2,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 21,
+      "completed": true,
+      "text": null
+    },
+    "titleKey": "브리아노의연구소"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "night_of_lovehate",
+    "url": "https://www.lezhin.com/ko/comic/night_of_lovehate",
+    "title": "애증의 밤",
+    "seriesTitle": "애증의 밤",
+    "authors": [
+      "Cynnie"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/6036937790652416/images/tall.webp?updated=1770619078514&width=440",
+    "category": "bl",
+    "rating": "all",
+    "rank": 27,
+    "rankList": "realtime:all",
+    "releasedAt": "2024-09-04T15:00:00.000Z",
+    "updatedAt": "2026-02-02T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 3,
+      "regular": 3,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 2,
+      "completed": true,
+      "text": null
+    },
+    "titleKey": "애증의밤"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "shady_research_report",
+    "url": "https://www.lezhin.com/ko/comic/shady_research_report",
+    "title": "음지탐구보고서",
+    "seriesTitle": "음지탐구보고서",
+    "authors": [
+      "양말젤리"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/5596969058500608/images/tall.webp?updated=1798078217113&width=440",
+    "category": "gag",
+    "rating": "all",
+    "rank": 29,
+    "rankList": "realtime:all",
+    "releasedAt": "2023-01-28T15:00:00.000Z",
+    "updatedAt": "2026-09-10T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 3,
+      "regular": 3,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 4,
+      "completed": false,
+      "text": "코인백 대상 (12/24 정오~12/31 정오, *유료회차 구매 한정)"
+    },
+    "titleKey": "음지탐구보고서"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "peony_frost",
+    "url": "https://www.lezhin.com/ko/comic/peony_frost",
+    "title": "작약만가 : 서리꽃",
+    "seriesTitle": "작약만가 : 서리꽃",
+    "authors": [
+      "인토르노"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011796635643696/images/tall.webp?updated=1797942534213&width=440",
+    "category": "romance",
+    "rating": "all",
+    "rank": 30,
+    "rankList": "realtime:all",
+    "releasedAt": "2026-12-23T15:00:00.000Z",
+    "updatedAt": "2026-12-23T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 2,
+      "regular": 2,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 4,
+      "completed": true,
+      "text": "[3 → 2코인] 파격할인 이벤트! (12/31 목요일 정오까지)"
+    },
+    "titleKey": "작약만가서리꽃"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "inflame",
+    "url": "https://www.lezhin.com/ko/comic/inflame",
+    "title": "발화",
+    "seriesTitle": "발화",
+    "authors": [
+      "영재영"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/6608868420026368/images/tall.webp?updated=1798078427721&width=440",
+    "category": "drama",
+    "rating": "all",
+    "rank": 33,
+    "rankList": "realtime:all",
+    "releasedAt": "2024-09-04T15:00:00.000Z",
+    "updatedAt": "2026-12-23T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 2,
+      "regular": 2,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 6,
+      "completed": false,
+      "text": "코인백 대상 (12/24 정오~12/31 정오, *유료회차 구매 한정)"
+    },
+    "titleKey": "발화"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "lowborn_15",
+    "url": "https://www.lezhin.com/ko/comic/lowborn_15",
+    "title": "상놈 [개정판]",
+    "seriesTitle": "상놈 [개정판]",
+    "authors": [
+      "레드피치스튜디오",
+      "김단"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011792565432630/images/tall.webp?updated=1794543711827&width=440",
+    "category": "bl",
+    "rating": "all",
+    "rank": 35,
+    "rankList": "realtime:all",
+    "releasedAt": "2026-11-20T15:00:00.000Z",
+    "updatedAt": "2026-11-20T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 4,
+      "regular": 4,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 1,
+      "completed": true,
+      "text": null
+    },
+    "titleKey": "상놈"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "shadow_domain_15",
+    "url": "https://www.lezhin.com/ko/comic/shadow_domain_15",
+    "title": "그림자의 영역 [개정판]",
+    "seriesTitle": "그림자의 영역 [개정판]",
+    "authors": [
+      "리런"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011787812342431/images/tall.webp?updated=1790936951667&width=440",
+    "category": "bl",
+    "rating": "all",
+    "rank": 38,
+    "rankList": "realtime:all",
+    "releasedAt": "2026-10-02T15:00:00.000Z",
+    "updatedAt": "2026-10-02T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 3,
+      "regular": 3,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 3,
+      "completed": true,
+      "text": null
+    },
+    "titleKey": "그림자의영역"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "fate_mate_all",
+    "url": "https://www.lezhin.com/ko/comic/fate_mate_all",
+    "title": "페이트 메이트 [개정판][연재]",
+    "seriesTitle": "페이트 메이트 [개정판][연재]",
+    "authors": [
+      "시르"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/5084486848151552/images/tall.webp?updated=1780903053887&width=440",
+    "category": "bl",
+    "rating": "all",
+    "rank": 40,
+    "rankList": "realtime:all",
+    "releasedAt": "2024-07-03T15:00:00.000Z",
+    "updatedAt": "2026-12-21T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 3,
+      "regular": 3,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 3,
+      "completed": false,
+      "text": null
+    },
+    "titleKey": "페이트메이트"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "cant_be_a_villain",
+    "url": "https://www.lezhin.com/ko/comic/cant_be_a_villain",
+    "title": "악역, 나 못 하겠어 [연재]",
+    "seriesTitle": "악역, 나 못 하겠어 [연재]",
+    "authors": [
+      "큐비씨앤엠",
+      "무후오란・윤중"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011768810151294/images/tall.webp?updated=1776906207542&width=440",
+    "category": "bl",
+    "rating": "all",
+    "rank": 42,
+    "rankList": "realtime:all",
+    "releasedAt": "2026-02-01T15:00:00.000Z",
+    "updatedAt": "2026-12-24T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 3,
+      "regular": 3,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 5,
+      "completed": false,
+      "text": null
+    },
+    "titleKey": "악역나못하겠어"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "dragon_kings_chef",
+    "url": "https://www.lezhin.com/ko/comic/dragon_kings_chef",
+    "title": "용왕님의 셰프가 되었습니다",
+    "seriesTitle": "용왕님의 셰프가 되었습니다",
+    "authors": [
+      "옥",
+      "카라쿨",
+      "문백경"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011784789316340/images/tall.webp?updated=1785828187815&width=440",
+    "category": "romance",
+    "rating": "all",
+    "rank": 43,
+    "rankList": "realtime:all",
+    "releasedAt": "2026-08-05T15:00:00.000Z",
+    "updatedAt": "2026-08-05T15:00:00.000Z",
     "price": {
       "currency": "COIN",
       "current": 1,
@@ -530,11 +847,263 @@
       "unit": "episode"
     },
     "promo": {
-      "freeEpisodes": 1,
-      "completed": false,
+      "freeEpisodes": 7,
+      "completed": true,
       "text": "[3 → 1코인] 파격할인 이벤트! (12/31 목요일 정오까지)"
     },
-    "titleKey": "지상낙원의부적응자"
+    "titleKey": "용왕님의셰프가되었습니다"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "momcam_bj",
+    "url": "https://www.lezhin.com/ko/comic/momcam_bj",
+    "title": "몸캠 BJ의 이중생활 [연재]",
+    "seriesTitle": "몸캠 BJ의 이중생활 [연재]",
+    "authors": [
+      "Lasso",
+      "스튜디오계동"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011776929129080/images/tall.webp?updated=1778237268630&width=440",
+    "category": "bl",
+    "rating": "all",
+    "rank": 44,
+    "rankList": "realtime:all",
+    "releasedAt": "2026-05-08T15:00:00.000Z",
+    "updatedAt": "2026-12-20T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 2,
+      "regular": 2,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 3,
+      "completed": false,
+      "text": null
+    },
+    "titleKey": "몸캠bj의이중생활"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "not_your_fate_all",
+    "url": "https://www.lezhin.com/ko/comic/not_your_fate_all",
+    "title": "내가 네 운명의 가이드는 아니지만 [개정판]",
+    "seriesTitle": "내가 네 운명의 가이드는 아니지만 [개정판]",
+    "authors": [
+      ".Dd.",
+      "누룽지파티초대장"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011750840240248/images/tall.webp?updated=1785903574373&width=440",
+    "category": "bl",
+    "rating": "all",
+    "rank": 47,
+    "rankList": "realtime:all",
+    "releasedAt": "2025-06-30T15:00:00.000Z",
+    "updatedAt": "2026-03-23T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 3,
+      "regular": 3,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 5,
+      "completed": true,
+      "text": "이벤트! 5화 무료 (12/28 월요일 정오까지)"
+    },
+    "titleKey": "내가네운명의가이드는아니지만"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "anotherworld_uncle",
+    "url": "https://www.lezhin.com/ko/comic/anotherworld_uncle",
+    "title": "이세계 삼촌",
+    "seriesTitle": "이세계 삼촌",
+    "authors": [
+      "호톤도신데이루",
+      "픽시하우스"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/6491769883394048/images/tall.webp?updated=1756270197240&width=440",
+    "category": "fantasy",
+    "rating": "all",
+    "rank": 49,
+    "rankList": "realtime:all",
+    "releasedAt": "2023-11-12T15:00:00.000Z",
+    "updatedAt": "2026-10-21T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 5,
+      "regular": 5,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 2,
+      "completed": false,
+      "text": null
+    },
+    "titleKey": "이세계삼촌"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "baquimentary",
+    "url": "https://www.lezhin.com/ko/comic/baquimentary",
+    "title": "바퀴멘터리",
+    "seriesTitle": "바퀴멘터리",
+    "authors": [
+      "박바퀴"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/6185833387393024/images/tall.webp?updated=1798078424807&width=440",
+    "category": "day",
+    "rating": "all",
+    "rank": 50,
+    "rankList": "realtime:all",
+    "releasedAt": "2018-06-03T15:00:00.000Z",
+    "updatedAt": "2026-10-27T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 1,
+      "regular": 1,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 2308,
+      "completed": false,
+      "text": "코인백 대상 (12/24 정오~12/31 정오, *유료회차 구매 한정)"
+    },
+    "titleKey": "바퀴멘터리"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "goldpixinema",
+    "url": "https://www.lezhin.com/ko/comic/goldpixinema",
+    "title": "금요정의 금요극장",
+    "seriesTitle": "금요정의 금요극장",
+    "authors": [
+      "금요정"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/5376382661361664/images/tall.webp?updated=1791875168979&width=440",
+    "category": "gag",
+    "rating": "all",
+    "rank": 52,
+    "rankList": "realtime:all",
+    "releasedAt": "2022-06-09T15:00:00.000Z",
+    "updatedAt": "2026-03-19T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 2,
+      "regular": 2,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 53,
+      "completed": true,
+      "text": null
+    },
+    "titleKey": "금요정의금요극장"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "playing_with_doll",
+    "url": "https://www.lezhin.com/ko/comic/playing_with_doll",
+    "title": "집착공의 인형놀이",
+    "seriesTitle": "집착공의 인형놀이",
+    "authors": [
+      "집사스튜디오"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/6082275279437824/images/tall.webp?updated=1786522472269&width=440",
+    "category": "bl",
+    "rating": "all",
+    "rank": 53,
+    "rankList": "realtime:all",
+    "releasedAt": "2022-08-10T15:00:00.000Z",
+    "updatedAt": "2026-12-25T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 2,
+      "regular": 2,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 5,
+      "completed": true,
+      "text": null
+    },
+    "titleKey": "집착공의인형놀이"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "cantskiprabbit",
+    "url": "https://www.lezhin.com/ko/comic/cantskiprabbit",
+    "title": "거북이는 잠자는 토끼를 지나칠 수 없어!",
+    "seriesTitle": "거북이는 잠자는 토끼를 지나칠 수 없어!",
+    "authors": [
+      "MOSEI"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011777435659027/images/tall.webp?updated=1798078656698&width=440",
+    "category": "fantasy",
+    "rating": "all",
+    "rank": 55,
+    "rankList": "realtime:all",
+    "releasedAt": "2026-05-14T15:00:00.000Z",
+    "updatedAt": "2026-12-24T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 3,
+      "regular": 3,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 1,
+      "completed": false,
+      "text": "코인백 대상 (12/24 정오~12/31 정오, *유료회차 구매 한정)"
+    },
+    "titleKey": "거북이는잠자는토끼를지나칠수없어"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "shabetsea",
+    "url": "https://www.lezhin.com/ko/comic/shabetsea",
+    "title": "안개 바다 위의 샤베트",
+    "seriesTitle": "안개 바다 위의 샤베트",
+    "authors": [
+      "뼈와피와살",
+      "돈곰"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011770946139370/images/tall.webp?updated=1775528842907&width=440",
+    "category": "gl",
+    "rating": "all",
+    "rank": 56,
+    "rankList": "realtime:all",
+    "releasedAt": "2026-03-20T15:00:00.000Z",
+    "updatedAt": "2026-12-25T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 3,
+      "regular": 3,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 1,
+      "completed": false,
+      "text": null
+    },
+    "titleKey": "안개바다위의샤베트"
   },
   {
     "source": "lezhin",
@@ -549,7 +1118,7 @@
     "cover": "https://ccdn.lezhin.com/v2/comics/6179963773714432/images/tall.webp?updated=1798078244626&width=440",
     "category": "gag",
     "rating": "all",
-    "rank": 30,
+    "rank": 58,
     "rankList": "realtime:all",
     "releasedAt": "2022-08-19T15:00:00.000Z",
     "updatedAt": "2026-09-11T15:00:00.000Z",
@@ -570,6 +1139,614 @@
   {
     "source": "lezhin",
     "region": "KR",
+    "id": "yeopzip_yangachi_15",
+    "url": "https://www.lezhin.com/ko/comic/yeopzip_yangachi_15",
+    "title": "옆집의 양아치는 예뻐요 [개정판]",
+    "seriesTitle": "옆집의 양아치는 예뻐요 [개정판]",
+    "authors": [
+      "마루 더 레드",
+      "발랑",
+      "점빵"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011782105810836/images/tall.webp?updated=1783429780331&width=440",
+    "category": "romance",
+    "rating": "all",
+    "rank": 59,
+    "rankList": "realtime:all",
+    "releasedAt": "2026-07-07T15:00:00.000Z",
+    "updatedAt": "2026-07-07T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 1,
+      "regular": 1,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 2,
+      "completed": true,
+      "text": "[3 → 1코인] 파격할인 이벤트! (12/31 목요일 정오까지)"
+    },
+    "titleKey": "옆집의양아치는예뻐요"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "secretofjjak",
+    "url": "https://www.lezhin.com/ko/comic/secretofjjak",
+    "title": "옆자리 짝꿍의 비밀",
+    "seriesTitle": "옆자리 짝꿍의 비밀",
+    "authors": [
+      "채군"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/6127795410632704/images/tall.webp?updated=1798078391122&width=440",
+    "category": "school",
+    "rating": "all",
+    "rank": 60,
+    "rankList": "realtime:all",
+    "releasedAt": "2022-05-20T15:00:00.000Z",
+    "updatedAt": "2026-04-10T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 2,
+      "regular": 2,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 16,
+      "completed": true,
+      "text": "코인백 대상 (12/24 정오~12/31 정오, *유료회차 구매 한정)"
+    },
+    "titleKey": "옆자리짝꿍의비밀"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "can_i_touch_you_15",
+    "url": "https://www.lezhin.com/ko/comic/can_i_touch_you_15",
+    "title": "만져도 돼? [개정판]",
+    "seriesTitle": "만져도 돼? [개정판]",
+    "authors": [
+      "망나뇽",
+      "라에",
+      "차가울(미캉)"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011740422353993/images/tall.webp?updated=1768269166616&width=440",
+    "category": "romance",
+    "rating": "all",
+    "rank": 64,
+    "rankList": "realtime:all",
+    "releasedAt": "2025-03-03T15:00:00.000Z",
+    "updatedAt": "2026-01-16T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 3,
+      "regular": 3,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 1,
+      "completed": false,
+      "text": null
+    },
+    "titleKey": "만져도돼"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "seokryu_15",
+    "url": "https://www.lezhin.com/ko/comic/seokryu_15",
+    "title": "석류를 삼킨 뱀 [개정판][연재]",
+    "seriesTitle": "석류를 삼킨 뱀 [개정판][연재]",
+    "authors": [
+      "조수아",
+      "감자전",
+      "카르페XD"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011767074341653/images/tall.webp?updated=1779455349638&width=440",
+    "category": "bl",
+    "rating": "all",
+    "rank": 65,
+    "rankList": "realtime:all",
+    "releasedAt": "2025-12-31T15:00:00.000Z",
+    "updatedAt": "2026-12-24T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 3,
+      "regular": 3,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 2,
+      "completed": false,
+      "text": null
+    },
+    "titleKey": "석류를삼킨뱀"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "wall_neighbor_15",
+    "url": "https://www.lezhin.com/ko/comic/wall_neighbor_15",
+    "title": "벽 너머 아저씨 [개정판]",
+    "seriesTitle": "벽 너머 아저씨 [개정판]",
+    "authors": [
+      "마루 더 레드",
+      "뱀달팽이",
+      "산자고"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011796032087450/images/tall.webp?updated=1797574430934&width=440",
+    "category": "romance",
+    "rating": "all",
+    "rank": 66,
+    "rankList": "realtime:all",
+    "releasedAt": "2026-12-20T15:00:00.000Z",
+    "updatedAt": "2026-12-20T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 2,
+      "regular": 2,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 1,
+      "completed": true,
+      "text": "[3 → 2코인] 파격할인 이벤트! (1/4 월요일 정오까지)"
+    },
+    "titleKey": "벽너머아저씨"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "totokkan",
+    "url": "https://www.lezhin.com/ko/comic/totokkan",
+    "title": "오크의 포로가 된 엘프 여사령관",
+    "seriesTitle": "오크의 포로가 된 엘프 여사령관",
+    "authors": [
+      "삭둑"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/6093218132590592/images/tall.webp?updated=1780029022644&width=440",
+    "category": "fantasy",
+    "rating": "all",
+    "rank": 70,
+    "rankList": "realtime:all",
+    "releasedAt": "2021-10-27T15:00:00.000Z",
+    "updatedAt": "2026-05-22T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 3,
+      "regular": 3,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 11,
+      "completed": true,
+      "text": "11화부터 232화까지 24시간마다 1화 무료"
+    },
+    "titleKey": "오크의포로가된엘프여사령관"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "cursed_duke",
+    "url": "https://www.lezhin.com/ko/comic/cursed_duke",
+    "title": "저주받은 공작가의 안주인이 되어 버렸다",
+    "seriesTitle": "저주받은 공작가의 안주인이 되어 버렸다",
+    "authors": [
+      "자아일현",
+      "김솜솜"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011785884274629/images/tall.webp?updated=1786343810893&width=440",
+    "category": "romance",
+    "rating": "all",
+    "rank": 71,
+    "rankList": "realtime:all",
+    "releasedAt": "2026-08-12T15:00:00.000Z",
+    "updatedAt": "2026-08-12T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 1,
+      "regular": 1,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 3,
+      "completed": true,
+      "text": "[3 → 1코인] 파격할인 이벤트! (12/31 목요일 정오까지)"
+    },
+    "titleKey": "저주받은공작가의안주인이되어버렸다"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "cheap_romance_15",
+    "url": "https://www.lezhin.com/ko/comic/cheap_romance_15",
+    "title": "비싸지 않은 낭만 [개정판]",
+    "seriesTitle": "비싸지 않은 낭만 [개정판]",
+    "authors": [
+      "공인영",
+      "한서흔",
+      "해와달스튜디오"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011765760355761/images/tall.webp?updated=1797569002577&width=440",
+    "category": "romance",
+    "rating": "all",
+    "rank": 72,
+    "rankList": "realtime:all",
+    "releasedAt": "2025-12-18T15:00:00.000Z",
+    "updatedAt": "2026-12-10T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 4,
+      "regular": 4,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 1,
+      "completed": true,
+      "text": null
+    },
+    "titleKey": "비싸지않은낭만"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "nerd_project_15",
+    "url": "https://www.lezhin.com/ko/comic/nerd_project_15",
+    "title": "너드 프로젝트(Nerd Project) [개정판]",
+    "seriesTitle": "너드 프로젝트(Nerd Project) [개정판]",
+    "authors": [
+      "그져"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/5280450204205056/images/tall.webp?updated=1772003429448&width=440",
+    "category": "bl",
+    "rating": "all",
+    "rank": 73,
+    "rankList": "realtime:all",
+    "releasedAt": "2023-06-15T15:00:00.000Z",
+    "updatedAt": "2026-12-23T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 5,
+      "regular": 5,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 5,
+      "completed": true,
+      "text": "이벤트! 5화 무료 (12/31 목요일 정오까지)"
+    },
+    "titleKey": "너드프로젝트nerdproject"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "ggaeng_15",
+    "url": "https://www.lezhin.com/ko/comic/ggaeng_15",
+    "title": "깽값 [개정판]",
+    "seriesTitle": "깽값 [개정판]",
+    "authors": [
+      "이프릴",
+      "불랄리",
+      "주식회사 달노래"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011772774466830/images/tall.webp?updated=1772784540155&width=440",
+    "category": "romance",
+    "rating": "all",
+    "rank": 78,
+    "rankList": "realtime:all",
+    "releasedAt": "2026-03-07T15:00:00.000Z",
+    "updatedAt": "2026-03-07T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 1,
+      "regular": 1,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 2,
+      "completed": true,
+      "text": "[4 → 1코인] 파격할인 이벤트! (12/31 목요일 정오까지)"
+    },
+    "titleKey": "깽값"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "i_like_your_pheromone",
+    "url": "https://www.lezhin.com/ko/comic/i_like_your_pheromone",
+    "title": "너의 페로몬이 좋아 [연재]",
+    "seriesTitle": "너의 페로몬이 좋아 [연재]",
+    "authors": [
+      "JBG",
+      "memes",
+      "Yinluxing"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/5425144005328896/images/tall.webp?updated=1774855598997&width=440",
+    "category": "bl",
+    "rating": "all",
+    "rank": 81,
+    "rankList": "realtime:all",
+    "releasedAt": "2024-09-30T15:00:00.000Z",
+    "updatedAt": "2026-07-19T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 3,
+      "regular": 3,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 3,
+      "completed": false,
+      "text": null
+    },
+    "titleKey": "너의페로몬이좋아"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "did_i_give_birth",
+    "url": "https://www.lezhin.com/ko/comic/did_i_give_birth",
+    "title": "설마 내가 낳은 건 아니겠지? [연재]",
+    "seriesTitle": "설마 내가 낳은 건 아니겠지? [연재]",
+    "authors": [
+      "큐비씨앤엠",
+      "이시바셰"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011787714355120/images/tall.webp?updated=1788251560100&width=440",
+    "category": "bl",
+    "rating": "all",
+    "rank": 82,
+    "rankList": "realtime:all",
+    "releasedAt": "2026-09-05T15:00:00.000Z",
+    "updatedAt": "2026-12-19T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 3,
+      "regular": 3,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 5,
+      "completed": false,
+      "text": null
+    },
+    "titleKey": "설마내가낳은건아니겠지"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "merry_marbling",
+    "url": "https://www.lezhin.com/ko/comic/merry_marbling",
+    "title": "메리 마블링",
+    "seriesTitle": "메리 마블링",
+    "authors": [
+      "펭키",
+      "앤드비"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/6594651053424640/images/tall.webp?updated=1779172969749&width=440",
+    "category": "bl",
+    "rating": "all",
+    "rank": 84,
+    "rankList": "realtime:all",
+    "releasedAt": "2022-09-13T15:00:00.000Z",
+    "updatedAt": "2026-05-19T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 5,
+      "regular": 5,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 7,
+      "completed": true,
+      "text": null
+    },
+    "titleKey": "메리마블링"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "bff",
+    "url": "https://www.lezhin.com/ko/comic/bff",
+    "title": "부랄친구",
+    "seriesTitle": "부랄친구",
+    "authors": [
+      "한라감귤"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/5474379383439360/images/tall.webp?updated=1786522956590&width=440",
+    "category": "gag",
+    "rating": "all",
+    "rank": 85,
+    "rankList": "realtime:all",
+    "releasedAt": "2016-06-11T15:00:00.000Z",
+    "updatedAt": "2026-07-11T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 2,
+      "regular": 2,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 12,
+      "completed": false,
+      "text": null
+    },
+    "titleKey": "부랄친구"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "rainy_season",
+    "url": "https://www.lezhin.com/ko/comic/rainy_season",
+    "title": "우기",
+    "seriesTitle": "우기",
+    "authors": [
+      "도제"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011734578265949/images/tall.webp?updated=1775104423000&width=440",
+    "category": "bl",
+    "rating": "all",
+    "rank": 86,
+    "rankList": "realtime:all",
+    "releasedAt": "2024-12-31T15:00:00.000Z",
+    "updatedAt": "2026-04-02T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 2,
+      "regular": 2,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 4,
+      "completed": true,
+      "text": null
+    },
+    "titleKey": "우기"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "replica_revenge",
+    "url": "https://www.lezhin.com/ko/comic/replica_revenge",
+    "title": "레플리카 전처의 복수",
+    "seriesTitle": "레플리카 전처의 복수",
+    "authors": [
+      "히라이 핫치",
+      "타나카 토모",
+      "마나부"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011789546288773/images/tall.webp?updated=1789605641108&width=440",
+    "category": "drama",
+    "rating": "all",
+    "rank": 87,
+    "rankList": "realtime:all",
+    "releasedAt": "2026-09-23T15:00:00.000Z",
+    "updatedAt": "2026-11-25T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 4,
+      "regular": 4,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 1,
+      "completed": false,
+      "text": null
+    },
+    "titleKey": "레플리카전처의복수"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "iam_weakest",
+    "url": "https://www.lezhin.com/ko/comic/iam_weakest",
+    "title": "나는 최약체 드래곤 테이머 [연재]",
+    "seriesTitle": "나는 최약체 드래곤 테이머 [연재]",
+    "authors": [
+      "초격문화"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011758603630485/images/tall.webp?updated=1777535183419&width=440",
+    "category": "fantasy",
+    "rating": "all",
+    "rank": 90,
+    "rankList": "realtime:all",
+    "releasedAt": "2025-10-14T15:00:00.000Z",
+    "updatedAt": "2026-12-25T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 2,
+      "regular": 2,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 11,
+      "completed": false,
+      "text": null
+    },
+    "titleKey": "나는최약체드래곤테이머"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "between_stars",
+    "url": "https://www.lezhin.com/ko/comic/between_stars",
+    "title": "별과 별 사이",
+    "seriesTitle": "별과 별 사이",
+    "authors": [
+      "스리"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/5526799355543552/images/tall.webp?updated=1762861711856&width=440",
+    "category": "bl",
+    "rating": "all",
+    "rank": 91,
+    "rankList": "realtime:all",
+    "releasedAt": "2021-09-22T15:00:00.000Z",
+    "updatedAt": "2026-02-02T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 5,
+      "regular": 5,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 4,
+      "completed": true,
+      "text": null
+    },
+    "titleKey": "별과별사이"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "heavy_rain",
+    "url": "https://www.lezhin.com/ko/comic/heavy_rain",
+    "title": "호우주의보",
+    "seriesTitle": "호우주의보",
+    "authors": [
+      "203"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011792660685735/images/tall.webp?updated=1794307456458&width=440",
+    "category": "bl",
+    "rating": "all",
+    "rank": 92,
+    "rankList": "realtime:all",
+    "releasedAt": "2026-11-10T15:00:00.000Z",
+    "updatedAt": "2026-11-10T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 3,
+      "regular": 3,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 3,
+      "completed": true,
+      "text": null
+    },
+    "titleKey": "호우주의보"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
     "id": "yutonggihan_15",
     "url": "https://www.lezhin.com/ko/comic/yutonggihan_15",
     "title": "유통기한 [개정판][연재]",
@@ -582,7 +1759,7 @@
     "cover": "https://ccdn.lezhin.com/v2/comics/7011755827184591/images/tall.webp?updated=1797578624597&width=440",
     "category": "bl",
     "rating": "all",
-    "rank": 31,
+    "rank": 94,
     "rankList": "realtime:all",
     "releasedAt": "2025-09-17T15:00:00.000Z",
     "updatedAt": "2026-12-22T15:00:00.000Z",
@@ -614,7 +1791,7 @@
     "cover": "https://ccdn.lezhin.com/v2/comics/7011745902996743/images/tall.webp?updated=1782804702373&width=440",
     "category": "bl",
     "rating": "all",
-    "rank": 33,
+    "rank": 97,
     "rankList": "realtime:all",
     "releasedAt": "2025-05-15T15:00:00.000Z",
     "updatedAt": "2026-12-03T15:00:00.000Z",
@@ -635,277 +1812,22 @@
   {
     "source": "lezhin",
     "region": "KR",
-    "id": "ggaeng_15",
-    "url": "https://www.lezhin.com/ko/comic/ggaeng_15",
-    "title": "깽값 [개정판]",
-    "seriesTitle": "깽값 [개정판]",
+    "id": "eojangnam",
+    "url": "https://www.lezhin.com/ko/comic/eojangnam",
+    "title": "이번 생은 어장남으로 살지 않을래 [연재]",
+    "seriesTitle": "이번 생은 어장남으로 살지 않을래 [연재]",
     "authors": [
-      "이프릴",
-      "불랄리",
-      "주식회사 달노래"
+      "비천묘묘교",
+      "아하",
+      "제이코믹스"
     ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011772774466830/images/tall.webp?updated=1772784540155&width=440",
-    "category": "romance",
-    "rating": "all",
-    "rank": 35,
-    "rankList": "realtime:all",
-    "releasedAt": "2026-03-07T15:00:00.000Z",
-    "updatedAt": "2026-03-07T15:00:00.000Z",
-    "price": {
-      "currency": "COIN",
-      "current": 1,
-      "regular": 1,
-      "discountRate": 0,
-      "unit": "episode"
-    },
-    "promo": {
-      "freeEpisodes": 2,
-      "completed": true,
-      "text": "[4 → 1코인] 파격할인 이벤트! (12/31 목요일 정오까지)"
-    },
-    "titleKey": "깽값"
-  },
-  {
-    "source": "lezhin",
-    "region": "KR",
-    "id": "nerd_project_15",
-    "url": "https://www.lezhin.com/ko/comic/nerd_project_15",
-    "title": "너드 프로젝트(Nerd Project) [개정판]",
-    "seriesTitle": "너드 프로젝트(Nerd Project) [개정판]",
-    "authors": [
-      "그져"
-    ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/5280450204205056/images/tall.webp?updated=1772003429448&width=440",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011779435648344/images/tall.webp?updated=1781859372231&width=440",
     "category": "bl",
     "rating": "all",
-    "rank": 38,
+    "rank": 98,
     "rankList": "realtime:all",
-    "releasedAt": "2023-06-15T15:00:00.000Z",
-    "updatedAt": "2026-12-23T15:00:00.000Z",
-    "price": {
-      "currency": "COIN",
-      "current": 5,
-      "regular": 5,
-      "discountRate": 0,
-      "unit": "episode"
-    },
-    "promo": {
-      "freeEpisodes": 5,
-      "completed": true,
-      "text": "이벤트! 5화 무료 (12/31 목요일 정오까지)"
-    },
-    "titleKey": "너드프로젝트nerdproject"
-  },
-  {
-    "source": "lezhin",
-    "region": "KR",
-    "id": "gamesal",
-    "url": "https://www.lezhin.com/ko/comic/gamesal",
-    "title": "게임은 살인이다",
-    "seriesTitle": "게임은 살인이다",
-    "authors": [
-      "우왕이",
-      "핫핑크"
-    ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/4948172147064832/images/tall.webp?updated=1798078620428&width=440",
-    "category": "fantasy",
-    "rating": "all",
-    "rank": 39,
-    "rankList": "realtime:all",
-    "releasedAt": "2023-10-06T15:00:00.000Z",
-    "updatedAt": "2026-12-18T15:00:00.000Z",
-    "price": {
-      "currency": "COIN",
-      "current": 2,
-      "regular": 2,
-      "discountRate": 0,
-      "unit": "episode"
-    },
-    "promo": {
-      "freeEpisodes": 5,
-      "completed": false,
-      "text": "코인백 대상 (12/24 정오~12/31 정오, *유료회차 구매 한정)"
-    },
-    "titleKey": "게임은살인이다"
-  },
-  {
-    "source": "lezhin",
-    "region": "KR",
-    "id": "ingwa_15",
-    "url": "https://www.lezhin.com/ko/comic/ingwa_15",
-    "title": "인과응보 [개정판][연재]",
-    "seriesTitle": "인과응보 [개정판][연재]",
-    "authors": [
-      "손톱",
-      "탄콩",
-      "Leefail",
-      "앤드비"
-    ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011761722474474/images/tall.webp?updated=1797481539747&width=440",
-    "category": "bl",
-    "rating": "all",
-    "rank": 40,
-    "rankList": "realtime:all",
-    "releasedAt": "2025-11-20T15:00:00.000Z",
-    "updatedAt": "2026-12-24T15:00:00.000Z",
-    "price": {
-      "currency": "COIN",
-      "current": 5,
-      "regular": 5,
-      "discountRate": 0,
-      "unit": "episode"
-    },
-    "promo": {
-      "freeEpisodes": 1,
-      "completed": false,
-      "text": null
-    },
-    "titleKey": "인과응보"
-  },
-  {
-    "source": "lezhin",
-    "region": "KR",
-    "id": "baquimentary",
-    "url": "https://www.lezhin.com/ko/comic/baquimentary",
-    "title": "바퀴멘터리",
-    "seriesTitle": "바퀴멘터리",
-    "authors": [
-      "박바퀴"
-    ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/6185833387393024/images/tall.webp?updated=1798078424807&width=440",
-    "category": "day",
-    "rating": "all",
-    "rank": 43,
-    "rankList": "realtime:all",
-    "releasedAt": "2018-06-03T15:00:00.000Z",
-    "updatedAt": "2026-10-27T15:00:00.000Z",
-    "price": {
-      "currency": "COIN",
-      "current": 1,
-      "regular": 1,
-      "discountRate": 0,
-      "unit": "episode"
-    },
-    "promo": {
-      "freeEpisodes": 2308,
-      "completed": false,
-      "text": "코인백 대상 (12/24 정오~12/31 정오, *유료회차 구매 한정)"
-    },
-    "titleKey": "바퀴멘터리"
-  },
-  {
-    "source": "lezhin",
-    "region": "KR",
-    "id": "seokryu_15",
-    "url": "https://www.lezhin.com/ko/comic/seokryu_15",
-    "title": "석류를 삼킨 뱀 [개정판][연재]",
-    "seriesTitle": "석류를 삼킨 뱀 [개정판][연재]",
-    "authors": [
-      "조수아",
-      "감자전",
-      "카르페XD"
-    ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011767074341653/images/tall.webp?updated=1779455349638&width=440",
-    "category": "bl",
-    "rating": "all",
-    "rank": 44,
-    "rankList": "realtime:all",
-    "releasedAt": "2025-12-31T15:00:00.000Z",
-    "updatedAt": "2026-12-24T15:00:00.000Z",
-    "price": {
-      "currency": "COIN",
-      "current": 3,
-      "regular": 3,
-      "discountRate": 0,
-      "unit": "episode"
-    },
-    "promo": {
-      "freeEpisodes": 2,
-      "completed": false,
-      "text": null
-    },
-    "titleKey": "석류를삼킨뱀"
-  },
-  {
-    "source": "lezhin",
-    "region": "KR",
-    "id": "villain_girl",
-    "url": "https://www.lezhin.com/ko/comic/villain_girl",
-    "title": "괴롭혀주세요 악역 아가씨",
-    "seriesTitle": "괴롭혀주세요 악역 아가씨",
-    "authors": [
-      "Chise"
-    ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011767768669244/images/tall.webp?updated=1768372444937&width=440",
-    "category": "gl",
-    "rating": "all",
-    "rank": 47,
-    "rankList": "realtime:all",
-    "releasedAt": "2026-01-14T15:00:00.000Z",
-    "updatedAt": "2026-11-14T15:00:00.000Z",
-    "price": {
-      "currency": "COIN",
-      "current": 2,
-      "regular": 2,
-      "discountRate": 0,
-      "unit": "episode"
-    },
-    "promo": {
-      "freeEpisodes": 3,
-      "completed": false,
-      "text": null
-    },
-    "titleKey": "괴롭혀주세요악역아가씨"
-  },
-  {
-    "source": "lezhin",
-    "region": "KR",
-    "id": "goldpixinema",
-    "url": "https://www.lezhin.com/ko/comic/goldpixinema",
-    "title": "금요정의 금요극장",
-    "seriesTitle": "금요정의 금요극장",
-    "authors": [
-      "금요정"
-    ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/5376382661361664/images/tall.webp?updated=1791875168979&width=440",
-    "category": "gag",
-    "rating": "all",
-    "rank": 48,
-    "rankList": "realtime:all",
-    "releasedAt": "2022-06-09T15:00:00.000Z",
-    "updatedAt": "2026-03-19T15:00:00.000Z",
-    "price": {
-      "currency": "COIN",
-      "current": 2,
-      "regular": 2,
-      "discountRate": 0,
-      "unit": "episode"
-    },
-    "promo": {
-      "freeEpisodes": 53,
-      "completed": true,
-      "text": null
-    },
-    "titleKey": "금요정의금요극장"
-  },
-  {
-    "source": "lezhin",
-    "region": "KR",
-    "id": "dragon_of_prince",
-    "url": "https://www.lezhin.com/ko/comic/dragon_of_prince",
-    "title": "황태자의 용으로 태어났다 [연재]",
-    "seriesTitle": "황태자의 용으로 태어났다 [연재]",
-    "authors": [
-      "CO2",
-      "G-sand"
-    ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/5519470412627968/images/tall.webp?updated=1736214924899&width=440",
-    "category": "bl",
-    "rating": "all",
-    "rank": 49,
-    "rankList": "realtime:all",
-    "releasedAt": "2024-09-30T15:00:00.000Z",
-    "updatedAt": "2026-12-23T15:00:00.000Z",
+    "releasedAt": "2026-06-20T15:00:00.000Z",
+    "updatedAt": "2026-12-25T15:00:00.000Z",
     "price": {
       "currency": "COIN",
       "current": 3,
@@ -918,89 +1840,25 @@
       "completed": false,
       "text": null
     },
-    "titleKey": "황태자의용으로태어났다"
+    "titleKey": "이번생은어장남으로살지않을래"
   },
   {
     "source": "lezhin",
     "region": "KR",
-    "id": "cheap_romance_15",
-    "url": "https://www.lezhin.com/ko/comic/cheap_romance_15",
-    "title": "비싸지 않은 낭만 [개정판]",
-    "seriesTitle": "비싸지 않은 낭만 [개정판]",
+    "id": "planb",
+    "url": "https://www.lezhin.com/ko/comic/planb",
+    "title": "히어로즈 플랜비",
+    "seriesTitle": "히어로즈 플랜비",
     "authors": [
-      "공인영",
-      "한서흔",
-      "해와달스튜디오"
+      "인디고"
     ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011765760355761/images/tall.webp?updated=1797569002577&width=440",
-    "category": "romance",
+    "cover": "https://ccdn.lezhin.com/v2/comics/312/images/tall.webp?updated=1798078371598&width=440",
+    "category": "action",
     "rating": "all",
-    "rank": 50,
+    "rank": 99,
     "rankList": "realtime:all",
-    "releasedAt": "2025-12-18T15:00:00.000Z",
-    "updatedAt": "2026-12-10T15:00:00.000Z",
-    "price": {
-      "currency": "COIN",
-      "current": 4,
-      "regular": 4,
-      "discountRate": 0,
-      "unit": "episode"
-    },
-    "promo": {
-      "freeEpisodes": 1,
-      "completed": true,
-      "text": null
-    },
-    "titleKey": "비싸지않은낭만"
-  },
-  {
-    "source": "lezhin",
-    "region": "KR",
-    "id": "find_angel",
-    "url": "https://www.lezhin.com/ko/comic/find_angel",
-    "title": "나의 천사를 찾아서 [연재]",
-    "seriesTitle": "나의 천사를 찾아서 [연재]",
-    "authors": [
-      "엠구M9"
-    ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011787560084508/images/tall.webp?updated=1792406513883&width=440",
-    "category": "bl",
-    "rating": "all",
-    "rank": 51,
-    "rankList": "realtime:all",
-    "releasedAt": "2026-09-05T15:00:00.000Z",
-    "updatedAt": "2026-12-05T15:00:00.000Z",
-    "price": {
-      "currency": "COIN",
-      "current": 3,
-      "regular": 3,
-      "discountRate": 0,
-      "unit": "episode"
-    },
-    "promo": {
-      "freeEpisodes": 2,
-      "completed": false,
-      "text": null
-    },
-    "titleKey": "나의천사를찾아서"
-  },
-  {
-    "source": "lezhin",
-    "region": "KR",
-    "id": "cheonjihae",
-    "url": "https://www.lezhin.com/ko/comic/cheonjihae",
-    "title": "천지해",
-    "seriesTitle": "천지해",
-    "authors": [
-      "핑푸"
-    ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/59/images/tall.webp?updated=1762862966152&width=440",
-    "category": "fantasy",
-    "rating": "all",
-    "rank": 52,
-    "rankList": "realtime:all",
-    "releasedAt": "2013-07-05T15:00:00.000Z",
-    "updatedAt": "2026-09-12T15:00:00.000Z",
+    "releasedAt": "2014-11-05T15:00:00.000Z",
+    "updatedAt": "2026-02-12T15:00:00.000Z",
     "price": {
       "currency": "COIN",
       "current": 2,
@@ -1009,281 +1867,29 @@
       "unit": "episode"
     },
     "promo": {
-      "freeEpisodes": 23,
+      "freeEpisodes": 10,
       "completed": true,
-      "text": null
-    },
-    "titleKey": "천지해"
-  },
-  {
-    "source": "lezhin",
-    "region": "KR",
-    "id": "totokkan",
-    "url": "https://www.lezhin.com/ko/comic/totokkan",
-    "title": "오크의 포로가 된 엘프 여사령관",
-    "seriesTitle": "오크의 포로가 된 엘프 여사령관",
-    "authors": [
-      "삭둑"
-    ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/6093218132590592/images/tall.webp?updated=1780029022644&width=440",
-    "category": "fantasy",
-    "rating": "all",
-    "rank": 53,
-    "rankList": "realtime:all",
-    "releasedAt": "2021-10-27T15:00:00.000Z",
-    "updatedAt": "2026-05-22T15:00:00.000Z",
-    "price": {
-      "currency": "COIN",
-      "current": 3,
-      "regular": 3,
-      "discountRate": 0,
-      "unit": "episode"
-    },
-    "promo": {
-      "freeEpisodes": 11,
-      "completed": true,
-      "text": "11화부터 232화까지 24시간마다 1화 무료"
-    },
-    "titleKey": "오크의포로가된엘프여사령관"
-  },
-  {
-    "source": "lezhin",
-    "region": "KR",
-    "id": "shabetsea",
-    "url": "https://www.lezhin.com/ko/comic/shabetsea",
-    "title": "안개 바다 위의 샤베트",
-    "seriesTitle": "안개 바다 위의 샤베트",
-    "authors": [
-      "뼈와피와살",
-      "돈곰"
-    ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011770946139370/images/tall.webp?updated=1775528842907&width=440",
-    "category": "gl",
-    "rating": "all",
-    "rank": 58,
-    "rankList": "realtime:all",
-    "releasedAt": "2026-03-20T15:00:00.000Z",
-    "updatedAt": "2026-12-18T15:00:00.000Z",
-    "price": {
-      "currency": "COIN",
-      "current": 3,
-      "regular": 3,
-      "discountRate": 0,
-      "unit": "episode"
-    },
-    "promo": {
-      "freeEpisodes": 1,
-      "completed": false,
-      "text": null
-    },
-    "titleKey": "안개바다위의샤베트"
-  },
-  {
-    "source": "lezhin",
-    "region": "KR",
-    "id": "superstar",
-    "url": "https://www.lezhin.com/ko/comic/superstar",
-    "title": "사랑은 환상! ~슈퍼스타~",
-    "seriesTitle": "사랑은 환상! ~슈퍼스타~",
-    "authors": [
-      "파고"
-    ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011729836488210/images/tall.webp?updated=1796951600496&width=440",
-    "category": "bl",
-    "rating": "all",
-    "rank": 59,
-    "rankList": "realtime:all",
-    "releasedAt": "2024-11-25T15:00:00.000Z",
-    "updatedAt": "2026-08-12T15:00:00.000Z",
-    "price": {
-      "currency": "COIN",
-      "current": 3,
-      "regular": 3,
-      "discountRate": 0,
-      "unit": "episode"
-    },
-    "promo": {
-      "freeEpisodes": 2,
-      "completed": true,
-      "text": null
-    },
-    "titleKey": "사랑은환상슈퍼스타"
-  },
-  {
-    "source": "lezhin",
-    "region": "KR",
-    "id": "inflame",
-    "url": "https://www.lezhin.com/ko/comic/inflame",
-    "title": "발화",
-    "seriesTitle": "발화",
-    "authors": [
-      "영재영"
-    ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/6608868420026368/images/tall.webp?updated=1798078427721&width=440",
-    "category": "drama",
-    "rating": "all",
-    "rank": 60,
-    "rankList": "realtime:all",
-    "releasedAt": "2024-09-04T15:00:00.000Z",
-    "updatedAt": "2026-12-23T15:00:00.000Z",
-    "price": {
-      "currency": "COIN",
-      "current": 2,
-      "regular": 2,
-      "discountRate": 0,
-      "unit": "episode"
-    },
-    "promo": {
-      "freeEpisodes": 6,
-      "completed": false,
       "text": "코인백 대상 (12/24 정오~12/31 정오, *유료회차 구매 한정)"
     },
-    "titleKey": "발화"
+    "titleKey": "히어로즈플랜비"
   },
   {
     "source": "lezhin",
     "region": "KR",
-    "id": "half_of_me",
-    "url": "https://www.lezhin.com/ko/comic/half_of_me",
-    "title": "하프 오브 미",
-    "seriesTitle": "하프 오브 미",
+    "id": "curata_housekeep",
+    "url": "https://www.lezhin.com/ko/comic/curata_housekeep",
+    "title": "까칠한 쿠라타 씨와 하우스키퍼",
+    "seriesTitle": "까칠한 쿠라타 씨와 하우스키퍼",
     "authors": [
-      "samK",
-      "주한"
+      "세타 코케",
+      "페어리"
     ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/5367505697964032/images/tall.webp?updated=1782956801917&width=440",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011797238409349/images/tall.webp?updated=1797575075148&width=440",
     "category": "bl",
     "rating": "all",
-    "rank": 61,
-    "rankList": "realtime:all",
-    "releasedAt": "2022-07-27T15:00:00.000Z",
-    "updatedAt": "2026-01-07T15:00:00.000Z",
-    "price": {
-      "currency": "COIN",
-      "current": 4,
-      "regular": 4,
-      "discountRate": 0,
-      "unit": "episode"
-    },
-    "promo": {
-      "freeEpisodes": 2,
-      "completed": true,
-      "text": null
-    },
-    "titleKey": "하프오브미"
-  },
-  {
-    "source": "lezhin",
-    "region": "KR",
-    "id": "heart_of_andaka",
-    "url": "https://www.lezhin.com/ko/comic/heart_of_andaka",
-    "title": "안다카의 심장",
-    "seriesTitle": "안다카의 심장",
-    "authors": [
-      "희명"
-    ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011794897661281/images/tall.webp?updated=1797298614300&width=440",
-    "category": "fantasy",
-    "rating": "all",
-    "rank": 63,
-    "rankList": "realtime:all",
-    "releasedAt": "2026-12-14T15:00:00.000Z",
-    "updatedAt": "2026-12-21T15:00:00.000Z",
-    "price": {
-      "currency": "COIN",
-      "current": 1,
-      "regular": 1,
-      "discountRate": 0,
-      "unit": "episode"
-    },
-    "promo": {
-      "freeEpisodes": 1,
-      "completed": false,
-      "text": "이벤트! 3화 이상 구매 시 최대 9코인 지급 (12/21 정오~12/28 정오)"
-    },
-    "titleKey": "안다카의심장"
-  },
-  {
-    "source": "lezhin",
-    "region": "KR",
-    "id": "tame_childhood_15",
-    "url": "https://www.lezhin.com/ko/comic/tame_childhood_15",
-    "title": "소꿉친구 길들이기  [개정판]",
-    "seriesTitle": "소꿉친구 길들이기  [개정판]",
-    "authors": [
-      "마루 더 레드",
-      "룍",
-      "곽두팔"
-    ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011796193968117/images/tall.webp?updated=1797401205880&width=440",
-    "category": "romance",
-    "rating": "all",
-    "rank": 64,
-    "rankList": "realtime:all",
-    "releasedAt": "2026-12-17T15:00:00.000Z",
-    "updatedAt": "2026-12-17T15:00:00.000Z",
-    "price": {
-      "currency": "COIN",
-      "current": 2,
-      "regular": 2,
-      "discountRate": 0,
-      "unit": "episode"
-    },
-    "promo": {
-      "freeEpisodes": 2,
-      "completed": true,
-      "text": "[3 → 2코인] 파격할인 이벤트! (12/25 금요일 정오까지)"
-    },
-    "titleKey": "소꿉친구길들이기"
-  },
-  {
-    "source": "lezhin",
-    "region": "KR",
-    "id": "heavy_rain",
-    "url": "https://www.lezhin.com/ko/comic/heavy_rain",
-    "title": "호우주의보",
-    "seriesTitle": "호우주의보",
-    "authors": [
-      "203"
-    ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011792660685735/images/tall.webp?updated=1794307456458&width=440",
-    "category": "bl",
-    "rating": "all",
-    "rank": 70,
-    "rankList": "realtime:all",
-    "releasedAt": "2026-11-10T15:00:00.000Z",
-    "updatedAt": "2026-11-10T15:00:00.000Z",
-    "price": {
-      "currency": "COIN",
-      "current": 3,
-      "regular": 3,
-      "discountRate": 0,
-      "unit": "episode"
-    },
-    "promo": {
-      "freeEpisodes": 3,
-      "completed": true,
-      "text": null
-    },
-    "titleKey": "호우주의보"
-  },
-  {
-    "source": "lezhin",
-    "region": "KR",
-    "id": "momcam_bj",
-    "url": "https://www.lezhin.com/ko/comic/momcam_bj",
-    "title": "몸캠 BJ의 이중생활 [연재]",
-    "seriesTitle": "몸캠 BJ의 이중생활 [연재]",
-    "authors": [
-      "Lasso",
-      "스튜디오계동"
-    ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011776929129080/images/tall.webp?updated=1778237268630&width=440",
-    "category": "bl",
-    "rating": "all",
-    "rank": 71,
-    "rankList": "realtime:all",
-    "releasedAt": "2026-05-08T15:00:00.000Z",
+    "rank": 7,
+    "rankList": "realtime:new",
+    "releasedAt": "2026-12-20T15:00:00.000Z",
     "updatedAt": "2026-12-20T15:00:00.000Z",
     "price": {
       "currency": "COIN",
@@ -1293,259 +1899,34 @@
       "unit": "episode"
     },
     "promo": {
-      "freeEpisodes": 3,
-      "completed": false,
-      "text": null
-    },
-    "titleKey": "몸캠bj의이중생활"
-  },
-  {
-    "source": "lezhin",
-    "region": "KR",
-    "id": "instead_husband_15",
-    "url": "https://www.lezhin.com/ko/comic/instead_husband_15",
-    "title": "남편 대신 먹었습니다 [개정판][연재]",
-    "seriesTitle": "남편 대신 먹었습니다 [개정판][연재]",
-    "authors": [
-      "서닐",
-      "유채"
-    ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011790667171033/images/tall.webp?updated=1791264455110&width=440",
-    "category": "romance",
-    "rating": "all",
-    "rank": 72,
-    "rankList": "realtime:all",
-    "releasedAt": "2026-10-07T15:00:00.000Z",
-    "updatedAt": "2026-12-24T15:00:00.000Z",
-    "price": {
-      "currency": "COIN",
-      "current": 3,
-      "regular": 3,
-      "discountRate": 0,
-      "unit": "episode"
-    },
-    "promo": {
-      "freeEpisodes": 3,
-      "completed": false,
-      "text": null
-    },
-    "titleKey": "남편대신먹었습니다"
-  },
-  {
-    "source": "lezhin",
-    "region": "KR",
-    "id": "emperor_obsession",
-    "url": "https://www.lezhin.com/ko/comic/emperor_obsession",
-    "title": "날 버린 황제의 집착은 거절합니다",
-    "seriesTitle": "날 버린 황제의 집착은 거절합니다",
-    "authors": [
-      "다지",
-      "연못",
-      "푸뿌"
-    ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011793165833805/images/tall.webp?updated=1794321203714&width=440",
-    "category": "romance",
-    "rating": "all",
-    "rank": 73,
-    "rankList": "realtime:all",
-    "releasedAt": "2026-11-18T15:00:00.000Z",
-    "updatedAt": "2026-11-18T15:00:00.000Z",
-    "price": {
-      "currency": "COIN",
-      "current": 3,
-      "regular": 3,
-      "discountRate": 0,
-      "unit": "episode"
-    },
-    "promo": {
-      "freeEpisodes": 3,
-      "completed": true,
-      "text": null
-    },
-    "titleKey": "날버린황제의집착은거절합니다"
-  },
-  {
-    "source": "lezhin",
-    "region": "KR",
-    "id": "nawa_dasi_hanbeo",
-    "url": "https://www.lezhin.com/ko/comic/nawa_dasi_hanbeo",
-    "title": "나와 다시 한번, 첫사랑.",
-    "seriesTitle": "나와 다시 한번, 첫사랑.",
-    "authors": [
-      "하세가키 나루미",
-      "루나코믹스"
-    ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011795745776954/images/tall.webp?updated=1796195276458&width=440",
-    "category": "romance",
-    "rating": "all",
-    "rank": 74,
-    "rankList": "realtime:all",
-    "releasedAt": "2026-12-03T15:00:00.000Z",
-    "updatedAt": "2026-12-03T15:00:00.000Z",
-    "price": {
-      "currency": "COIN",
-      "current": 5,
-      "regular": 5,
-      "discountRate": 0,
-      "unit": "episode"
-    },
-    "promo": {
       "freeEpisodes": 1,
-      "completed": false,
-      "text": null
-    },
-    "titleKey": "나와다시한번첫사랑"
-  },
-  {
-    "source": "lezhin",
-    "region": "KR",
-    "id": "no_use_begging",
-    "url": "https://www.lezhin.com/ko/comic/no_use_begging",
-    "title": "매달려도 소용없어",
-    "seriesTitle": "매달려도 소용없어",
-    "authors": [
-      "마루코믹스",
-      "캔디소다"
-    ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011794897651172/images/tall.webp?updated=1795052848725&width=440",
-    "category": "fantasy",
-    "rating": "all",
-    "rank": 75,
-    "rankList": "realtime:all",
-    "releasedAt": "2026-11-23T15:00:00.000Z",
-    "updatedAt": "2026-11-23T15:00:00.000Z",
-    "price": {
-      "currency": "COIN",
-      "current": 3,
-      "regular": 3,
-      "discountRate": 0,
-      "unit": "episode"
-    },
-    "promo": {
-      "freeEpisodes": 3,
       "completed": true,
-      "text": null
+      "text": "[3 → 2코인] 파격할인 이벤트! (12/28 월요일 정오까지)"
     },
-    "titleKey": "매달려도소용없어"
+    "titleKey": "까칠한쿠라타씨와하우스키퍼"
   },
   {
     "source": "lezhin",
     "region": "KR",
-    "id": "did_i_give_birth",
-    "url": "https://www.lezhin.com/ko/comic/did_i_give_birth",
-    "title": "설마 내가 낳은 건 아니겠지? [연재]",
-    "seriesTitle": "설마 내가 낳은 건 아니겠지? [연재]",
+    "id": "stolen_fiance",
+    "url": "https://www.lezhin.com/ko/comic/stolen_fiance",
+    "title": "동생한테 약혼자를 빼앗긴 내가, 기억을 잃은 그를 되찾기까지",
+    "seriesTitle": "동생한테 약혼자를 빼앗긴 내가, 기억을 잃은 그를 되찾기까지",
     "authors": [
-      "큐비씨앤엠",
-      "이시바셰"
+      "무이",
+      "치아키 소우"
     ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011787714355120/images/tall.webp?updated=1788251560100&width=440",
-    "category": "bl",
-    "rating": "all",
-    "rank": 78,
-    "rankList": "realtime:all",
-    "releasedAt": "2026-09-05T15:00:00.000Z",
-    "updatedAt": "2026-12-19T15:00:00.000Z",
-    "price": {
-      "currency": "COIN",
-      "current": 3,
-      "regular": 3,
-      "discountRate": 0,
-      "unit": "episode"
-    },
-    "promo": {
-      "freeEpisodes": 5,
-      "completed": false,
-      "text": null
-    },
-    "titleKey": "설마내가낳은건아니겠지"
-  },
-  {
-    "source": "lezhin",
-    "region": "KR",
-    "id": "equal_terms_15",
-    "url": "https://www.lezhin.com/ko/comic/equal_terms_15",
-    "title": "모든 조건이 동일할 때 [개정판][연재]",
-    "seriesTitle": "모든 조건이 동일할 때 [개정판][연재]",
-    "authors": [
-      "카이피라",
-      "김수진"
-    ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011796360984226/images/tall.webp?updated=1796910836912&width=440",
-    "category": "bl",
-    "rating": "all",
-    "rank": 81,
-    "rankList": "realtime:all",
-    "releasedAt": "2026-12-10T15:00:00.000Z",
-    "updatedAt": "2026-12-24T15:00:00.000Z",
-    "price": {
-      "currency": "COIN",
-      "current": 3,
-      "regular": 3,
-      "discountRate": 0,
-      "unit": "episode"
-    },
-    "promo": {
-      "freeEpisodes": 3,
-      "completed": false,
-      "text": null
-    },
-    "titleKey": "모든조건이동일할때"
-  },
-  {
-    "source": "lezhin",
-    "region": "KR",
-    "id": "island_romance_15",
-    "url": "https://www.lezhin.com/ko/comic/island_romance_15",
-    "title": "무인도 로망스 [개정판]",
-    "seriesTitle": "무인도 로망스 [개정판]",
-    "authors": [
-      "4E",
-      "제갈덕순"
-    ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011787108220068/images/tall.webp?updated=1789100542600&width=440",
-    "category": "bl",
-    "rating": "all",
-    "rank": 83,
-    "rankList": "realtime:all",
-    "releasedAt": "2026-09-13T15:00:00.000Z",
-    "updatedAt": "2026-09-13T15:00:00.000Z",
-    "price": {
-      "currency": "COIN",
-      "current": 3,
-      "regular": 3,
-      "discountRate": 0,
-      "unit": "episode"
-    },
-    "promo": {
-      "freeEpisodes": 3,
-      "completed": true,
-      "text": null
-    },
-    "titleKey": "무인도로망스"
-  },
-  {
-    "source": "lezhin",
-    "region": "KR",
-    "id": "daeri_manjok_15",
-    "url": "https://www.lezhin.com/ko/comic/daeri_manjok_15",
-    "title": "대리 만족 [개정판]",
-    "seriesTitle": "대리 만족 [개정판]",
-    "authors": [
-      "레드피치스튜디오",
-      "오대리"
-    ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011793261084489/images/tall.webp?updated=1795052163508&width=440",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011795744693488/images/tall.webp?updated=1797585151935&width=440",
     "category": "romance",
     "rating": "all",
-    "rank": 87,
-    "rankList": "realtime:all",
-    "releasedAt": "2026-11-21T15:00:00.000Z",
-    "updatedAt": "2026-11-21T15:00:00.000Z",
+    "rank": 8,
+    "rankList": "realtime:new",
+    "releasedAt": "2026-12-21T15:00:00.000Z",
+    "updatedAt": "2026-12-21T15:00:00.000Z",
     "price": {
       "currency": "COIN",
-      "current": 4,
-      "regular": 4,
+      "current": 6,
+      "regular": 6,
       "discountRate": 0,
       "unit": "episode"
     },
@@ -1554,125 +1935,25 @@
       "completed": true,
       "text": null
     },
-    "titleKey": "대리만족"
+    "titleKey": "동생한테약혼자를빼앗긴내가기억을잃은그를되찾기까지"
   },
   {
     "source": "lezhin",
     "region": "KR",
-    "id": "bite_dragon_tail",
-    "url": "https://www.lezhin.com/ko/comic/bite_dragon_tail",
-    "title": "용의 꼬리를 문 생쥐",
-    "seriesTitle": "용의 꼬리를 문 생쥐",
+    "id": "wijangyeochin",
+    "url": "https://www.lezhin.com/ko/comic/wijangyeochin",
+    "title": "위장여친",
+    "seriesTitle": "위장여친",
     "authors": [
-      "SAKI",
-      "Yoshikichi",
-      "Masumi",
-      "303행성"
+      "튼튼"
     ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011768294119376/images/tall.webp?updated=1789364650940&width=440",
-    "category": "romance",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011794816397565/images/tall.webp?updated=1796366836296&width=440",
+    "category": "gl",
     "rating": "all",
-    "rank": 88,
-    "rankList": "realtime:all",
-    "releasedAt": "2026-01-23T15:00:00.000Z",
-    "updatedAt": "2026-09-07T15:00:00.000Z",
-    "price": {
-      "currency": "COIN",
-      "current": 4,
-      "regular": 4,
-      "discountRate": 0,
-      "unit": "episode"
-    },
-    "promo": {
-      "freeEpisodes": 3,
-      "completed": true,
-      "text": null
-    },
-    "titleKey": "용의꼬리를문생쥐"
-  },
-  {
-    "source": "lezhin",
-    "region": "KR",
-    "id": "hurdle_15",
-    "url": "https://www.lezhin.com/ko/comic/hurdle_15",
-    "title": "허들 [개정판][연재]",
-    "seriesTitle": "허들 [개정판][연재]",
-    "authors": [
-      "두연",
-      "좌청룡",
-      "임은성"
-    ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011792050456907/images/tall.webp?updated=1792404421140&width=440",
-    "category": "romance",
-    "rating": "all",
-    "rank": 89,
-    "rankList": "realtime:all",
-    "releasedAt": "2026-10-23T15:00:00.000Z",
-    "updatedAt": "2026-12-22T15:00:00.000Z",
-    "price": {
-      "currency": "COIN",
-      "current": 3,
-      "regular": 3,
-      "discountRate": 0,
-      "unit": "episode"
-    },
-    "promo": {
-      "freeEpisodes": 1,
-      "completed": false,
-      "text": null
-    },
-    "titleKey": "허들"
-  },
-  {
-    "source": "lezhin",
-    "region": "KR",
-    "id": "shadow_domain_15",
-    "url": "https://www.lezhin.com/ko/comic/shadow_domain_15",
-    "title": "그림자의 영역 [개정판]",
-    "seriesTitle": "그림자의 영역 [개정판]",
-    "authors": [
-      "리런"
-    ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011787812342431/images/tall.webp?updated=1790936951667&width=440",
-    "category": "bl",
-    "rating": "all",
-    "rank": 92,
-    "rankList": "realtime:all",
-    "releasedAt": "2026-10-02T15:00:00.000Z",
-    "updatedAt": "2026-10-02T15:00:00.000Z",
-    "price": {
-      "currency": "COIN",
-      "current": 3,
-      "regular": 3,
-      "discountRate": 0,
-      "unit": "episode"
-    },
-    "promo": {
-      "freeEpisodes": 3,
-      "completed": true,
-      "text": null
-    },
-    "titleKey": "그림자의영역"
-  },
-  {
-    "source": "lezhin",
-    "region": "KR",
-    "id": "lady_and_dog_15",
-    "url": "https://www.lezhin.com/ko/comic/lady_and_dog_15",
-    "title": "개와 아가씨 [개정판]",
-    "seriesTitle": "개와 아가씨 [개정판]",
-    "authors": [
-      "대봉",
-      "곰배",
-      "산자고"
-    ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011794904092068/images/tall.webp?updated=1796960996432&width=440",
-    "category": "romance",
-    "rating": "all",
-    "rank": 98,
-    "rankList": "realtime:all",
-    "releasedAt": "2026-12-14T15:00:00.000Z",
-    "updatedAt": "2026-12-14T15:00:00.000Z",
+    "rank": 9,
+    "rankList": "realtime:new",
+    "releasedAt": "2026-12-05T15:00:00.000Z",
+    "updatedAt": "2026-12-05T15:00:00.000Z",
     "price": {
       "currency": "COIN",
       "current": 2,
@@ -1681,43 +1962,105 @@
       "unit": "episode"
     },
     "promo": {
-      "freeEpisodes": 2,
+      "freeEpisodes": 3,
       "completed": true,
-      "text": "[3 → 2코인] 파격할인 이벤트! (12/29 화요일 정오까지)"
+      "text": null
     },
-    "titleKey": "개와아가씨"
+    "titleKey": "위장여친"
   },
   {
     "source": "lezhin",
     "region": "KR",
-    "id": "my_mistake",
-    "url": "https://www.lezhin.com/ko/comic/my_mistake",
-    "title": "고마워, 나의 착오",
-    "seriesTitle": "고마워, 나의 착오",
+    "id": "i_am_secretary",
+    "url": "https://www.lezhin.com/ko/comic/i_am_secretary",
+    "title": "나는 비서다",
+    "seriesTitle": "나는 비서다",
     "authors": [
-      "치노 하루토",
-      "허니코믹스"
+      "바트",
+      "가하 웹툰"
     ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011796368022372/images/tall.webp?updated=1797925289403&width=440",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011794299632758/images/tall.webp?updated=1796363947142&width=440",
+    "category": "bl",
+    "rating": "all",
+    "rank": 10,
+    "rankList": "realtime:new",
+    "releasedAt": "2026-12-09T15:00:00.000Z",
+    "updatedAt": "2026-12-09T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 1,
+      "regular": 1,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 5,
+      "completed": true,
+      "text": "이벤트! 4화 무료 (12/28 월요일 정오까지)"
+    },
+    "titleKey": "나는비서다"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "peony_song",
+    "url": "https://www.lezhin.com/ko/comic/peony_song",
+    "title": "작약만가 : 불환곡",
+    "seriesTitle": "작약만가 : 불환곡",
+    "authors": [
+      "인토르노"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011796637485785/images/tall.webp?updated=1797925730959&width=440",
     "category": "romance",
     "rating": "all",
-    "rank": 8,
+    "rank": 11,
     "rankList": "realtime:new",
     "releasedAt": "2026-12-23T15:00:00.000Z",
     "updatedAt": "2026-12-23T15:00:00.000Z",
     "price": {
       "currency": "COIN",
-      "current": 3,
-      "regular": 3,
+      "current": 2,
+      "regular": 2,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 7,
+      "completed": true,
+      "text": "[3 → 2코인] 파격할인 이벤트! (12/31 목요일 정오까지)"
+    },
+    "titleKey": "작약만가불환곡"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "yurikabe",
+    "url": "https://www.lezhin.com/ko/comic/yurikabe",
+    "title": "유리카베",
+    "seriesTitle": "유리카베",
+    "authors": [
+      "세타세타"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011796886745677/images/tall.webp?updated=1797303318947&width=440",
+    "category": "gl",
+    "rating": "all",
+    "rank": 12,
+    "rankList": "realtime:new",
+    "releasedAt": "2026-12-15T15:00:00.000Z",
+    "updatedAt": "2026-12-15T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 2,
+      "regular": 2,
       "discountRate": 0,
       "unit": "episode"
     },
     "promo": {
       "freeEpisodes": 1,
       "completed": false,
-      "text": "[5 → 3코인] 파격할인 이벤트! (12/31 목요일 정오까지)"
+      "text": null
     },
-    "titleKey": "고마워나의착오"
+    "titleKey": "유리카베"
   },
   {
     "source": "lezhin",
@@ -1734,7 +2077,7 @@
     "cover": "https://ccdn.lezhin.com/v2/comics/7011795488777107/images/tall.webp?updated=1795744355446&width=440",
     "category": "romance",
     "rating": "all",
-    "rank": 9,
+    "rank": 13,
     "rankList": "realtime:new",
     "releasedAt": "2026-11-30T15:00:00.000Z",
     "updatedAt": "2026-11-30T15:00:00.000Z",
@@ -1755,86 +2098,22 @@
   {
     "source": "lezhin",
     "region": "KR",
-    "id": "revenge_princess",
-    "url": "https://www.lezhin.com/ko/comic/revenge_princess",
-    "title": "복수 공주 로라 ~언니를 제물로 바친 이 나라는 이제 필요 없어~",
-    "seriesTitle": "복수 공주 로라 ~언니를 제물로 바친 이 나라는 이제 필요 없어~",
+    "id": "lady_and_dog_15",
+    "url": "https://www.lezhin.com/ko/comic/lady_and_dog_15",
+    "title": "개와 아가씨 [개정판]",
+    "seriesTitle": "개와 아가씨 [개정판]",
     "authors": [
-      "노자와 아미노",
-      "후유츠키 코키",
-      "AK COMICS"
+      "대봉",
+      "곰배",
+      "산자고"
     ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011796611980358/images/tall.webp?updated=1797575383561&width=440",
-    "category": "fantasy",
-    "rating": "all",
-    "rank": 10,
-    "rankList": "realtime:new",
-    "releasedAt": "2026-12-20T15:00:00.000Z",
-    "updatedAt": "2026-12-20T15:00:00.000Z",
-    "price": {
-      "currency": "COIN",
-      "current": 6,
-      "regular": 6,
-      "discountRate": 0,
-      "unit": "episode"
-    },
-    "promo": {
-      "freeEpisodes": 1,
-      "completed": false,
-      "text": null
-    },
-    "titleKey": "복수공주로라언니를제물로바친이나라는이제필요없어"
-  },
-  {
-    "source": "lezhin",
-    "region": "KR",
-    "id": "save_the_realm",
-    "url": "https://www.lezhin.com/ko/comic/save_the_realm",
-    "title": "악녀 알리시아가 나라를 구하는 방법",
-    "seriesTitle": "악녀 알리시아가 나라를 구하는 방법",
-    "authors": [
-      "토키마",
-      "피토츠키",
-      "노엘 타이"
-    ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011796789414936/images/tall.webp?updated=1797829133426&width=440",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011794904092068/images/tall.webp?updated=1796960996432&width=440",
     "category": "romance",
     "rating": "all",
-    "rank": 11,
+    "rank": 14,
     "rankList": "realtime:new",
-    "releasedAt": "2026-12-21T15:00:00.000Z",
-    "updatedAt": "2026-12-21T15:00:00.000Z",
-    "price": {
-      "currency": "COIN",
-      "current": 1,
-      "regular": 1,
-      "discountRate": 0,
-      "unit": "episode"
-    },
-    "promo": {
-      "freeEpisodes": 3,
-      "completed": true,
-      "text": "[3 → 1코인] 파격할인 이벤트! (12/31 목요일 정오까지)"
-    },
-    "titleKey": "악녀알리시아가나라를구하는방법"
-  },
-  {
-    "source": "lezhin",
-    "region": "KR",
-    "id": "ghost_tales",
-    "url": "https://www.lezhin.com/ko/comic/ghost_tales",
-    "title": "설공찬전",
-    "seriesTitle": "설공찬전",
-    "authors": [
-      "YSE"
-    ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011796567657471/images/tall.webp?updated=1797575217988&width=440",
-    "category": "bl",
-    "rating": "all",
-    "rank": 12,
-    "rankList": "realtime:new",
-    "releasedAt": "2026-12-20T15:00:00.000Z",
-    "updatedAt": "2026-12-20T15:00:00.000Z",
+    "releasedAt": "2026-12-14T15:00:00.000Z",
+    "updatedAt": "2026-12-14T15:00:00.000Z",
     "price": {
       "currency": "COIN",
       "current": 2,
@@ -1843,29 +2122,96 @@
       "unit": "episode"
     },
     "promo": {
-      "freeEpisodes": 7,
+      "freeEpisodes": 2,
       "completed": true,
-      "text": "[3 → 2코인] 파격할인 이벤트! (12/28 월요일 정오까지)"
+      "text": "[3 → 2코인] 파격할인 이벤트! (12/29 화요일 정오까지)"
     },
-    "titleKey": "설공찬전"
+    "titleKey": "개와아가씨"
   },
   {
     "source": "lezhin",
     "region": "KR",
-    "id": "squall_wonder",
-    "url": "https://www.lezhin.com/ko/comic/squall_wonder",
-    "title": "스콜 원더랜드",
-    "seriesTitle": "스콜 원더랜드",
+    "id": "exiled_villaines",
+    "url": "https://www.lezhin.com/ko/comic/exiled_villaines",
+    "title": "필요 없는 악역 영애, 우리 나라가 받아 갈게요. ~우수한 영애분을 추방하는 어리석은 짓은 나라를 망친답니다?~",
+    "seriesTitle": "필요 없는 악역 영애, 우리 나라가 받아 갈게요. ~우수한 영애분을 추방하는 어리석은 짓은 나라를 망친답니다?~",
     "authors": [
-      "이나리 유코"
+      "다소쿠 센타로",
+      "료우가",
+      "AK 코믹스"
     ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011796982684336/images/tall.webp?updated=1797574988560&width=440",
-    "category": "bl",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011796865568723/images/tall.webp?updated=1797926988159&width=440",
+    "category": "fantasy",
     "rating": "all",
-    "rank": 13,
+    "rank": 15,
     "rankList": "realtime:new",
-    "releasedAt": "2026-12-20T15:00:00.000Z",
-    "updatedAt": "2026-12-20T15:00:00.000Z",
+    "releasedAt": "2026-12-23T15:00:00.000Z",
+    "updatedAt": "2026-12-23T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 7,
+      "regular": 7,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 1,
+      "completed": false,
+      "text": null
+    },
+    "titleKey": "필요없는악역영애우리나라가받아갈게요우수한영애분을추방하는어리석은짓은나라를망친답니다"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "tame_childhood_15",
+    "url": "https://www.lezhin.com/ko/comic/tame_childhood_15",
+    "title": "소꿉친구 길들이기  [개정판]",
+    "seriesTitle": "소꿉친구 길들이기  [개정판]",
+    "authors": [
+      "마루 더 레드",
+      "룍",
+      "곽두팔"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011796193968117/images/tall.webp?updated=1797401205880&width=440",
+    "category": "romance",
+    "rating": "all",
+    "rank": 16,
+    "rankList": "realtime:new",
+    "releasedAt": "2026-12-17T15:00:00.000Z",
+    "updatedAt": "2026-12-17T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 3,
+      "regular": 3,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 2,
+      "completed": true,
+      "text": null
+    },
+    "titleKey": "소꿉친구길들이기"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "my_mistake",
+    "url": "https://www.lezhin.com/ko/comic/my_mistake",
+    "title": "고마워, 나의 착오",
+    "seriesTitle": "고마워, 나의 착오",
+    "authors": [
+      "치노 하루토",
+      "허니코믹스"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011796368022372/images/tall.webp?updated=1797925289403&width=440",
+    "category": "romance",
+    "rating": "all",
+    "rank": 17,
+    "rankList": "realtime:new",
+    "releasedAt": "2026-12-23T15:00:00.000Z",
+    "updatedAt": "2026-12-23T15:00:00.000Z",
     "price": {
       "currency": "COIN",
       "current": 3,
@@ -1876,9 +2222,140 @@
     "promo": {
       "freeEpisodes": 1,
       "completed": false,
-      "text": "[6 → 3코인] 파격할인 이벤트! (12/28 월요일 정오까지)"
+      "text": "[5 → 3코인] 파격할인 이벤트! (12/31 목요일 정오까지)"
     },
-    "titleKey": "스콜원더랜드"
+    "titleKey": "고마워나의착오"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "lily_in_100_days",
+    "url": "https://www.lezhin.com/ko/comic/lily_in_100_days",
+    "title": "100일 후에 피는 백합",
+    "seriesTitle": "100일 후에 피는 백합",
+    "authors": [
+      "무로마키",
+      "코믹 레인"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011796203225145/images/tall.webp?updated=1796365934978&width=440",
+    "category": "gl",
+    "rating": "all",
+    "rank": 18,
+    "rankList": "realtime:new",
+    "releasedAt": "2026-12-09T15:00:00.000Z",
+    "updatedAt": "2026-12-09T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 7,
+      "regular": 7,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 1,
+      "completed": true,
+      "text": null
+    },
+    "titleKey": "100일후에피는백합"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "bad_guy_friend_15",
+    "url": "https://www.lezhin.com/ko/comic/bad_guy_friend_15",
+    "title": "부적절한 남사친 [개정판][연재]",
+    "seriesTitle": "부적절한 남사친 [개정판][연재]",
+    "authors": [
+      "망고문어",
+      "iMa",
+      "메타툰",
+      "탐해린"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011794294841516/images/tall.webp?updated=1797399359630&width=440",
+    "category": "romance",
+    "rating": "all",
+    "rank": 19,
+    "rankList": "realtime:new",
+    "releasedAt": "2026-12-16T15:00:00.000Z",
+    "updatedAt": "2026-12-23T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 3,
+      "regular": 3,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 1,
+      "completed": false,
+      "text": null
+    },
+    "titleKey": "부적절한남사친"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "weak_cheat_life",
+    "url": "https://www.lezhin.com/ko/comic/weak_cheat_life",
+    "title": "여자 캐릭터로 이세계 전이해서 치트 같아도 허접 캐릭터여서 조용히 평화로운 서민을 목표로 합니다!",
+    "seriesTitle": "여자 캐릭터로 이세계 전이해서 치트 같아도 허접 캐릭터여서 조용히 평화로운 서민을 목표로 합니다!",
+    "authors": [
+      "카니다 노비",
+      "TA☆KA",
+      "AK 코믹스"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011796620696004/images/tall.webp?updated=1797575573206&width=440",
+    "category": "fantasy",
+    "rating": "all",
+    "rank": 20,
+    "rankList": "realtime:new",
+    "releasedAt": "2026-12-20T15:00:00.000Z",
+    "updatedAt": "2026-12-20T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 7,
+      "regular": 7,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 1,
+      "completed": false,
+      "text": null
+    },
+    "titleKey": "여자캐릭터로이세계전이해서치트같아도허접캐릭터여서조용히평화로운서민을목표로합니다"
+  },
+  {
+    "source": "lezhin",
+    "region": "KR",
+    "id": "stage_villain",
+    "url": "https://www.lezhin.com/ko/comic/stage_villain",
+    "title": "무대 담당과 악역 군",
+    "seriesTitle": "무대 담당과 악역 군",
+    "authors": [
+      "야마시나 티나",
+      "루나코믹스"
+    ],
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011797321574970/images/tall.webp?updated=1797925379402&width=440",
+    "category": "romance",
+    "rating": "all",
+    "rank": 21,
+    "rankList": "realtime:new",
+    "releasedAt": "2026-12-23T15:00:00.000Z",
+    "updatedAt": "2026-12-23T15:00:00.000Z",
+    "price": {
+      "currency": "COIN",
+      "current": 5,
+      "regular": 5,
+      "discountRate": 0,
+      "unit": "episode"
+    },
+    "promo": {
+      "freeEpisodes": 1,
+      "completed": true,
+      "text": null
+    },
+    "titleKey": "무대담당과악역군"
   },
   {
     "source": "lezhin",
@@ -1894,7 +2371,7 @@
     "cover": "https://ccdn.lezhin.com/v2/comics/7011796621759270/images/tall.webp?updated=1797828937877&width=440",
     "category": "fantasy",
     "rating": "all",
-    "rank": 14,
+    "rank": 22,
     "rankList": "realtime:new",
     "releasedAt": "2026-12-21T15:00:00.000Z",
     "updatedAt": "2026-12-21T15:00:00.000Z",
@@ -1928,7 +2405,7 @@
     "cover": "https://ccdn.lezhin.com/v2/comics/7011797919764327/images/tall.webp?updated=1797927564276&width=440",
     "category": "fantasy",
     "rating": "all",
-    "rank": 15,
+    "rank": 23,
     "rankList": "realtime:new",
     "releasedAt": "2026-12-24T15:00:00.000Z",
     "updatedAt": "2026-12-24T15:00:00.000Z",
@@ -1949,298 +2426,34 @@
   {
     "source": "lezhin",
     "region": "KR",
-    "id": "cheat_debugger_b",
-    "url": "https://www.lezhin.com/ko/comic/cheat_debugger_b",
-    "title": "꽝 스킬【치트 디버거】 무쌍담 ~원클릭 세계 개변~ [단행본]",
-    "seriesTitle": "꽝 스킬【치트 디버거】 무쌍담 ~원클릭 세계 개변~ [단행본]",
+    "id": "neighbor_grandpa_b",
+    "url": "https://www.lezhin.com/ko/comic/neighbor_grandpa_b",
+    "title": "이웃집 할아버지 [단행본]",
+    "seriesTitle": "이웃집 할아버지 [단행본]",
     "authors": [
-      "칸나",
-      "fame",
-      "아토하",
+      "코이케 노쿠토",
       "마나부"
     ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011797920062623/images/tall.webp?updated=1797927656370&width=440",
-    "category": "fantasy",
-    "rating": "all",
-    "rank": 16,
-    "rankList": "realtime:new",
-    "releasedAt": "2026-12-24T15:00:00.000Z",
-    "updatedAt": "2026-12-24T15:00:00.000Z",
-    "price": {
-      "currency": "COIN",
-      "current": 25,
-      "regular": 25,
-      "discountRate": 0,
-      "unit": "episode"
-    },
-    "promo": {
-      "freeEpisodes": 1,
-      "completed": false,
-      "text": null
-    },
-    "titleKey": "꽝스킬무쌍담원클릭세계개변"
-  },
-  {
-    "source": "lezhin",
-    "region": "KR",
-    "id": "vampire_favored_b",
-    "url": "https://www.lezhin.com/ko/comic/vampire_favored_b",
-    "title": "당신의 애첩이라도 상관없어 ~ 기사 영애는 흡혈 공작에게 총애받는다 ~ [단행본]",
-    "seriesTitle": "당신의 애첩이라도 상관없어 ~ 기사 영애는 흡혈 공작에게 총애받는다 ~ [단행본]",
-    "authors": [
-      "사쿠라 마로",
-      "시즈카",
-      "타츠타 타루토",
-      "마나부"
-    ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011797920907398/images/tall.webp?updated=1797927910249&width=440",
-    "category": "fantasy",
-    "rating": "all",
-    "rank": 17,
-    "rankList": "realtime:new",
-    "releasedAt": "2026-12-24T15:00:00.000Z",
-    "updatedAt": "2026-12-24T15:00:00.000Z",
-    "price": {
-      "currency": "COIN",
-      "current": 25,
-      "regular": 25,
-      "discountRate": 0,
-      "unit": "episode"
-    },
-    "promo": {
-      "freeEpisodes": 1,
-      "completed": false,
-      "text": null
-    },
-    "titleKey": "당신의애첩이라도상관없어기사영애는흡혈공작에게총애받는다"
-  },
-  {
-    "source": "lezhin",
-    "region": "KR",
-    "id": "buddy_guide_15",
-    "url": "https://www.lezhin.com/ko/comic/buddy_guide_15",
-    "title": "남사친 탐구생활 [개정판][연재]",
-    "seriesTitle": "남사친 탐구생활 [개정판][연재]",
-    "authors": [
-      "콘티메이커",
-      "정우",
-      "메타툰",
-      "육사공"
-    ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011794292804471/images/tall.webp?updated=1795744396814&width=440",
-    "category": "romance",
-    "rating": "all",
-    "rank": 18,
-    "rankList": "realtime:new",
-    "releasedAt": "2026-11-30T15:00:00.000Z",
-    "updatedAt": "2026-12-24T15:00:00.000Z",
-    "price": {
-      "currency": "COIN",
-      "current": 3,
-      "regular": 3,
-      "discountRate": 0,
-      "unit": "episode"
-    },
-    "promo": {
-      "freeEpisodes": 1,
-      "completed": false,
-      "text": null
-    },
-    "titleKey": "남사친탐구생활"
-  },
-  {
-    "source": "lezhin",
-    "region": "KR",
-    "id": "curata_housekeep",
-    "url": "https://www.lezhin.com/ko/comic/curata_housekeep",
-    "title": "까칠한 쿠라타 씨와 하우스키퍼",
-    "seriesTitle": "까칠한 쿠라타 씨와 하우스키퍼",
-    "authors": [
-      "세타 코케",
-      "페어리"
-    ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011797238409349/images/tall.webp?updated=1797575075148&width=440",
-    "category": "bl",
-    "rating": "all",
-    "rank": 19,
-    "rankList": "realtime:new",
-    "releasedAt": "2026-12-20T15:00:00.000Z",
-    "updatedAt": "2026-12-20T15:00:00.000Z",
-    "price": {
-      "currency": "COIN",
-      "current": 2,
-      "regular": 2,
-      "discountRate": 0,
-      "unit": "episode"
-    },
-    "promo": {
-      "freeEpisodes": 1,
-      "completed": true,
-      "text": "[3 → 2코인] 파격할인 이벤트! (12/28 월요일 정오까지)"
-    },
-    "titleKey": "까칠한쿠라타씨와하우스키퍼"
-  },
-  {
-    "source": "lezhin",
-    "region": "KR",
-    "id": "i_am_secretary",
-    "url": "https://www.lezhin.com/ko/comic/i_am_secretary",
-    "title": "나는 비서다",
-    "seriesTitle": "나는 비서다",
-    "authors": [
-      "바트",
-      "가하 웹툰"
-    ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011794299632758/images/tall.webp?updated=1796363947142&width=440",
-    "category": "bl",
-    "rating": "all",
-    "rank": 20,
-    "rankList": "realtime:new",
-    "releasedAt": "2026-12-09T15:00:00.000Z",
-    "updatedAt": "2026-12-09T15:00:00.000Z",
-    "price": {
-      "currency": "COIN",
-      "current": 1,
-      "regular": 1,
-      "discountRate": 0,
-      "unit": "episode"
-    },
-    "promo": {
-      "freeEpisodes": 5,
-      "completed": true,
-      "text": "이벤트! 4화 무료 (12/28 월요일 정오까지)"
-    },
-    "titleKey": "나는비서다"
-  },
-  {
-    "source": "lezhin",
-    "region": "KR",
-    "id": "amelias_romance",
-    "url": "https://www.lezhin.com/ko/comic/amelias_romance",
-    "title": "아멜리아의 호기심 많은 로맨스",
-    "seriesTitle": "아멜리아의 호기심 많은 로맨스",
-    "authors": [
-      "코하쿠 요루",
-      "루나코믹스"
-    ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011795744846940/images/tall.webp?updated=1796194742488&width=440",
-    "category": "romance",
-    "rating": "all",
-    "rank": 21,
-    "rankList": "realtime:new",
-    "releasedAt": "2026-12-03T15:00:00.000Z",
-    "updatedAt": "2026-12-03T15:00:00.000Z",
-    "price": {
-      "currency": "COIN",
-      "current": 6,
-      "regular": 6,
-      "discountRate": 0,
-      "unit": "episode"
-    },
-    "promo": {
-      "freeEpisodes": 1,
-      "completed": false,
-      "text": null
-    },
-    "titleKey": "아멜리아의호기심많은로맨스"
-  },
-  {
-    "source": "lezhin",
-    "region": "KR",
-    "id": "magaimono",
-    "url": "https://www.lezhin.com/ko/comic/magaimono",
-    "title": "마가이모노",
-    "seriesTitle": "마가이모노",
-    "authors": [
-      "쿠로카와 유미",
-      "S코믹스"
-    ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011796881893793/images/tall.webp?updated=1797402032463&width=440",
-    "category": "drama",
-    "rating": "all",
-    "rank": 22,
-    "rankList": "realtime:new",
-    "releasedAt": "2026-12-17T15:00:00.000Z",
-    "updatedAt": "2026-12-17T15:00:00.000Z",
-    "price": {
-      "currency": "COIN",
-      "current": 6,
-      "regular": 6,
-      "discountRate": 0,
-      "unit": "episode"
-    },
-    "promo": {
-      "freeEpisodes": 1,
-      "completed": false,
-      "text": null
-    },
-    "titleKey": "마가이모노"
-  },
-  {
-    "source": "lezhin",
-    "region": "KR",
-    "id": "sokkubchinguga_e_15",
-    "url": "https://www.lezhin.com/ko/comic/sokkubchinguga_e_15",
-    "title": "소꿉친구가 음란해서 [개정판][연재]",
-    "seriesTitle": "소꿉친구가 음란해서 [개정판][연재]",
-    "authors": [
-      "모과챠",
-      "메타툰",
-      "목최권",
-      "문정민"
-    ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011794294561442/images/tall.webp?updated=1797235453668&width=440",
-    "category": "romance",
-    "rating": "all",
-    "rank": 23,
-    "rankList": "realtime:new",
-    "releasedAt": "2026-12-14T15:00:00.000Z",
-    "updatedAt": "2026-12-18T15:00:00.000Z",
-    "price": {
-      "currency": "COIN",
-      "current": 3,
-      "regular": 3,
-      "discountRate": 0,
-      "unit": "episode"
-    },
-    "promo": {
-      "freeEpisodes": 1,
-      "completed": false,
-      "text": null
-    },
-    "titleKey": "소꿉친구가음란해서"
-  },
-  {
-    "source": "lezhin",
-    "region": "KR",
-    "id": "lonely_bouquet",
-    "url": "https://www.lezhin.com/ko/comic/lonely_bouquet",
-    "title": "론리 걸에게 꽃다발을 -카시카제 단편집-",
-    "seriesTitle": "론리 걸에게 꽃다발을 -카시카제 단편집-",
-    "authors": [
-      "카시카제",
-      "S코믹스"
-    ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011796882696051/images/tall.webp?updated=1797402137296&width=440",
-    "category": "gl",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011795493269235/images/tall.webp?updated=1795512812919&width=440",
+    "category": "mystery",
     "rating": "all",
     "rank": 24,
     "rankList": "realtime:new",
-    "releasedAt": "2026-12-17T15:00:00.000Z",
-    "updatedAt": "2026-12-17T15:00:00.000Z",
+    "releasedAt": "2026-11-26T15:00:00.000Z",
+    "updatedAt": "2026-11-26T15:00:00.000Z",
     "price": {
       "currency": "COIN",
-      "current": 5,
-      "regular": 5,
+      "current": 25,
+      "regular": 25,
       "discountRate": 0,
       "unit": "episode"
     },
     "promo": {
       "freeEpisodes": 1,
-      "completed": true,
+      "completed": false,
       "text": null
     },
-    "titleKey": "론리걸에게꽃다발을카시카제단편집"
+    "titleKey": "이웃집할아버지"
   },
   {
     "source": "lezhin",
@@ -2279,66 +2492,35 @@
   {
     "source": "lezhin",
     "region": "KR",
-    "id": "wijangyeochin",
-    "url": "https://www.lezhin.com/ko/comic/wijangyeochin",
-    "title": "위장여친",
-    "seriesTitle": "위장여친",
+    "id": "buddy_guide_15",
+    "url": "https://www.lezhin.com/ko/comic/buddy_guide_15",
+    "title": "남사친 탐구생활 [개정판][연재]",
+    "seriesTitle": "남사친 탐구생활 [개정판][연재]",
     "authors": [
-      "튼튼"
+      "콘티메이커",
+      "정우",
+      "메타툰",
+      "육사공"
     ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011794816397565/images/tall.webp?updated=1796366836296&width=440",
-    "category": "gl",
+    "cover": "https://ccdn.lezhin.com/v2/comics/7011794292804471/images/tall.webp?updated=1795744396814&width=440",
+    "category": "romance",
     "rating": "all",
     "rank": 26,
     "rankList": "realtime:new",
-    "releasedAt": "2026-12-05T15:00:00.000Z",
-    "updatedAt": "2026-12-05T15:00:00.000Z",
+    "releasedAt": "2026-11-30T15:00:00.000Z",
+    "updatedAt": "2026-12-24T15:00:00.000Z",
     "price": {
       "currency": "COIN",
-      "current": 2,
-      "regular": 2,
+      "current": 3,
+      "regular": 3,
       "discountRate": 0,
       "unit": "episode"
     },
     "promo": {
-      "freeEpisodes": 3,
-      "completed": true,
+      "freeEpisodes": 1,
+      "completed": false,
       "text": null
     },
-    "titleKey": "위장여친"
-  },
-  {
-    "source": "lezhin",
-    "region": "KR",
-    "id": "royeol_marriage",
-    "url": "https://www.lezhin.com/ko/comic/royeol_marriage",
-    "title": "로열 메리지",
-    "seriesTitle": "로열 메리지",
-    "authors": [
-      "희야",
-      "강렬",
-      "포르토피노",
-      "가하 웹툰"
-    ],
-    "cover": "https://ccdn.lezhin.com/v2/comics/7011794376270537/images/tall.webp?updated=1796215626678&width=440",
-    "category": "romance",
-    "rating": "all",
-    "rank": 27,
-    "rankList": "realtime:new",
-    "releasedAt": "2026-12-07T15:00:00.000Z",
-    "updatedAt": "2026-12-07T15:00:00.000Z",
-    "price": {
-      "currency": "COIN",
-      "current": 4,
-      "regular": 4,
-      "discountRate": 0,
-      "unit": "episode"
-    },
-    "promo": {
-      "freeEpisodes": 3,
-      "completed": true,
-      "text": null
-    },
-    "titleKey": "로열메리지"
+    "titleKey": "남사친탐구생활"
   }
 ]
