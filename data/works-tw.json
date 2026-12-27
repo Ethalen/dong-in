@@ -45,9 +45,9 @@
         "updatedAt": "2026-10-15T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 87,
+          "current": 112,
           "regular": 112,
-          "discountRate": 22,
+          "discountRate": 0,
           "unit": "volume",
           "rental": 14,
           "isbn": "9786260303785",
@@ -104,9 +104,9 @@
         "updatedAt": "2026-09-25T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 82,
+          "current": 83,
           "regular": 105,
-          "discountRate": 22,
+          "discountRate": 21,
           "unit": "volume",
           "rental": 13,
           "isbn": "9786264682589",
@@ -144,9 +144,9 @@
         "updatedAt": "2026-11-05T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 100,
+          "current": 120,
           "regular": 120,
-          "discountRate": 17,
+          "discountRate": 0,
           "unit": "volume",
           "rental": 15,
           "isbn": null,
@@ -190,13 +190,13 @@
       "renta_tw"
     ],
     "multiStore": true,
-    "bestRank": 10,
+    "bestRank": 8,
     "offers": [
       {
         "source": "renta_tw",
         "url": "https://tw.myrenta.com/item/452211",
         "title": "愚者之夜",
-        "rank": 10,
+        "rank": 8,
         "rankList": "month",
         "releasedAt": "2024-10-18T00:00:00.000Z",
         "updatedAt": "2026-12-11T00:00:00.000Z",
@@ -220,71 +220,13 @@
         "updatedAt": "2026-10-20T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 76,
+          "current": 98,
           "regular": 98,
-          "discountRate": 22,
+          "discountRate": 0,
           "unit": "volume",
           "rental": 12,
           "isbn": "9786264555494",
           "volume": 12
-        },
-        "promo": null
-      }
-    ]
-  },
-  {
-    "key": "onepiece航海王",
-    "region": "TW",
-    "title": "ONE PIECE～航海王～",
-    "cover": "https://cover.myrenta.com/279621.jpg",
-    "authors": [
-      "尾田栄一郎"
-    ],
-    "category": "少年漫畫",
-    "releasedAt": "2019-11-07T00:00:00.000Z",
-    "updatedAt": "2026-11-05T00:00:00.000Z",
-    "sources": [
-      "bookwalker_tw",
-      "renta_tw"
-    ],
-    "multiStore": true,
-    "bestRank": 12,
-    "offers": [
-      {
-        "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/129161",
-        "title": "ONE PIECE～航海王～",
-        "rank": 12,
-        "rankList": "week",
-        "releasedAt": "2019-11-07T00:00:00.000Z",
-        "updatedAt": "2026-11-05T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 80,
-          "regular": 80,
-          "discountRate": 0,
-          "unit": "volume",
-          "volume": 114
-        },
-        "promo": null
-      },
-      {
-        "source": "bookwalker_tw",
-        "url": "https://www.bookwalker.com.tw/product/312782",
-        "title": "ONE PIECE～航海王～ (114)",
-        "rank": 107,
-        "rankList": "rank",
-        "releasedAt": "2026-11-05T00:00:00.000Z",
-        "updatedAt": "2026-11-05T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 66,
-          "regular": 80,
-          "discountRate": 18,
-          "unit": "volume",
-          "rental": 10,
-          "isbn": null,
-          "volume": 114
         },
         "promo": null
       }
@@ -318,9 +260,9 @@
         "updatedAt": "2026-10-13T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 90,
+          "current": 91,
           "regular": 115,
-          "discountRate": 22,
+          "discountRate": 21,
           "unit": "volume",
           "rental": 14,
           "isbn": "9786264683586",
@@ -343,6 +285,64 @@
           "discountRate": 21,
           "unit": "volume",
           "volume": 14
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
+    "key": "onepiece航海王",
+    "region": "TW",
+    "title": "ONE PIECE～航海王～",
+    "cover": "https://cover.myrenta.com/279621.jpg",
+    "authors": [
+      "尾田栄一郎"
+    ],
+    "category": "少年漫畫",
+    "releasedAt": "2019-11-07T00:00:00.000Z",
+    "updatedAt": "2026-11-05T00:00:00.000Z",
+    "sources": [
+      "bookwalker_tw",
+      "renta_tw"
+    ],
+    "multiStore": true,
+    "bestRank": 15,
+    "offers": [
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/129161",
+        "title": "ONE PIECE～航海王～",
+        "rank": 15,
+        "rankList": "week",
+        "releasedAt": "2019-11-07T00:00:00.000Z",
+        "updatedAt": "2026-11-05T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 80,
+          "regular": 80,
+          "discountRate": 0,
+          "unit": "volume",
+          "volume": 114
+        },
+        "promo": null
+      },
+      {
+        "source": "bookwalker_tw",
+        "url": "https://www.bookwalker.com.tw/product/312782",
+        "title": "ONE PIECE～航海王～ (114)",
+        "rank": 107,
+        "rankList": "rank",
+        "releasedAt": "2026-11-05T00:00:00.000Z",
+        "updatedAt": "2026-11-05T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 80,
+          "regular": 80,
+          "discountRate": 0,
+          "unit": "volume",
+          "rental": 10,
+          "isbn": null,
+          "volume": 114
         },
         "promo": null
       }
@@ -376,9 +376,9 @@
         "updatedAt": "2026-11-27T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 90,
+          "current": 115,
           "regular": 115,
-          "discountRate": 22,
+          "discountRate": 0,
           "unit": "volume",
           "rental": 14,
           "isbn": "9786264685900",
@@ -434,9 +434,9 @@
         "updatedAt": "2026-11-05T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 87,
+          "current": 105,
           "regular": 105,
-          "discountRate": 17,
+          "discountRate": 0,
           "unit": "volume",
           "rental": 13,
           "isbn": null,
@@ -492,9 +492,9 @@
         "updatedAt": "2026-11-27T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 90,
+          "current": 115,
           "regular": 115,
-          "discountRate": 22,
+          "discountRate": 0,
           "unit": "volume",
           "rental": 14,
           "isbn": "9786264685917",
@@ -551,9 +551,9 @@
         "updatedAt": "2026-11-19T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 66,
+          "current": 80,
           "regular": 80,
-          "discountRate": 18,
+          "discountRate": 0,
           "unit": "volume",
           "rental": 10,
           "isbn": null,
@@ -611,9 +611,9 @@
         "updatedAt": "2026-10-01T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 76,
+          "current": 98,
           "regular": 98,
-          "discountRate": 22,
+          "discountRate": 0,
           "unit": "volume",
           "rental": 12,
           "isbn": "9786260302245",
@@ -669,9 +669,9 @@
         "updatedAt": "2026-11-05T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 66,
+          "current": 80,
           "regular": 80,
-          "discountRate": 18,
+          "discountRate": 0,
           "unit": "volume",
           "rental": 10,
           "isbn": null,
@@ -727,9 +727,9 @@
         "updatedAt": "2026-11-05T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 66,
+          "current": 80,
           "regular": 80,
-          "discountRate": 18,
+          "discountRate": 0,
           "unit": "volume",
           "rental": 10,
           "isbn": null,
@@ -785,9 +785,9 @@
         "updatedAt": "2026-11-19T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 100,
+          "current": 120,
           "regular": 120,
-          "discountRate": 17,
+          "discountRate": 0,
           "unit": "volume",
           "rental": 15,
           "isbn": null,
@@ -843,9 +843,9 @@
         "updatedAt": "2026-10-15T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 133,
+          "current": 160,
           "regular": 160,
-          "discountRate": 17,
+          "discountRate": 0,
           "unit": "volume",
           "rental": 20,
           "isbn": null,
@@ -901,9 +901,9 @@
         "updatedAt": "2026-11-18T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 62,
+          "current": 79,
           "regular": 79,
-          "discountRate": 22,
+          "discountRate": 0,
           "unit": "volume",
           "rental": 10,
           "isbn": "9786260305215",
@@ -960,9 +960,9 @@
         "updatedAt": "2026-12-03T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 66,
+          "current": 80,
           "regular": 80,
-          "discountRate": 18,
+          "discountRate": 0,
           "unit": "volume",
           "rental": 10,
           "isbn": null,
@@ -1018,9 +1018,9 @@
         "updatedAt": "2026-10-01T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 87,
+          "current": 105,
           "regular": 105,
-          "discountRate": 17,
+          "discountRate": 0,
           "unit": "volume",
           "rental": 13,
           "isbn": null,
@@ -1076,9 +1076,9 @@
         "updatedAt": "2026-10-20T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 30,
+          "current": 39,
           "regular": 39,
-          "discountRate": 23,
+          "discountRate": 0,
           "unit": "volume",
           "rental": 5,
           "isbn": null,
@@ -1134,9 +1134,9 @@
         "updatedAt": "2026-11-05T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 66,
+          "current": 80,
           "regular": 80,
-          "discountRate": 18,
+          "discountRate": 0,
           "unit": "volume",
           "rental": 10,
           "isbn": null,
@@ -1194,9 +1194,9 @@
         "updatedAt": "2026-11-18T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 76,
+          "current": 98,
           "regular": 98,
-          "discountRate": 22,
+          "discountRate": 0,
           "unit": "volume",
           "rental": 12,
           "isbn": "9786260306014",
@@ -1252,9 +1252,9 @@
         "updatedAt": "2026-09-22T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 76,
+          "current": 98,
           "regular": 98,
-          "discountRate": 22,
+          "discountRate": 0,
           "unit": "volume",
           "rental": 12,
           "isbn": "9786264497725",
@@ -1431,6 +1431,43 @@
     ]
   },
   {
+    "key": "我在意的對象並不是男人",
+    "region": "TW",
+    "title": "我在意的對象並不是男人",
+    "cover": "https://cover.myrenta.com/733491.jpg",
+    "authors": [
+      "新井すみこ"
+    ],
+    "category": "百合漫畫",
+    "releasedAt": "2024-02-25T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z",
+    "sources": [
+      "renta_tw"
+    ],
+    "multiStore": false,
+    "bestRank": 7,
+    "offers": [
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/277691",
+        "title": "我在意的對象並不是男人",
+        "rank": 7,
+        "rankList": "month",
+        "releasedAt": "2024-02-25T00:00:00.000Z",
+        "updatedAt": "2026-12-11T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 179,
+          "regular": 210,
+          "discountRate": 15,
+          "unit": "volume",
+          "volume": 4
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
     "key": "我獨自升級",
     "region": "TW",
     "title": "我獨自升級  漫畫版",
@@ -1445,13 +1482,13 @@
       "renta_tw"
     ],
     "multiStore": false,
-    "bestRank": 7,
+    "bestRank": 9,
     "offers": [
       {
         "source": "renta_tw",
         "url": "https://tw.myrenta.com/item/256591",
         "title": "我獨自升級  漫畫版",
-        "rank": 7,
+        "rank": 9,
         "rankList": "month",
         "releasedAt": "2023-11-20T00:00:00.000Z",
         "updatedAt": "2026-12-21T00:00:00.000Z",
@@ -1482,13 +1519,13 @@
       "renta_tw"
     ],
     "multiStore": false,
-    "bestRank": 8,
+    "bestRank": 10,
     "offers": [
       {
         "source": "renta_tw",
         "url": "https://tw.myrenta.com/item/256561",
         "title": "反派角色只有死亡結局 漫畫版",
-        "rank": 8,
+        "rank": 10,
         "rankList": "month",
         "releasedAt": "2023-11-08T00:00:00.000Z",
         "updatedAt": "2026-10-20T00:00:00.000Z",
@@ -1499,80 +1536,6 @@
           "discountRate": 0,
           "unit": "volume",
           "volume": 8
-        },
-        "promo": null
-      }
-    ]
-  },
-  {
-    "key": "我在意的對象並不是男人",
-    "region": "TW",
-    "title": "我在意的對象並不是男人",
-    "cover": "https://cover.myrenta.com/733491.jpg",
-    "authors": [
-      "新井すみこ"
-    ],
-    "category": "百合漫畫",
-    "releasedAt": "2024-02-25T00:00:00.000Z",
-    "updatedAt": "2026-12-11T00:00:00.000Z",
-    "sources": [
-      "renta_tw"
-    ],
-    "multiStore": false,
-    "bestRank": 9,
-    "offers": [
-      {
-        "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/277691",
-        "title": "我在意的對象並不是男人",
-        "rank": 9,
-        "rankList": "month",
-        "releasedAt": "2024-02-25T00:00:00.000Z",
-        "updatedAt": "2026-12-11T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 179,
-          "regular": 210,
-          "discountRate": 15,
-          "unit": "volume",
-          "volume": 4
-        },
-        "promo": null
-      }
-    ]
-  },
-  {
-    "key": "在侍寢成為禁忌的這個世界",
-    "region": "TW",
-    "title": "在侍寢成為禁忌的這個世界",
-    "cover": "https://cover.myrenta.com/866171.jpg",
-    "authors": [
-      "Kuryuu"
-    ],
-    "category": "少女漫畫",
-    "releasedAt": "2024-07-10T00:00:00.000Z",
-    "updatedAt": "2026-12-22T00:00:00.000Z",
-    "sources": [
-      "renta_tw"
-    ],
-    "multiStore": false,
-    "bestRank": 9,
-    "offers": [
-      {
-        "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/373451",
-        "title": "在侍寢成為禁忌的這個世界",
-        "rank": 9,
-        "rankList": "week",
-        "releasedAt": "2024-07-10T00:00:00.000Z",
-        "updatedAt": "2026-12-22T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 45,
-          "regular": 45,
-          "discountRate": 0,
-          "unit": "episode",
-          "volume": 31
         },
         "promo": null
       }
@@ -1684,43 +1647,6 @@
           "discountRate": 0,
           "unit": "episode",
           "volume": 124
-        },
-        "promo": null
-      }
-    ]
-  },
-  {
-    "key": "我們開始戀愛的理由",
-    "region": "TW",
-    "title": "我們開始戀愛的理由",
-    "cover": "https://cover.myrenta.com/1495531.jpg",
-    "authors": [
-      "ma2"
-    ],
-    "category": "少女漫畫",
-    "releasedAt": "2025-12-25T00:00:00.000Z",
-    "updatedAt": "2026-01-15T00:00:00.000Z",
-    "sources": [
-      "renta_tw"
-    ],
-    "multiStore": false,
-    "bestRank": 13,
-    "offers": [
-      {
-        "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/753601",
-        "title": "我們開始戀愛的理由",
-        "rank": 13,
-        "rankList": "week",
-        "releasedAt": "2025-12-25T00:00:00.000Z",
-        "updatedAt": "2026-01-15T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 39,
-          "regular": 39,
-          "discountRate": 0,
-          "unit": "episode",
-          "volume": 4
         },
         "promo": null
       }
@@ -1914,6 +1840,43 @@
     ]
   },
   {
+    "key": "在侍寢成為禁忌的這個世界",
+    "region": "TW",
+    "title": "在侍寢成為禁忌的這個世界",
+    "cover": "https://cover.myrenta.com/866171.jpg",
+    "authors": [
+      "Kuryuu"
+    ],
+    "category": "少女漫畫",
+    "releasedAt": "2024-07-10T00:00:00.000Z",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "sources": [
+      "renta_tw"
+    ],
+    "multiStore": false,
+    "bestRank": 18,
+    "offers": [
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/373451",
+        "title": "在侍寢成為禁忌的這個世界",
+        "rank": 18,
+        "rankList": "week",
+        "releasedAt": "2024-07-10T00:00:00.000Z",
+        "updatedAt": "2026-12-22T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 45,
+          "regular": 45,
+          "discountRate": 0,
+          "unit": "episode",
+          "volume": 31
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
     "key": "被低體溫男子纏上了",
     "region": "TW",
     "title": "被低體溫男子纏上了。",
@@ -1951,17 +1914,17 @@
     ]
   },
   {
-    "key": "甜蜜婚霸道總裁愛上我之專屬獨寵心動",
+    "key": "黒妖的新娘直到人人厭惡的我獲得冷酷上尉的寵愛",
     "region": "TW",
-    "title": "甜蜜婚～霸道總裁愛上我之專屬獨寵心動～",
-    "cover": "https://cover.myrenta.com/395272.jpg",
+    "title": "黒妖的新娘～直到人人厭惡的我獲得冷酷上尉的寵愛～",
+    "cover": "https://cover.myrenta.com/1254241.jpg",
     "authors": [
-      "也田ゆき",
-      "明生茉依"
+      "音中さわき",
+      "宮之みやこ"
     ],
     "category": "少女漫畫",
-    "releasedAt": "2025-08-04T00:00:00.000Z",
-    "updatedAt": "2026-12-25T00:00:00.000Z",
+    "releasedAt": "2025-05-25T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z",
     "sources": [
       "renta_tw"
     ],
@@ -1970,56 +1933,19 @@
     "offers": [
       {
         "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/54852",
-        "title": "甜蜜婚～霸道總裁愛上我之專屬獨寵心動～",
+        "url": "https://tw.myrenta.com/item/625621",
+        "title": "黒妖的新娘～直到人人厭惡的我獲得冷酷上尉的寵愛～",
         "rank": 19,
         "rankList": "week",
-        "releasedAt": "2025-08-04T00:00:00.000Z",
-        "updatedAt": "2026-12-25T00:00:00.000Z",
+        "releasedAt": "2025-05-25T00:00:00.000Z",
+        "updatedAt": "2026-12-28T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 40,
-          "regular": 40,
+          "current": 45,
+          "regular": 45,
           "discountRate": 0,
           "unit": "episode",
-          "volume": 12
-        },
-        "promo": null
-      }
-    ]
-  },
-  {
-    "key": "不被期望的命定伴侶",
-    "region": "TW",
-    "title": "不被期望的命定伴侶（單話）",
-    "cover": "https://cover.myrenta.com/1678571.jpg",
-    "authors": [
-      "燦々サンゴ"
-    ],
-    "category": "少女漫畫",
-    "releasedAt": "2026-05-25T00:00:00.000Z",
-    "updatedAt": "2026-12-17T00:00:00.000Z",
-    "sources": [
-      "renta_tw"
-    ],
-    "multiStore": false,
-    "bestRank": 20,
-    "offers": [
-      {
-        "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/872871",
-        "title": "不被期望的命定伴侶（單話）",
-        "rank": 20,
-        "rankList": "week",
-        "releasedAt": "2026-05-25T00:00:00.000Z",
-        "updatedAt": "2026-12-17T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 40,
-          "regular": 40,
-          "discountRate": 0,
-          "unit": "episode",
-          "volume": 7
+          "volume": 18
         },
         "promo": null
       }
@@ -2102,6 +2028,44 @@
     ]
   },
   {
+    "key": "甜蜜婚霸道總裁愛上我之專屬獨寵心動",
+    "region": "TW",
+    "title": "甜蜜婚～霸道總裁愛上我之專屬獨寵心動～",
+    "cover": "https://cover.myrenta.com/395272.jpg",
+    "authors": [
+      "也田ゆき",
+      "明生茉依"
+    ],
+    "category": "少女漫畫",
+    "releasedAt": "2025-08-04T00:00:00.000Z",
+    "updatedAt": "2026-12-25T00:00:00.000Z",
+    "sources": [
+      "renta_tw"
+    ],
+    "multiStore": false,
+    "bestRank": 22,
+    "offers": [
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/54852",
+        "title": "甜蜜婚～霸道總裁愛上我之專屬獨寵心動～",
+        "rank": 22,
+        "rankList": "week",
+        "releasedAt": "2025-08-04T00:00:00.000Z",
+        "updatedAt": "2026-12-25T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 40,
+          "regular": 40,
+          "discountRate": 0,
+          "unit": "episode",
+          "volume": 12
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
     "key": "胖子與愛情以及過錯",
     "region": "TW",
     "title": "胖子與愛情以及過錯！",
@@ -2139,16 +2103,17 @@
     ]
   },
   {
-    "key": "名偵探柯南",
+    "key": "被賣掉的紅棕髮新娘成了龍騎士大人的最愛",
     "region": "TW",
-    "title": "名偵探柯南",
-    "cover": "https://cover.myrenta.com/140911.jpg",
+    "title": "被賣掉的紅棕髮新娘成了龍騎士大人的最愛",
+    "cover": "https://cover.myrenta.com/1406641.jpg",
     "authors": [
-      "青山剛昌"
+      "茂吉",
+      "伊織ライ"
     ],
-    "category": "少年漫畫",
-    "releasedAt": "2018-07-23T00:00:00.000Z",
-    "updatedAt": "2026-12-14T00:00:00.000Z",
+    "category": "少女漫畫",
+    "releasedAt": "2025-09-25T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z",
     "sources": [
       "renta_tw"
     ],
@@ -2157,35 +2122,35 @@
     "offers": [
       {
         "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/94101",
-        "title": "名偵探柯南",
+        "url": "https://tw.myrenta.com/item/695481",
+        "title": "被賣掉的紅棕髮新娘成了龍騎士大人的最愛",
         "rank": 23,
         "rankList": "week",
-        "releasedAt": "2018-07-23T00:00:00.000Z",
-        "updatedAt": "2026-12-14T00:00:00.000Z",
+        "releasedAt": "2025-09-25T00:00:00.000Z",
+        "updatedAt": "2026-12-28T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 79,
-          "regular": 79,
+          "current": 45,
+          "regular": 45,
           "discountRate": 0,
-          "unit": "volume",
-          "volume": 108
+          "unit": "episode",
+          "volume": 11
         },
         "promo": null
       }
     ]
   },
   {
-    "key": "windbreaker防風少年",
+    "key": "我們開始戀愛的理由",
     "region": "TW",
-    "title": "WIND BREAKER—防風少年—",
-    "cover": "https://cover.myrenta.com/530121.jpg",
+    "title": "我們開始戀愛的理由",
+    "cover": "https://cover.myrenta.com/1495531.jpg",
     "authors": [
-      "にいさとる"
+      "ma2"
     ],
-    "category": "青年漫畫",
-    "releasedAt": "2022-08-08T00:00:00.000Z",
-    "updatedAt": "2026-12-08T00:00:00.000Z",
+    "category": "少女漫畫",
+    "releasedAt": "2025-12-25T00:00:00.000Z",
+    "updatedAt": "2026-01-15T00:00:00.000Z",
     "sources": [
       "renta_tw"
     ],
@@ -2194,19 +2159,56 @@
     "offers": [
       {
         "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/207191",
-        "title": "WIND BREAKER—防風少年—",
+        "url": "https://tw.myrenta.com/item/753601",
+        "title": "我們開始戀愛的理由",
         "rank": 24,
         "rankList": "month",
-        "releasedAt": "2022-08-08T00:00:00.000Z",
-        "updatedAt": "2026-12-08T00:00:00.000Z",
+        "releasedAt": "2025-12-25T00:00:00.000Z",
+        "updatedAt": "2026-01-15T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 98,
-          "regular": 98,
+          "current": 39,
+          "regular": 39,
+          "discountRate": 0,
+          "unit": "episode",
+          "volume": 4
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
+    "key": "我們是特殊清潔師",
+    "region": "TW",
+    "title": "我們是特殊清潔師",
+    "cover": "https://cover.myrenta.com/1226691.jpg",
+    "authors": [
+      "沖田×華"
+    ],
+    "category": "其他漫畫",
+    "releasedAt": "2025-05-05T00:00:00.000Z",
+    "updatedAt": "2026-09-01T00:00:00.000Z",
+    "sources": [
+      "renta_tw"
+    ],
+    "multiStore": false,
+    "bestRank": 24,
+    "offers": [
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/613281",
+        "title": "我們是特殊清潔師",
+        "rank": 24,
+        "rankList": "week",
+        "releasedAt": "2025-05-05T00:00:00.000Z",
+        "updatedAt": "2026-09-01T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 210,
+          "regular": 210,
           "discountRate": 0,
           "unit": "volume",
-          "volume": 24
+          "volume": 5
         },
         "promo": null
       }
@@ -2240,9 +2242,9 @@
         "updatedAt": "2026-11-20T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 82,
+          "current": 105,
           "regular": 105,
-          "discountRate": 22,
+          "discountRate": 0,
           "unit": "volume",
           "rental": 13,
           "isbn": "9786264685467",
@@ -2279,9 +2281,9 @@
         "updatedAt": "2026-10-20T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 30,
+          "current": 39,
           "regular": 39,
-          "discountRate": 23,
+          "discountRate": 0,
           "unit": "volume",
           "rental": 5,
           "isbn": null,
@@ -2318,9 +2320,9 @@
         "updatedAt": "2026-11-04T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 117,
+          "current": 150,
           "regular": 150,
-          "discountRate": 22,
+          "discountRate": 0,
           "unit": "volume",
           "rental": 38,
           "isbn": "9786267836682",
