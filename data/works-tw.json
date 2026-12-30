@@ -1,5 +1,122 @@
 [
   {
+    "key": "鬼怪與飛鳥的日常",
+    "region": "TW",
+    "title": "鬼怪與飛鳥的日常",
+    "cover": "https://taiwan-image.bookwalker.com.tw/product/314259/314259_1.jpg",
+    "authors": [
+      "シズマ"
+    ],
+    "category": "漫畫",
+    "releasedAt": "2026-11-27T00:00:00.000Z",
+    "updatedAt": "2026-12-10T00:00:00.000Z",
+    "sources": [
+      "bookwalker_tw",
+      "renta_tw"
+    ],
+    "multiStore": true,
+    "bestRank": 1,
+    "offers": [
+      {
+        "source": "bookwalker_tw",
+        "url": "https://www.bookwalker.com.tw/product/314259",
+        "title": "鬼怪與飛鳥的日常",
+        "rank": 1,
+        "rankList": "rank",
+        "releasedAt": "2026-11-27T00:00:00.000Z",
+        "updatedAt": "2026-11-27T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 115,
+          "regular": 115,
+          "discountRate": 0,
+          "unit": "volume",
+          "rental": 14,
+          "isbn": "9786264685917",
+          "volume": 1
+        },
+        "promo": null
+      },
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/1004781",
+        "title": "鬼怪與飛鳥的日常",
+        "rank": null,
+        "rankList": "lookup",
+        "releasedAt": "2026-12-10T00:00:00.000Z",
+        "updatedAt": "2026-12-10T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 115,
+          "regular": 115,
+          "discountRate": 0,
+          "unit": "volume",
+          "volume": 1
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
+    "key": "黃泉使者",
+    "region": "TW",
+    "title": "黃泉使者",
+    "cover": "https://taiwan-image.bookwalker.com.tw/product/315249/315249_1.jpg",
+    "authors": [
+      "荒川弘",
+      "荒川 弘"
+    ],
+    "category": "漫畫",
+    "releasedAt": "2026-07-16T00:00:00.000Z",
+    "updatedAt": "2026-12-05T00:00:00.000Z",
+    "sources": [
+      "bookwalker_tw",
+      "renta_tw"
+    ],
+    "multiStore": true,
+    "bestRank": 2,
+    "offers": [
+      {
+        "source": "bookwalker_tw",
+        "url": "https://www.bookwalker.com.tw/product/315249",
+        "title": "黃泉使者 (12)",
+        "rank": 2,
+        "rankList": "rank",
+        "releasedAt": "2026-12-03T00:00:00.000Z",
+        "updatedAt": "2026-12-03T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 80,
+          "regular": 80,
+          "discountRate": 0,
+          "unit": "volume",
+          "rental": 10,
+          "isbn": null,
+          "volume": 12
+        },
+        "promo": null
+      },
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/921381",
+        "title": "黃泉使者",
+        "rank": null,
+        "rankList": "lookup",
+        "releasedAt": "2026-07-16T00:00:00.000Z",
+        "updatedAt": "2026-12-05T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 80,
+          "regular": 80,
+          "discountRate": 0,
+          "unit": "volume",
+          "volume": 12
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
     "key": "螢火蟲的出嫁",
     "region": "TW",
     "title": "螢火蟲的出嫁",
@@ -39,7 +156,7 @@
         "source": "bookwalker_tw",
         "url": "https://www.bookwalker.com.tw/product/311293",
         "title": "螢火蟲的出嫁(10)",
-        "rank": 39,
+        "rank": 115,
         "rankList": "rank",
         "releasedAt": "2026-10-15T00:00:00.000Z",
         "updatedAt": "2026-10-15T00:00:00.000Z",
@@ -51,7 +168,7 @@
           "unit": "volume",
           "rental": 14,
           "isbn": "9786260303785",
-          "volume": 10
+          "volume": 11
         },
         "promo": null
       }
@@ -98,7 +215,7 @@
         "source": "bookwalker_tw",
         "url": "https://www.bookwalker.com.tw/product/308246",
         "title": "你好，身為魔女的我，被心上人委託製作迷情藥 (5)",
-        "rank": 66,
+        "rank": 91,
         "rankList": "rank",
         "releasedAt": "2026-09-25T00:00:00.000Z",
         "updatedAt": "2026-09-25T00:00:00.000Z",
@@ -111,238 +228,6 @@
           "rental": 13,
           "isbn": "9786264682589",
           "volume": 5
-        },
-        "promo": null
-      }
-    ]
-  },
-  {
-    "key": "去家庭餐廳吧",
-    "region": "TW",
-    "title": "去家庭餐廳吧。",
-    "cover": "https://taiwan-image.bookwalker.com.tw/product/312779/312779_1.jpg",
-    "authors": [
-      "和山やま"
-    ],
-    "category": "漫畫",
-    "releasedAt": "2024-12-19T00:00:00.000Z",
-    "updatedAt": "2026-11-05T00:00:00.000Z",
-    "sources": [
-      "bookwalker_tw",
-      "renta_tw"
-    ],
-    "multiStore": true,
-    "bestRank": 6,
-    "offers": [
-      {
-        "source": "bookwalker_tw",
-        "url": "https://www.bookwalker.com.tw/product/312779",
-        "title": "去家庭餐廳吧。下 (2)",
-        "rank": 6,
-        "rankList": "rank",
-        "releasedAt": "2026-11-05T00:00:00.000Z",
-        "updatedAt": "2026-11-05T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 120,
-          "regular": 120,
-          "discountRate": 0,
-          "unit": "volume",
-          "rental": 15,
-          "isbn": null,
-          "volume": 2
-        },
-        "promo": null
-      },
-      {
-        "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/501741",
-        "title": "去家庭餐廳吧。",
-        "rank": null,
-        "rankList": "lookup",
-        "releasedAt": "2024-12-19T00:00:00.000Z",
-        "updatedAt": "2026-11-05T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 120,
-          "regular": 120,
-          "discountRate": 0,
-          "unit": "volume",
-          "volume": 2
-        },
-        "promo": null
-      }
-    ]
-  },
-  {
-    "key": "愚者之夜",
-    "region": "TW",
-    "title": "愚者之夜",
-    "cover": "https://cover.myrenta.com/978771.jpg",
-    "authors": [
-      "安田佳澄"
-    ],
-    "category": "青年漫畫",
-    "releasedAt": "2024-10-18T00:00:00.000Z",
-    "updatedAt": "2026-12-11T00:00:00.000Z",
-    "sources": [
-      "bookwalker_tw",
-      "renta_tw"
-    ],
-    "multiStore": true,
-    "bestRank": 8,
-    "offers": [
-      {
-        "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/452211",
-        "title": "愚者之夜",
-        "rank": 8,
-        "rankList": "month",
-        "releasedAt": "2024-10-18T00:00:00.000Z",
-        "updatedAt": "2026-12-11T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 98,
-          "regular": 98,
-          "discountRate": 0,
-          "unit": "volume",
-          "volume": 12
-        },
-        "promo": null
-      },
-      {
-        "source": "bookwalker_tw",
-        "url": "https://www.bookwalker.com.tw/product/311983",
-        "title": "愚者之夜(11)",
-        "rank": 40,
-        "rankList": "rank",
-        "releasedAt": "2026-10-20T00:00:00.000Z",
-        "updatedAt": "2026-10-20T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 98,
-          "regular": 98,
-          "discountRate": 0,
-          "unit": "volume",
-          "rental": 12,
-          "isbn": "9786264555494",
-          "volume": 12
-        },
-        "promo": null
-      }
-    ]
-  },
-  {
-    "key": "onepiece航海王",
-    "region": "TW",
-    "title": "ONE PIECE～航海王～",
-    "cover": "https://cover.myrenta.com/279621.jpg",
-    "authors": [
-      "尾田栄一郎"
-    ],
-    "category": "少年漫畫",
-    "releasedAt": "2019-11-07T00:00:00.000Z",
-    "updatedAt": "2026-11-05T00:00:00.000Z",
-    "sources": [
-      "bookwalker_tw",
-      "renta_tw"
-    ],
-    "multiStore": true,
-    "bestRank": 11,
-    "offers": [
-      {
-        "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/129161",
-        "title": "ONE PIECE～航海王～",
-        "rank": 11,
-        "rankList": "week",
-        "releasedAt": "2019-11-07T00:00:00.000Z",
-        "updatedAt": "2026-11-05T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 80,
-          "regular": 80,
-          "discountRate": 0,
-          "unit": "volume",
-          "volume": 114
-        },
-        "promo": null
-      },
-      {
-        "source": "bookwalker_tw",
-        "url": "https://www.bookwalker.com.tw/product/312782",
-        "title": "ONE PIECE～航海王～ (114)",
-        "rank": 107,
-        "rankList": "rank",
-        "releasedAt": "2026-11-05T00:00:00.000Z",
-        "updatedAt": "2026-11-05T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 80,
-          "regular": 80,
-          "discountRate": 0,
-          "unit": "volume",
-          "rental": 10,
-          "isbn": null,
-          "volume": 114
-        },
-        "promo": null
-      }
-    ]
-  },
-  {
-    "key": "異世界歸來的舅舅",
-    "region": "TW",
-    "title": "異世界歸來的舅舅",
-    "cover": "https://taiwan-image.bookwalker.com.tw/product/309922/309922_1.jpg",
-    "authors": [
-      "殆ど死んでいる"
-    ],
-    "category": "漫畫",
-    "releasedAt": "2020-06-08T00:00:00.000Z",
-    "updatedAt": "2026-10-31T00:00:00.000Z",
-    "sources": [
-      "bookwalker_tw",
-      "renta_tw"
-    ],
-    "multiStore": true,
-    "bestRank": 15,
-    "offers": [
-      {
-        "source": "bookwalker_tw",
-        "url": "https://www.bookwalker.com.tw/product/309922",
-        "title": "異世界歸來的舅舅 (14)",
-        "rank": 15,
-        "rankList": "rank",
-        "releasedAt": "2026-10-13T00:00:00.000Z",
-        "updatedAt": "2026-10-13T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 91,
-          "regular": 115,
-          "discountRate": 21,
-          "unit": "volume",
-          "rental": 14,
-          "isbn": "9786264683586",
-          "volume": 14
-        },
-        "promo": null
-      },
-      {
-        "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/145381",
-        "title": "異世界歸來的舅舅",
-        "rank": null,
-        "rankList": "lookup",
-        "releasedAt": "2020-06-08T00:00:00.000Z",
-        "updatedAt": "2026-10-31T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 91,
-          "regular": 115,
-          "discountRate": 21,
-          "unit": "volume",
-          "volume": 14
         },
         "promo": null
       }
@@ -364,13 +249,13 @@
       "renta_tw"
     ],
     "multiStore": true,
-    "bestRank": 25,
+    "bestRank": 4,
     "offers": [
       {
         "source": "bookwalker_tw",
         "url": "https://www.bookwalker.com.tw/product/314258",
         "title": "藍天與蜃景 (3)【含電子書限定特典】",
-        "rank": 25,
+        "rank": 4,
         "rankList": "rank",
         "releasedAt": "2026-11-27T00:00:00.000Z",
         "updatedAt": "2026-11-27T00:00:00.000Z",
@@ -407,122 +292,6 @@
     ]
   },
   {
-    "key": "戀上換裝娃娃",
-    "region": "TW",
-    "title": "戀上換裝娃娃",
-    "cover": "https://taiwan-image.bookwalker.com.tw/product/312778/312778_1.jpg",
-    "authors": [
-      "福田晋一"
-    ],
-    "category": "漫畫",
-    "releasedAt": "2026-08-20T00:00:00.000Z",
-    "updatedAt": "2026-11-05T00:00:00.000Z",
-    "sources": [
-      "bookwalker_tw",
-      "renta_tw"
-    ],
-    "multiStore": true,
-    "bestRank": 26,
-    "offers": [
-      {
-        "source": "bookwalker_tw",
-        "url": "https://www.bookwalker.com.tw/product/312778",
-        "title": "戀上換裝娃娃 (15)",
-        "rank": 26,
-        "rankList": "rank",
-        "releasedAt": "2026-11-05T00:00:00.000Z",
-        "updatedAt": "2026-11-05T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 105,
-          "regular": 105,
-          "discountRate": 0,
-          "unit": "volume",
-          "rental": 13,
-          "isbn": null,
-          "volume": 15
-        },
-        "promo": null
-      },
-      {
-        "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/945021",
-        "title": "戀上換裝娃娃",
-        "rank": null,
-        "rankList": "lookup",
-        "releasedAt": "2026-08-20T00:00:00.000Z",
-        "updatedAt": "2026-11-05T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 105,
-          "regular": 105,
-          "discountRate": 0,
-          "unit": "volume",
-          "volume": 15
-        },
-        "promo": null
-      }
-    ]
-  },
-  {
-    "key": "鬼怪與飛鳥的日常",
-    "region": "TW",
-    "title": "鬼怪與飛鳥的日常",
-    "cover": "https://taiwan-image.bookwalker.com.tw/product/314259/314259_1.jpg",
-    "authors": [
-      "シズマ"
-    ],
-    "category": "漫畫",
-    "releasedAt": "2026-11-27T00:00:00.000Z",
-    "updatedAt": "2026-12-10T00:00:00.000Z",
-    "sources": [
-      "bookwalker_tw",
-      "renta_tw"
-    ],
-    "multiStore": true,
-    "bestRank": 27,
-    "offers": [
-      {
-        "source": "bookwalker_tw",
-        "url": "https://www.bookwalker.com.tw/product/314259",
-        "title": "鬼怪與飛鳥的日常",
-        "rank": 27,
-        "rankList": "rank",
-        "releasedAt": "2026-11-27T00:00:00.000Z",
-        "updatedAt": "2026-11-27T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 115,
-          "regular": 115,
-          "discountRate": 0,
-          "unit": "volume",
-          "rental": 14,
-          "isbn": "9786264685917",
-          "volume": 1
-        },
-        "promo": null
-      },
-      {
-        "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/1004781",
-        "title": "鬼怪與飛鳥的日常",
-        "rank": null,
-        "rankList": "lookup",
-        "releasedAt": "2026-12-10T00:00:00.000Z",
-        "updatedAt": "2026-12-10T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 115,
-          "regular": 115,
-          "discountRate": 0,
-          "unit": "volume",
-          "volume": 1
-        },
-        "promo": null
-      }
-    ]
-  },
-  {
     "key": "膽大黨",
     "region": "TW",
     "title": "膽大黨",
@@ -539,13 +308,13 @@
       "renta_tw"
     ],
     "multiStore": true,
-    "bestRank": 37,
+    "bestRank": 5,
     "offers": [
       {
         "source": "bookwalker_tw",
         "url": "https://www.bookwalker.com.tw/product/313721",
         "title": "膽大黨 (23)",
-        "rank": 37,
+        "rank": 5,
         "rankList": "rank",
         "releasedAt": "2026-11-19T00:00:00.000Z",
         "updatedAt": "2026-11-19T00:00:00.000Z",
@@ -582,33 +351,206 @@
     ]
   },
   {
-    "key": "異世界的處置依社畜而定漫畫",
+    "key": "我在意的對象並不是男人",
     "region": "TW",
-    "title": "異世界的處置依社畜而定(漫畫)",
-    "cover": "https://taiwan-image.bookwalker.com.tw/product/308709/308709_1.jpg",
+    "title": "我在意的對象並不是男人",
+    "cover": "https://taiwan-image.bookwalker.com.tw/product/315288/315288_1.jpg",
     "authors": [
-      "采和輝",
-      "八月八",
-      "大橋キッカ"
+      "新井すみこ"
     ],
     "category": "漫畫",
-    "releasedAt": "2022-11-16T00:00:00.000Z",
-    "updatedAt": "2026-10-01T00:00:00.000Z",
+    "releasedAt": "2024-02-25T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z",
     "sources": [
       "bookwalker_tw",
       "renta_tw"
     ],
     "multiStore": true,
-    "bestRank": 38,
+    "bestRank": 6,
     "offers": [
       {
         "source": "bookwalker_tw",
-        "url": "https://www.bookwalker.com.tw/product/308709",
-        "title": "異世界的處置依社畜而定(07)",
-        "rank": 38,
+        "url": "https://www.bookwalker.com.tw/product/315288",
+        "title": "我在意的對象並不是男人 (4)",
+        "rank": 6,
         "rankList": "rank",
-        "releasedAt": "2026-10-01T00:00:00.000Z",
-        "updatedAt": "2026-10-01T00:00:00.000Z",
+        "releasedAt": "2026-12-11T00:00:00.000Z",
+        "updatedAt": "2026-12-11T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 179,
+          "regular": 210,
+          "discountRate": 15,
+          "unit": "volume",
+          "rental": 26,
+          "isbn": "9786264687300",
+          "volume": 4
+        },
+        "promo": null
+      },
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/277691",
+        "title": "我在意的對象並不是男人",
+        "rank": 6,
+        "rankList": "month",
+        "releasedAt": "2024-02-25T00:00:00.000Z",
+        "updatedAt": "2026-12-11T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 179,
+          "regular": 210,
+          "discountRate": 15,
+          "unit": "volume",
+          "volume": 4
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
+    "key": "去家庭餐廳吧",
+    "region": "TW",
+    "title": "去家庭餐廳吧。",
+    "cover": "https://taiwan-image.bookwalker.com.tw/product/312779/312779_1.jpg",
+    "authors": [
+      "和山やま"
+    ],
+    "category": "漫畫",
+    "releasedAt": "2024-12-19T00:00:00.000Z",
+    "updatedAt": "2026-11-05T00:00:00.000Z",
+    "sources": [
+      "bookwalker_tw",
+      "renta_tw"
+    ],
+    "multiStore": true,
+    "bestRank": 7,
+    "offers": [
+      {
+        "source": "bookwalker_tw",
+        "url": "https://www.bookwalker.com.tw/product/312779",
+        "title": "去家庭餐廳吧。下 (2)",
+        "rank": 7,
+        "rankList": "rank",
+        "releasedAt": "2026-11-05T00:00:00.000Z",
+        "updatedAt": "2026-11-05T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 120,
+          "regular": 120,
+          "discountRate": 0,
+          "unit": "volume",
+          "rental": 15,
+          "isbn": null,
+          "volume": 2
+        },
+        "promo": null
+      },
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/501741",
+        "title": "去家庭餐廳吧。",
+        "rank": null,
+        "rankList": "lookup",
+        "releasedAt": "2024-12-19T00:00:00.000Z",
+        "updatedAt": "2026-11-05T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 120,
+          "regular": 120,
+          "discountRate": 0,
+          "unit": "volume",
+          "volume": 2
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
+    "key": "朱音落語",
+    "region": "TW",
+    "title": "朱音落語",
+    "cover": "https://taiwan-image.bookwalker.com.tw/product/315260/315260_1.jpg",
+    "authors": [
+      "馬上鷹将",
+      "末永裕樹"
+    ],
+    "category": "漫畫",
+    "releasedAt": "2024-12-19T00:00:00.000Z",
+    "updatedAt": "2026-12-05T00:00:00.000Z",
+    "sources": [
+      "bookwalker_tw",
+      "renta_tw"
+    ],
+    "multiStore": true,
+    "bestRank": 10,
+    "offers": [
+      {
+        "source": "bookwalker_tw",
+        "url": "https://www.bookwalker.com.tw/product/315260",
+        "title": "朱音落語 (21)",
+        "rank": 10,
+        "rankList": "rank",
+        "releasedAt": "2026-12-03T00:00:00.000Z",
+        "updatedAt": "2026-12-03T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 80,
+          "regular": 80,
+          "discountRate": 0,
+          "unit": "volume",
+          "rental": 10,
+          "isbn": null,
+          "volume": 21
+        },
+        "promo": null
+      },
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/501751",
+        "title": "朱音落語",
+        "rank": null,
+        "rankList": "lookup",
+        "releasedAt": "2024-12-19T00:00:00.000Z",
+        "updatedAt": "2026-12-05T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 80,
+          "regular": 80,
+          "discountRate": 0,
+          "unit": "volume",
+          "volume": 21
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
+    "key": "愚者之夜",
+    "region": "TW",
+    "title": "愚者之夜",
+    "cover": "https://taiwan-image.bookwalker.com.tw/product/311983/311983_1.jpg",
+    "authors": [
+      "安田佳澄"
+    ],
+    "category": "漫畫",
+    "releasedAt": "2024-10-18T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z",
+    "sources": [
+      "bookwalker_tw",
+      "renta_tw"
+    ],
+    "multiStore": true,
+    "bestRank": 11,
+    "offers": [
+      {
+        "source": "bookwalker_tw",
+        "url": "https://www.bookwalker.com.tw/product/311983",
+        "title": "愚者之夜(11)",
+        "rank": 11,
+        "rankList": "rank",
+        "releasedAt": "2026-10-20T00:00:00.000Z",
+        "updatedAt": "2026-12-10T00:00:00.000Z",
         "price": {
           "currency": "TWD",
           "current": 98,
@@ -616,142 +558,84 @@
           "discountRate": 0,
           "unit": "volume",
           "rental": 12,
-          "isbn": "9786260302245",
-          "volume": 7
+          "isbn": "9786264555494",
+          "volume": 12
         },
         "promo": null
       },
       {
         "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/212691",
-        "title": "異世界的處置依社畜而定(漫畫)",
-        "rank": null,
-        "rankList": "lookup",
-        "releasedAt": "2022-11-16T00:00:00.000Z",
-        "updatedAt": "2026-10-01T00:00:00.000Z",
+        "url": "https://tw.myrenta.com/item/452211",
+        "title": "愚者之夜",
+        "rank": 12,
+        "rankList": "month",
+        "releasedAt": "2024-10-18T00:00:00.000Z",
+        "updatedAt": "2026-12-11T00:00:00.000Z",
         "price": {
           "currency": "TWD",
           "current": 98,
           "regular": 98,
           "discountRate": 0,
           "unit": "volume",
-          "volume": 7
+          "volume": 12
         },
         "promo": null
       }
     ]
   },
   {
-    "key": "鏈鋸人",
+    "key": "變色龍依戀掌心",
     "region": "TW",
-    "title": "鏈鋸人",
-    "cover": "https://taiwan-image.bookwalker.com.tw/product/312788/312788_1.jpg",
+    "title": "變色龍依戀掌心",
+    "cover": "https://taiwan-image.bookwalker.com.tw/product/315250/315250_1.jpg",
     "authors": [
-      "藤本樹"
+      "厘てく"
     ],
     "category": "漫畫",
-    "releasedAt": "2020-06-25T00:00:00.000Z",
-    "updatedAt": "2026-11-05T00:00:00.000Z",
+    "releasedAt": "2025-09-22T00:00:00.000Z",
+    "updatedAt": "2026-12-05T00:00:00.000Z",
     "sources": [
       "bookwalker_tw",
       "renta_tw"
     ],
     "multiStore": true,
-    "bestRank": 45,
+    "bestRank": 13,
     "offers": [
       {
         "source": "bookwalker_tw",
-        "url": "https://www.bookwalker.com.tw/product/312788",
-        "title": "鏈鋸人 (23)",
-        "rank": 45,
+        "url": "https://www.bookwalker.com.tw/product/315250",
+        "title": "變色龍依戀掌心 (4)",
+        "rank": 13,
         "rankList": "rank",
-        "releasedAt": "2026-11-05T00:00:00.000Z",
-        "updatedAt": "2026-11-05T00:00:00.000Z",
+        "releasedAt": "2026-12-03T00:00:00.000Z",
+        "updatedAt": "2026-12-03T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 80,
-          "regular": 80,
+          "current": 120,
+          "regular": 120,
           "discountRate": 0,
           "unit": "volume",
-          "rental": 10,
+          "rental": 15,
           "isbn": null,
-          "volume": 23
+          "volume": 4
         },
         "promo": null
       },
       {
         "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/147221",
-        "title": "鏈鋸人",
+        "url": "https://tw.myrenta.com/item/694951",
+        "title": "變色龍依戀掌心",
         "rank": null,
         "rankList": "lookup",
-        "releasedAt": "2020-06-25T00:00:00.000Z",
-        "updatedAt": "2026-11-05T00:00:00.000Z",
+        "releasedAt": "2025-09-22T00:00:00.000Z",
+        "updatedAt": "2026-12-05T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 80,
-          "regular": 80,
+          "current": 120,
+          "regular": 120,
           "discountRate": 0,
           "unit": "volume",
-          "volume": 23
-        },
-        "promo": null
-      }
-    ]
-  },
-  {
-    "key": "我內心的糟糕念頭",
-    "region": "TW",
-    "title": "我內心的糟糕念頭",
-    "cover": "https://taiwan-image.bookwalker.com.tw/product/312760/312760_1.jpg",
-    "authors": [
-      "桜井紀雄"
-    ],
-    "category": "漫畫",
-    "releasedAt": "2021-12-09T00:00:00.000Z",
-    "updatedAt": "2026-11-05T00:00:00.000Z",
-    "sources": [
-      "bookwalker_tw",
-      "renta_tw"
-    ],
-    "multiStore": true,
-    "bestRank": 50,
-    "offers": [
-      {
-        "source": "bookwalker_tw",
-        "url": "https://www.bookwalker.com.tw/product/312760",
-        "title": "我內心的糟糕念頭 (13)",
-        "rank": 50,
-        "rankList": "rank",
-        "releasedAt": "2026-11-05T00:00:00.000Z",
-        "updatedAt": "2026-11-05T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 80,
-          "regular": 80,
-          "discountRate": 0,
-          "unit": "volume",
-          "rental": 10,
-          "isbn": null,
-          "volume": 13
-        },
-        "promo": null
-      },
-      {
-        "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/188081",
-        "title": "我內心的糟糕念頭",
-        "rank": null,
-        "rankList": "lookup",
-        "releasedAt": "2021-12-09T00:00:00.000Z",
-        "updatedAt": "2026-11-05T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 80,
-          "regular": 80,
-          "discountRate": 0,
-          "unit": "volume",
-          "volume": 13
+          "volume": 4
         },
         "promo": null
       }
@@ -773,13 +657,13 @@
       "renta_tw"
     ],
     "multiStore": true,
-    "bestRank": 71,
+    "bestRank": 14,
     "offers": [
       {
         "source": "bookwalker_tw",
         "url": "https://www.bookwalker.com.tw/product/313720",
         "title": "躲在超市後門抽菸的兩人 (8)",
-        "rank": 71,
+        "rank": 14,
         "rankList": "rank",
         "releasedAt": "2026-11-19T00:00:00.000Z",
         "updatedAt": "2026-11-19T00:00:00.000Z",
@@ -816,64 +700,6 @@
     ]
   },
   {
-    "key": "冰之城牆",
-    "region": "TW",
-    "title": "冰之城牆",
-    "cover": "https://taiwan-image.bookwalker.com.tw/product/310814/310814_1.jpg",
-    "authors": [
-      "阿賀沢紅茶"
-    ],
-    "category": "漫畫",
-    "releasedAt": "2024-10-17T00:00:00.000Z",
-    "updatedAt": "2026-11-19T00:00:00.000Z",
-    "sources": [
-      "bookwalker_tw",
-      "renta_tw"
-    ],
-    "multiStore": true,
-    "bestRank": 113,
-    "offers": [
-      {
-        "source": "bookwalker_tw",
-        "url": "https://www.bookwalker.com.tw/product/310814",
-        "title": "冰之城牆 (7)",
-        "rank": 113,
-        "rankList": "rank",
-        "releasedAt": "2026-10-15T00:00:00.000Z",
-        "updatedAt": "2026-10-15T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 96,
-          "regular": 160,
-          "discountRate": 40,
-          "unit": "volume",
-          "rental": 20,
-          "isbn": null,
-          "volume": 8
-        },
-        "promo": null
-      },
-      {
-        "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/451981",
-        "title": "冰之城牆",
-        "rank": null,
-        "rankList": "lookup",
-        "releasedAt": "2024-10-17T00:00:00.000Z",
-        "updatedAt": "2026-11-19T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 160,
-          "regular": 160,
-          "discountRate": 0,
-          "unit": "volume",
-          "volume": 8
-        },
-        "promo": null
-      }
-    ]
-  },
-  {
     "key": "黑暗集會",
     "region": "TW",
     "title": "黑暗集會",
@@ -889,13 +715,13 @@
       "renta_tw"
     ],
     "multiStore": true,
-    "bestRank": 114,
+    "bestRank": 15,
     "offers": [
       {
         "source": "bookwalker_tw",
         "url": "https://www.bookwalker.com.tw/product/313761",
         "title": "黑暗集會(19)",
-        "rank": 114,
+        "rank": 15,
         "rankList": "rank",
         "releasedAt": "2026-11-18T00:00:00.000Z",
         "updatedAt": "2026-11-18T00:00:00.000Z",
@@ -932,203 +758,28 @@
     ]
   },
   {
-    "key": "黃泉使者",
+    "key": "鏈鋸人",
     "region": "TW",
-    "title": "黃泉使者",
-    "cover": "https://taiwan-image.bookwalker.com.tw/product/315249/315249_1.jpg",
+    "title": "鏈鋸人",
+    "cover": "https://taiwan-image.bookwalker.com.tw/product/312788/312788_1.jpg",
     "authors": [
-      "荒川弘",
-      "荒川 弘"
+      "藤本樹"
     ],
     "category": "漫畫",
-    "releasedAt": "2026-07-16T00:00:00.000Z",
-    "updatedAt": "2026-12-05T00:00:00.000Z",
+    "releasedAt": "2020-06-25T00:00:00.000Z",
+    "updatedAt": "2026-11-05T00:00:00.000Z",
     "sources": [
       "bookwalker_tw",
       "renta_tw"
     ],
     "multiStore": true,
-    "bestRank": 115,
+    "bestRank": 18,
     "offers": [
       {
         "source": "bookwalker_tw",
-        "url": "https://www.bookwalker.com.tw/product/315249",
-        "title": "黃泉使者 (12)",
-        "rank": 115,
-        "rankList": "rank",
-        "releasedAt": "2026-12-03T00:00:00.000Z",
-        "updatedAt": "2026-12-03T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 80,
-          "regular": 80,
-          "discountRate": 0,
-          "unit": "volume",
-          "rental": 10,
-          "isbn": null,
-          "volume": 12
-        },
-        "promo": null
-      },
-      {
-        "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/921381",
-        "title": "黃泉使者",
-        "rank": null,
-        "rankList": "lookup",
-        "releasedAt": "2026-07-16T00:00:00.000Z",
-        "updatedAt": "2026-12-05T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 80,
-          "regular": 80,
-          "discountRate": 0,
-          "unit": "volume",
-          "volume": 12
-        },
-        "promo": null
-      }
-    ]
-  },
-  {
-    "key": "藍色時期",
-    "region": "TW",
-    "title": "藍色時期 ",
-    "cover": "https://taiwan-image.bookwalker.com.tw/product/308886/308886_1.jpg",
-    "authors": [
-      "山口飛翔"
-    ],
-    "category": "漫畫",
-    "releasedAt": "2020-05-28T00:00:00.000Z",
-    "updatedAt": "2026-10-04T00:00:00.000Z",
-    "sources": [
-      "bookwalker_tw",
-      "renta_tw"
-    ],
-    "multiStore": true,
-    "bestRank": 118,
-    "offers": [
-      {
-        "source": "bookwalker_tw",
-        "url": "https://www.bookwalker.com.tw/product/308886",
-        "title": "藍色時期 (18)",
-        "rank": 118,
-        "rankList": "rank",
-        "releasedAt": "2026-10-01T00:00:00.000Z",
-        "updatedAt": "2026-10-01T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 105,
-          "regular": 105,
-          "discountRate": 0,
-          "unit": "volume",
-          "rental": 13,
-          "isbn": null,
-          "volume": 18
-        },
-        "promo": null
-      },
-      {
-        "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/145011",
-        "title": "藍色時期",
-        "rank": null,
-        "rankList": "lookup",
-        "releasedAt": "2020-05-28T00:00:00.000Z",
-        "updatedAt": "2026-10-04T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 105,
-          "regular": 105,
-          "discountRate": 0,
-          "unit": "volume",
-          "volume": 18
-        },
-        "promo": null
-      }
-    ]
-  },
-  {
-    "key": "破曉之歌",
-    "region": "TW",
-    "title": "破曉之歌",
-    "cover": "https://taiwan-image.bookwalker.com.tw/product/311183/311183_1.jpg",
-    "authors": [
-      "ユノイチカ"
-    ],
-    "category": "漫畫",
-    "releasedAt": "2022-08-26T00:00:00.000Z",
-    "updatedAt": "2026-10-20T00:00:00.000Z",
-    "sources": [
-      "bookwalker_tw",
-      "renta_tw"
-    ],
-    "multiStore": true,
-    "bestRank": 132,
-    "offers": [
-      {
-        "source": "bookwalker_tw",
-        "url": "https://www.bookwalker.com.tw/product/311183",
-        "title": "破曉之歌(06)【20P小冊子】",
-        "rank": 132,
-        "rankList": "rank",
-        "releasedAt": "2026-10-20T00:00:00.000Z",
-        "updatedAt": "2026-10-20T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 39,
-          "regular": 39,
-          "discountRate": 0,
-          "unit": "volume",
-          "rental": 5,
-          "isbn": null,
-          "volume": 12
-        },
-        "promo": null
-      },
-      {
-        "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/207941",
-        "title": "破曉之歌",
-        "rank": null,
-        "rankList": "lookup",
-        "releasedAt": "2022-08-26T00:00:00.000Z",
-        "updatedAt": "2026-10-20T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 129,
-          "regular": 129,
-          "discountRate": 0,
-          "unit": "volume",
-          "volume": 11
-        },
-        "promo": null
-      }
-    ]
-  },
-  {
-    "key": "神樂鉢",
-    "region": "TW",
-    "title": "神樂鉢",
-    "cover": "https://taiwan-image.bookwalker.com.tw/product/312787/312787_1.jpg",
-    "authors": [
-      "外薗健"
-    ],
-    "category": "漫畫",
-    "releasedAt": "2024-11-07T00:00:00.000Z",
-    "updatedAt": "2026-11-19T00:00:00.000Z",
-    "sources": [
-      "bookwalker_tw",
-      "renta_tw"
-    ],
-    "multiStore": true,
-    "bestRank": 133,
-    "offers": [
-      {
-        "source": "bookwalker_tw",
-        "url": "https://www.bookwalker.com.tw/product/312787",
-        "title": "神樂鉢 (10)",
-        "rank": 133,
+        "url": "https://www.bookwalker.com.tw/product/312788",
+        "title": "鏈鋸人 (23)",
+        "rank": 18,
         "rankList": "rank",
         "releasedAt": "2026-11-05T00:00:00.000Z",
         "updatedAt": "2026-11-05T00:00:00.000Z",
@@ -1140,17 +791,345 @@
           "unit": "volume",
           "rental": 10,
           "isbn": null,
+          "volume": 23
+        },
+        "promo": null
+      },
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/147221",
+        "title": "鏈鋸人",
+        "rank": null,
+        "rankList": "lookup",
+        "releasedAt": "2020-06-25T00:00:00.000Z",
+        "updatedAt": "2026-11-05T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 80,
+          "regular": 80,
+          "discountRate": 0,
+          "unit": "volume",
+          "volume": 23
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
+    "key": "onepiece航海王",
+    "region": "TW",
+    "title": "ONE PIECE～航海王～",
+    "cover": "https://cover.myrenta.com/279621.jpg",
+    "authors": [
+      "尾田栄一郎"
+    ],
+    "category": "少年漫畫",
+    "releasedAt": "2019-11-07T00:00:00.000Z",
+    "updatedAt": "2026-11-05T00:00:00.000Z",
+    "sources": [
+      "bookwalker_tw",
+      "renta_tw"
+    ],
+    "multiStore": true,
+    "bestRank": 18,
+    "offers": [
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/129161",
+        "title": "ONE PIECE～航海王～",
+        "rank": 18,
+        "rankList": "week",
+        "releasedAt": "2019-11-07T00:00:00.000Z",
+        "updatedAt": "2026-11-05T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 80,
+          "regular": 80,
+          "discountRate": 0,
+          "unit": "volume",
+          "volume": 114
+        },
+        "promo": null
+      },
+      {
+        "source": "bookwalker_tw",
+        "url": "https://www.bookwalker.com.tw/product/312782",
+        "title": "ONE PIECE～航海王～ (114)",
+        "rank": 109,
+        "rankList": "rank",
+        "releasedAt": "2026-11-05T00:00:00.000Z",
+        "updatedAt": "2026-11-05T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 80,
+          "regular": 80,
+          "discountRate": 0,
+          "unit": "volume",
+          "rental": 10,
+          "isbn": null,
+          "volume": 114
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
+    "key": "去參加聯誼卻發現完全沒有女生在場",
+    "region": "TW",
+    "title": "去參加聯誼，卻發現完全沒有女生在場",
+    "cover": "https://taiwan-image.bookwalker.com.tw/product/316248/316248_1.jpg",
+    "authors": [
+      "蒼川なな"
+    ],
+    "category": "漫畫",
+    "releasedAt": "2024-10-02T00:00:00.000Z",
+    "updatedAt": "2026-12-09T00:00:00.000Z",
+    "sources": [
+      "bookwalker_tw",
+      "renta_tw"
+    ],
+    "multiStore": true,
+    "bestRank": 19,
+    "offers": [
+      {
+        "source": "bookwalker_tw",
+        "url": "https://www.bookwalker.com.tw/product/316248",
+        "title": "去參加聯誼，卻發現完全沒有女生在場(11)【含電子限定特典】",
+        "rank": 19,
+        "rankList": "rank",
+        "releasedAt": "2026-12-09T00:00:00.000Z",
+        "updatedAt": "2026-12-09T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 98,
+          "regular": 98,
+          "discountRate": 0,
+          "unit": "volume",
+          "rental": 12,
+          "isbn": "9786260307431",
           "volume": 11
         },
         "promo": null
       },
       {
         "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/467281",
-        "title": "神樂鉢",
+        "url": "https://tw.myrenta.com/item/418671",
+        "title": "去參加聯誼，卻發現完全沒有女生在場",
         "rank": null,
         "rankList": "lookup",
-        "releasedAt": "2024-11-07T00:00:00.000Z",
+        "releasedAt": "2024-10-02T00:00:00.000Z",
+        "updatedAt": "2026-12-09T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 98,
+          "regular": 98,
+          "discountRate": 0,
+          "unit": "volume",
+          "volume": 11
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
+    "key": "戀上換裝娃娃",
+    "region": "TW",
+    "title": "戀上換裝娃娃",
+    "cover": "https://taiwan-image.bookwalker.com.tw/product/312778/312778_1.jpg",
+    "authors": [
+      "福田晋一"
+    ],
+    "category": "漫畫",
+    "releasedAt": "2026-08-20T00:00:00.000Z",
+    "updatedAt": "2026-11-05T00:00:00.000Z",
+    "sources": [
+      "bookwalker_tw",
+      "renta_tw"
+    ],
+    "multiStore": true,
+    "bestRank": 20,
+    "offers": [
+      {
+        "source": "bookwalker_tw",
+        "url": "https://www.bookwalker.com.tw/product/312778",
+        "title": "戀上換裝娃娃 (15)",
+        "rank": 20,
+        "rankList": "rank",
+        "releasedAt": "2026-11-05T00:00:00.000Z",
+        "updatedAt": "2026-11-05T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 105,
+          "regular": 105,
+          "discountRate": 0,
+          "unit": "volume",
+          "rental": 13,
+          "isbn": null,
+          "volume": 15
+        },
+        "promo": null
+      },
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/945021",
+        "title": "戀上換裝娃娃",
+        "rank": null,
+        "rankList": "lookup",
+        "releasedAt": "2026-08-20T00:00:00.000Z",
+        "updatedAt": "2026-11-05T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 105,
+          "regular": 105,
+          "discountRate": 0,
+          "unit": "volume",
+          "volume": 15
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
+    "key": "25次元的誘惑",
+    "region": "TW",
+    "title": "2.5次元的誘惑",
+    "cover": "https://taiwan-image.bookwalker.com.tw/product/315114/315114_1.jpg",
+    "authors": [
+      "橋本悠"
+    ],
+    "category": "漫畫",
+    "releasedAt": "2021-11-01T00:00:00.000Z",
+    "updatedAt": "2026-12-03T00:00:00.000Z",
+    "sources": [
+      "bookwalker_tw",
+      "renta_tw"
+    ],
+    "multiStore": true,
+    "bestRank": 22,
+    "offers": [
+      {
+        "source": "bookwalker_tw",
+        "url": "https://www.bookwalker.com.tw/product/315114",
+        "title": "2.5次元的誘惑(23)",
+        "rank": 22,
+        "rankList": "rank",
+        "releasedAt": "2026-12-03T00:00:00.000Z",
+        "updatedAt": "2026-12-03T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 112,
+          "regular": 112,
+          "discountRate": 0,
+          "unit": "volume",
+          "rental": 14,
+          "isbn": "9786260307097",
+          "volume": 23
+        },
+        "promo": null
+      },
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/185731",
+        "title": "2.5次元的誘惑",
+        "rank": null,
+        "rankList": "lookup",
+        "releasedAt": "2021-11-01T00:00:00.000Z",
+        "updatedAt": "2026-12-03T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 112,
+          "regular": 112,
+          "discountRate": 0,
+          "unit": "volume",
+          "volume": 23
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
+    "key": "冰之城牆",
+    "region": "TW",
+    "title": "冰之城牆",
+    "cover": "https://taiwan-image.bookwalker.com.tw/product/313692/313692_1.jpg",
+    "authors": [
+      "阿賀沢紅茶"
+    ],
+    "category": "漫畫",
+    "releasedAt": "2024-10-17T00:00:00.000Z",
+    "updatedAt": "2026-11-19T00:00:00.000Z",
+    "sources": [
+      "bookwalker_tw",
+      "renta_tw"
+    ],
+    "multiStore": true,
+    "bestRank": 30,
+    "offers": [
+      {
+        "source": "bookwalker_tw",
+        "url": "https://www.bookwalker.com.tw/product/313692",
+        "title": "冰之城牆 (8)",
+        "rank": 30,
+        "rankList": "rank",
+        "releasedAt": "2026-11-19T00:00:00.000Z",
+        "updatedAt": "2026-11-19T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 160,
+          "regular": 160,
+          "discountRate": 0,
+          "unit": "volume",
+          "rental": 20,
+          "isbn": null,
+          "volume": 8
+        },
+        "promo": null
+      },
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/451981",
+        "title": "冰之城牆",
+        "rank": null,
+        "rankList": "lookup",
+        "releasedAt": "2024-10-17T00:00:00.000Z",
+        "updatedAt": "2026-11-19T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 160,
+          "regular": 160,
+          "discountRate": 0,
+          "unit": "volume",
+          "volume": 8
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
+    "key": "失憶投捕",
+    "region": "TW",
+    "title": "失憶投捕",
+    "cover": "https://taiwan-image.bookwalker.com.tw/product/313690/313690_1.jpg",
+    "authors": [
+      "美川絵子"
+    ],
+    "category": "漫畫",
+    "releasedAt": "2024-10-10T00:00:00.000Z",
+    "updatedAt": "2026-11-19T00:00:00.000Z",
+    "sources": [
+      "bookwalker_tw",
+      "renta_tw"
+    ],
+    "multiStore": true,
+    "bestRank": 31,
+    "offers": [
+      {
+        "source": "bookwalker_tw",
+        "url": "https://www.bookwalker.com.tw/product/313690",
+        "title": "失憶投捕 (22)",
+        "rank": 31,
+        "rankList": "rank",
+        "releasedAt": "2026-11-19T00:00:00.000Z",
         "updatedAt": "2026-11-19T00:00:00.000Z",
         "price": {
           "currency": "TWD",
@@ -1158,7 +1137,85 @@
           "regular": 80,
           "discountRate": 0,
           "unit": "volume",
-          "volume": 11
+          "rental": 10,
+          "isbn": null,
+          "volume": 22
+        },
+        "promo": null
+      },
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/441361",
+        "title": "失憶投捕",
+        "rank": null,
+        "rankList": "lookup",
+        "releasedAt": "2024-10-10T00:00:00.000Z",
+        "updatedAt": "2026-11-19T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 80,
+          "regular": 80,
+          "discountRate": 0,
+          "unit": "volume",
+          "volume": 22
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
+    "key": "佐佐木與宮野",
+    "region": "TW",
+    "title": "佐佐木與宮野",
+    "cover": "https://taiwan-image.bookwalker.com.tw/product/316362/316362_1.jpg",
+    "authors": [
+      "春園ショウ"
+    ],
+    "category": "漫畫",
+    "releasedAt": "2019-07-19T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z",
+    "sources": [
+      "bookwalker_tw",
+      "renta_tw"
+    ],
+    "multiStore": true,
+    "bestRank": 34,
+    "offers": [
+      {
+        "source": "bookwalker_tw",
+        "url": "https://www.bookwalker.com.tw/product/316362",
+        "title": "佐佐木與宮野 (11)",
+        "rank": 34,
+        "rankList": "rank",
+        "releasedAt": "2026-12-15T00:00:00.000Z",
+        "updatedAt": "2026-12-15T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 105,
+          "regular": 105,
+          "discountRate": 0,
+          "unit": "volume",
+          "rental": 13,
+          "isbn": "9786264687508",
+          "volume": 12
+        },
+        "promo": null
+      },
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/116211",
+        "title": "佐佐木與宮野",
+        "rank": null,
+        "rankList": "lookup",
+        "releasedAt": "2019-07-19T00:00:00.000Z",
+        "updatedAt": "2025-04-14T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 83,
+          "regular": 105,
+          "discountRate": 21,
+          "unit": "volume",
+          "volume": 10
         },
         "promo": null
       }
@@ -1182,13 +1239,13 @@
       "renta_tw"
     ],
     "multiStore": true,
-    "bestRank": 136,
+    "bestRank": 50,
     "offers": [
       {
         "source": "bookwalker_tw",
         "url": "https://www.bookwalker.com.tw/product/313779",
         "title": "安逸領主的愉快領地防衛(05)",
-        "rank": 136,
+        "rank": 50,
         "rankList": "rank",
         "releasedAt": "2026-11-18T00:00:00.000Z",
         "updatedAt": "2026-11-18T00:00:00.000Z",
@@ -1225,31 +1282,381 @@
     ]
   },
   {
-    "key": "月刊少女野崎同學",
+    "key": "sakamotodays坂本日常",
     "region": "TW",
-    "title": "月刊少女野崎同學",
-    "cover": "https://taiwan-image.bookwalker.com.tw/product/307492/307492_1.jpg",
+    "title": "SAKAMOTO DAYS 坂本日常",
+    "cover": "https://taiwan-image.bookwalker.com.tw/product/315251/315251_1.jpg",
     "authors": [
-      "椿泉"
+      "鈴木祐斗"
     ],
     "category": "漫畫",
-    "releasedAt": "2024-11-01T00:00:00.000Z",
-    "updatedAt": "2026-09-22T00:00:00.000Z",
+    "releasedAt": "2023-03-09T00:00:00.000Z",
+    "updatedAt": "2026-12-05T00:00:00.000Z",
     "sources": [
       "bookwalker_tw",
       "renta_tw"
     ],
     "multiStore": true,
-    "bestRank": 143,
+    "bestRank": 51,
     "offers": [
       {
         "source": "bookwalker_tw",
-        "url": "https://www.bookwalker.com.tw/product/307492",
-        "title": "月刊少女野崎同學(17)【含電子限定特典】",
-        "rank": 143,
+        "url": "https://www.bookwalker.com.tw/product/315251",
+        "title": "SAKAMOTO DAYS 坂本日常 (26)",
+        "rank": 51,
         "rankList": "rank",
-        "releasedAt": "2026-09-22T00:00:00.000Z",
-        "updatedAt": "2026-09-22T00:00:00.000Z",
+        "releasedAt": "2026-12-03T00:00:00.000Z",
+        "updatedAt": "2026-12-03T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 80,
+          "regular": 80,
+          "discountRate": 0,
+          "unit": "volume",
+          "rental": 10,
+          "isbn": null,
+          "volume": 26
+        },
+        "promo": null
+      },
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/220161",
+        "title": "SAKAMOTO DAYS 坂本日常",
+        "rank": null,
+        "rankList": "lookup",
+        "releasedAt": "2023-03-09T00:00:00.000Z",
+        "updatedAt": "2026-12-05T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 80,
+          "regular": 80,
+          "discountRate": 0,
+          "unit": "volume",
+          "volume": 26
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
+    "key": "神樂鉢",
+    "region": "TW",
+    "title": "神樂鉢",
+    "cover": "https://taiwan-image.bookwalker.com.tw/product/313695/313695_1.jpg",
+    "authors": [
+      "外薗健"
+    ],
+    "category": "漫畫",
+    "releasedAt": "2024-11-07T00:00:00.000Z",
+    "updatedAt": "2026-11-19T00:00:00.000Z",
+    "sources": [
+      "bookwalker_tw",
+      "renta_tw"
+    ],
+    "multiStore": true,
+    "bestRank": 55,
+    "offers": [
+      {
+        "source": "bookwalker_tw",
+        "url": "https://www.bookwalker.com.tw/product/313695",
+        "title": "神樂鉢 (11)",
+        "rank": 55,
+        "rankList": "rank",
+        "releasedAt": "2026-11-19T00:00:00.000Z",
+        "updatedAt": "2026-11-19T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 80,
+          "regular": 80,
+          "discountRate": 0,
+          "unit": "volume",
+          "rental": 10,
+          "isbn": null,
+          "volume": 11
+        },
+        "promo": null
+      },
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/467281",
+        "title": "神樂鉢",
+        "rank": null,
+        "rankList": "lookup",
+        "releasedAt": "2024-11-07T00:00:00.000Z",
+        "updatedAt": "2026-11-19T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 80,
+          "regular": 80,
+          "discountRate": 0,
+          "unit": "volume",
+          "volume": 11
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
+    "key": "瑠璃龍龍",
+    "region": "TW",
+    "title": "瑠璃龍龍",
+    "cover": "https://taiwan-image.bookwalker.com.tw/product/313696/313696_1.jpg",
+    "authors": [
+      "眞藤雅興"
+    ],
+    "category": "漫畫",
+    "releasedAt": "2025-07-17T00:00:00.000Z",
+    "updatedAt": "2026-11-19T00:00:00.000Z",
+    "sources": [
+      "bookwalker_tw",
+      "renta_tw"
+    ],
+    "multiStore": true,
+    "bestRank": 56,
+    "offers": [
+      {
+        "source": "bookwalker_tw",
+        "url": "https://www.bookwalker.com.tw/product/313696",
+        "title": "瑠璃龍龍 (5)",
+        "rank": 56,
+        "rankList": "rank",
+        "releasedAt": "2026-11-19T00:00:00.000Z",
+        "updatedAt": "2026-11-19T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 80,
+          "regular": 80,
+          "discountRate": 0,
+          "unit": "volume",
+          "rental": 10,
+          "isbn": null,
+          "volume": 5
+        },
+        "promo": null
+      },
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/665461",
+        "title": "瑠璃龍龍",
+        "rank": null,
+        "rankList": "lookup",
+        "releasedAt": "2025-07-17T00:00:00.000Z",
+        "updatedAt": "2026-11-19T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 80,
+          "regular": 80,
+          "discountRate": 0,
+          "unit": "volume",
+          "volume": 5
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
+    "key": "我內心的糟糕念頭",
+    "region": "TW",
+    "title": "我內心的糟糕念頭",
+    "cover": "https://taiwan-image.bookwalker.com.tw/product/312760/312760_1.jpg",
+    "authors": [
+      "桜井紀雄"
+    ],
+    "category": "漫畫",
+    "releasedAt": "2021-12-09T00:00:00.000Z",
+    "updatedAt": "2026-11-05T00:00:00.000Z",
+    "sources": [
+      "bookwalker_tw",
+      "renta_tw"
+    ],
+    "multiStore": true,
+    "bestRank": 57,
+    "offers": [
+      {
+        "source": "bookwalker_tw",
+        "url": "https://www.bookwalker.com.tw/product/312760",
+        "title": "我內心的糟糕念頭 (13)",
+        "rank": 57,
+        "rankList": "rank",
+        "releasedAt": "2026-11-05T00:00:00.000Z",
+        "updatedAt": "2026-11-05T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 80,
+          "regular": 80,
+          "discountRate": 0,
+          "unit": "volume",
+          "rental": 10,
+          "isbn": null,
+          "volume": 13
+        },
+        "promo": null
+      },
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/188081",
+        "title": "我內心的糟糕念頭",
+        "rank": null,
+        "rankList": "lookup",
+        "releasedAt": "2021-12-09T00:00:00.000Z",
+        "updatedAt": "2026-11-05T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 80,
+          "regular": 80,
+          "discountRate": 0,
+          "unit": "volume",
+          "volume": 13
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
+    "key": "異世界歸來的舅舅",
+    "region": "TW",
+    "title": "異世界歸來的舅舅",
+    "cover": "https://taiwan-image.bookwalker.com.tw/product/309922/309922_1.jpg",
+    "authors": [
+      "殆ど死んでいる"
+    ],
+    "category": "漫畫",
+    "releasedAt": "2020-06-08T00:00:00.000Z",
+    "updatedAt": "2026-10-31T00:00:00.000Z",
+    "sources": [
+      "bookwalker_tw",
+      "renta_tw"
+    ],
+    "multiStore": true,
+    "bestRank": 68,
+    "offers": [
+      {
+        "source": "bookwalker_tw",
+        "url": "https://www.bookwalker.com.tw/product/309922",
+        "title": "異世界歸來的舅舅 (14)",
+        "rank": 68,
+        "rankList": "rank",
+        "releasedAt": "2026-10-13T00:00:00.000Z",
+        "updatedAt": "2026-10-13T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 91,
+          "regular": 115,
+          "discountRate": 21,
+          "unit": "volume",
+          "rental": 14,
+          "isbn": "9786264683586",
+          "volume": 14
+        },
+        "promo": null
+      },
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/145381",
+        "title": "異世界歸來的舅舅",
+        "rank": null,
+        "rankList": "lookup",
+        "releasedAt": "2020-06-08T00:00:00.000Z",
+        "updatedAt": "2026-10-31T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 91,
+          "regular": 115,
+          "discountRate": 21,
+          "unit": "volume",
+          "volume": 14
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
+    "key": "gachiakuta",
+    "region": "TW",
+    "title": "GACHIAKUTA",
+    "cover": "https://taiwan-image.bookwalker.com.tw/product/313699/313699_1.jpg",
+    "authors": [
+      "裏那圭",
+      "晏童秀吉",
+      "晏童秀吉(graffiti design)"
+    ],
+    "category": "漫畫",
+    "releasedAt": "2023-02-23T00:00:00.000Z",
+    "updatedAt": "2026-11-19T00:00:00.000Z",
+    "sources": [
+      "bookwalker_tw",
+      "renta_tw"
+    ],
+    "multiStore": true,
+    "bestRank": 70,
+    "offers": [
+      {
+        "source": "bookwalker_tw",
+        "url": "https://www.bookwalker.com.tw/product/313699",
+        "title": "GACHIAKUTA (18)",
+        "rank": 70,
+        "rankList": "rank",
+        "releasedAt": "2026-11-19T00:00:00.000Z",
+        "updatedAt": "2026-11-19T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 80,
+          "regular": 80,
+          "discountRate": 0,
+          "unit": "volume",
+          "rental": 10,
+          "isbn": null,
+          "volume": 18
+        },
+        "promo": null
+      },
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/219521",
+        "title": "GACHIAKUTA",
+        "rank": null,
+        "rankList": "lookup",
+        "releasedAt": "2023-02-23T00:00:00.000Z",
+        "updatedAt": "2026-11-19T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 80,
+          "regular": 80,
+          "discountRate": 0,
+          "unit": "volume",
+          "volume": 18
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
+    "key": "路邊的藤井",
+    "region": "TW",
+    "title": "路邊的藤井",
+    "cover": "https://taiwan-image.bookwalker.com.tw/product/315917/315917_1.jpg",
+    "authors": [
+      "鍋倉夫"
+    ],
+    "category": "漫畫",
+    "releasedAt": "2025-04-15T00:00:00.000Z",
+    "updatedAt": "2026-12-08T00:00:00.000Z",
+    "sources": [
+      "bookwalker_tw",
+      "renta_tw"
+    ],
+    "multiStore": true,
+    "bestRank": 75,
+    "offers": [
+      {
+        "source": "bookwalker_tw",
+        "url": "https://www.bookwalker.com.tw/product/315917",
+        "title": "路邊的藤井(05)",
+        "rank": 75,
+        "rankList": "rank",
+        "releasedAt": "2026-12-08T00:00:00.000Z",
+        "updatedAt": "2026-12-08T00:00:00.000Z",
         "price": {
           "currency": "TWD",
           "current": 98,
@@ -1257,26 +1664,439 @@
           "discountRate": 0,
           "unit": "volume",
           "rental": 12,
-          "isbn": "9786264497725",
-          "volume": 17
+          "isbn": "9786264557023",
+          "volume": 5
         },
         "promo": null
       },
       {
         "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/452151",
-        "title": "月刊少女野崎同學",
+        "url": "https://tw.myrenta.com/item/593981",
+        "title": "路邊的藤井",
         "rank": null,
         "rankList": "lookup",
-        "releasedAt": "2024-11-01T00:00:00.000Z",
-        "updatedAt": "2026-09-22T00:00:00.000Z",
+        "releasedAt": "2025-04-15T00:00:00.000Z",
+        "updatedAt": "2026-12-08T00:00:00.000Z",
         "price": {
           "currency": "TWD",
           "current": 98,
           "regular": 98,
           "discountRate": 0,
           "unit": "volume",
-          "volume": 17
+          "volume": 5
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
+    "key": "亞爾斯蘭戰記",
+    "region": "TW",
+    "title": "亞爾斯蘭戰記",
+    "cover": "https://taiwan-image.bookwalker.com.tw/product/315264/315264_1.jpg",
+    "authors": [
+      "田中芳樹",
+      "荒川弘",
+      "荒川 弘"
+    ],
+    "category": "漫畫",
+    "releasedAt": "2019-09-26T00:00:00.000Z",
+    "updatedAt": "2026-12-05T00:00:00.000Z",
+    "sources": [
+      "bookwalker_tw",
+      "renta_tw"
+    ],
+    "multiStore": true,
+    "bestRank": 79,
+    "offers": [
+      {
+        "source": "bookwalker_tw",
+        "url": "https://www.bookwalker.com.tw/product/315264",
+        "title": "亞爾斯蘭戰記 (23)",
+        "rank": 79,
+        "rankList": "rank",
+        "releasedAt": "2026-12-03T00:00:00.000Z",
+        "updatedAt": "2026-12-03T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 80,
+          "regular": 80,
+          "discountRate": 0,
+          "unit": "volume",
+          "rental": 10,
+          "isbn": null,
+          "volume": 23
+        },
+        "promo": null
+      },
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/123341",
+        "title": "亞爾斯蘭戰記",
+        "rank": null,
+        "rankList": "lookup",
+        "releasedAt": "2019-09-26T00:00:00.000Z",
+        "updatedAt": "2026-12-05T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 80,
+          "regular": 80,
+          "discountRate": 0,
+          "unit": "volume",
+          "volume": 23
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
+    "key": "香格里拉開拓異境糞作獵手挑戰神作",
+    "region": "TW",
+    "title": "香格里拉・開拓異境~糞作獵手挑戰神作~",
+    "cover": "https://taiwan-image.bookwalker.com.tw/product/316943/316943_1.jpg",
+    "authors": [
+      "不二涼介",
+      "硬梨菜"
+    ],
+    "category": "漫畫",
+    "releasedAt": "2022-06-23T00:00:00.000Z",
+    "updatedAt": "2026-12-24T00:00:00.000Z",
+    "sources": [
+      "bookwalker_tw",
+      "renta_tw"
+    ],
+    "multiStore": true,
+    "bestRank": 86,
+    "offers": [
+      {
+        "source": "bookwalker_tw",
+        "url": "https://www.bookwalker.com.tw/product/316943",
+        "title": "香格里拉・開拓異境~糞作獵手挑戰神作~ (11)",
+        "rank": 86,
+        "rankList": "rank",
+        "releasedAt": "2026-12-17T00:00:00.000Z",
+        "updatedAt": "2026-12-17T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 105,
+          "regular": 105,
+          "discountRate": 0,
+          "unit": "volume",
+          "rental": 13,
+          "isbn": null,
+          "volume": 11
+        },
+        "promo": null
+      },
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/202941",
+        "title": "香格里拉・開拓異境～糞作獵手挑戰神作～",
+        "rank": null,
+        "rankList": "lookup",
+        "releasedAt": "2022-06-23T00:00:00.000Z",
+        "updatedAt": "2026-12-24T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 105,
+          "regular": 105,
+          "discountRate": 0,
+          "unit": "volume",
+          "volume": 11
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
+    "key": "歸屬的水平線",
+    "region": "TW",
+    "title": "歸屬的水平線",
+    "cover": "https://taiwan-image.bookwalker.com.tw/product/315258/315258_1.jpg",
+    "authors": [
+      "渡部大羊"
+    ],
+    "category": "漫畫",
+    "releasedAt": "2026-06-18T00:00:00.000Z",
+    "updatedAt": "2026-12-05T00:00:00.000Z",
+    "sources": [
+      "bookwalker_tw",
+      "renta_tw"
+    ],
+    "multiStore": true,
+    "bestRank": 104,
+    "offers": [
+      {
+        "source": "bookwalker_tw",
+        "url": "https://www.bookwalker.com.tw/product/315258",
+        "title": "歸屬的水平線 (2)",
+        "rank": 104,
+        "rankList": "rank",
+        "releasedAt": "2026-12-03T00:00:00.000Z",
+        "updatedAt": "2026-12-03T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 120,
+          "regular": 120,
+          "discountRate": 0,
+          "unit": "volume",
+          "rental": 15,
+          "isbn": null,
+          "volume": 2
+        },
+        "promo": null
+      },
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/886431",
+        "title": "歸屬的水平線",
+        "rank": null,
+        "rankList": "lookup",
+        "releasedAt": "2026-06-18T00:00:00.000Z",
+        "updatedAt": "2026-12-05T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 120,
+          "regular": 120,
+          "discountRate": 0,
+          "unit": "volume",
+          "volume": 2
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
+    "key": "aftergod神墮之境",
+    "region": "TW",
+    "title": "After God 神墮之境",
+    "cover": "https://taiwan-image.bookwalker.com.tw/product/314639/314639_1.jpg",
+    "authors": [
+      "江野朱美"
+    ],
+    "category": "漫畫",
+    "releasedAt": "2025-07-16T00:00:00.000Z",
+    "updatedAt": "2026-11-27T00:00:00.000Z",
+    "sources": [
+      "bookwalker_tw",
+      "renta_tw"
+    ],
+    "multiStore": true,
+    "bestRank": 107,
+    "offers": [
+      {
+        "source": "bookwalker_tw",
+        "url": "https://www.bookwalker.com.tw/product/314639",
+        "title": "After God 神墮之境(09)",
+        "rank": 107,
+        "rankList": "rank",
+        "releasedAt": "2026-11-27T00:00:00.000Z",
+        "updatedAt": "2026-11-27T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 98,
+          "regular": 98,
+          "discountRate": 0,
+          "unit": "volume",
+          "rental": 12,
+          "isbn": "9786264555630",
+          "volume": 9
+        },
+        "promo": null
+      },
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/665121",
+        "title": "After God 神墮之境",
+        "rank": null,
+        "rankList": "lookup",
+        "releasedAt": "2025-07-16T00:00:00.000Z",
+        "updatedAt": "2026-11-27T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 98,
+          "regular": 98,
+          "discountRate": 0,
+          "unit": "volume",
+          "volume": 9
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
+    "key": "從後面來的神威先生",
+    "region": "TW",
+    "title": "從後面來的神威先生",
+    "cover": "https://taiwan-image.bookwalker.com.tw/product/316398/316398_1.jpg",
+    "authors": [
+      "斑鰶幼魚",
+      "EROKI"
+    ],
+    "category": "漫畫",
+    "releasedAt": "2022-07-18T00:00:00.000Z",
+    "updatedAt": "2026-12-11T00:00:00.000Z",
+    "sources": [
+      "bookwalker_tw",
+      "renta_tw"
+    ],
+    "multiStore": true,
+    "bestRank": 111,
+    "offers": [
+      {
+        "source": "bookwalker_tw",
+        "url": "https://www.bookwalker.com.tw/product/316398",
+        "title": "從後面來的神威先生(10)",
+        "rank": 111,
+        "rankList": "rank",
+        "releasedAt": "2026-12-10T00:00:00.000Z",
+        "updatedAt": "2026-12-10T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 98,
+          "regular": 98,
+          "discountRate": 0,
+          "unit": "volume",
+          "rental": 12,
+          "isbn": "9786264555869",
+          "volume": 10
+        },
+        "promo": null
+      },
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/204501",
+        "title": "從後面來的神威先生",
+        "rank": null,
+        "rankList": "lookup",
+        "releasedAt": "2022-07-18T00:00:00.000Z",
+        "updatedAt": "2026-12-11T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 98,
+          "regular": 98,
+          "discountRate": 0,
+          "unit": "volume",
+          "volume": 10
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
+    "key": "異世界的處置依社畜而定漫畫",
+    "region": "TW",
+    "title": "異世界的處置依社畜而定(漫畫)",
+    "cover": "https://taiwan-image.bookwalker.com.tw/product/308709/308709_1.jpg",
+    "authors": [
+      "采和輝",
+      "八月八",
+      "大橋キッカ"
+    ],
+    "category": "漫畫",
+    "releasedAt": "2022-11-16T00:00:00.000Z",
+    "updatedAt": "2026-10-01T00:00:00.000Z",
+    "sources": [
+      "bookwalker_tw",
+      "renta_tw"
+    ],
+    "multiStore": true,
+    "bestRank": 112,
+    "offers": [
+      {
+        "source": "bookwalker_tw",
+        "url": "https://www.bookwalker.com.tw/product/308709",
+        "title": "異世界的處置依社畜而定(07)",
+        "rank": 112,
+        "rankList": "rank",
+        "releasedAt": "2026-10-01T00:00:00.000Z",
+        "updatedAt": "2026-10-01T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 98,
+          "regular": 98,
+          "discountRate": 0,
+          "unit": "volume",
+          "rental": 12,
+          "isbn": "9786260302245",
+          "volume": 7
+        },
+        "promo": null
+      },
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/212691",
+        "title": "異世界的處置依社畜而定(漫畫)",
+        "rank": null,
+        "rankList": "lookup",
+        "releasedAt": "2022-11-16T00:00:00.000Z",
+        "updatedAt": "2026-10-01T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 98,
+          "regular": 98,
+          "discountRate": 0,
+          "unit": "volume",
+          "volume": 7
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
+    "key": "婚姻劇毒",
+    "region": "TW",
+    "title": "婚姻劇毒",
+    "cover": "https://taiwan-image.bookwalker.com.tw/product/315262/315262_1.jpg",
+    "authors": [
+      "依田瑞稀",
+      "静脈"
+    ],
+    "category": "漫畫",
+    "releasedAt": "2025-05-01T00:00:00.000Z",
+    "updatedAt": "2026-12-05T00:00:00.000Z",
+    "sources": [
+      "bookwalker_tw",
+      "renta_tw"
+    ],
+    "multiStore": true,
+    "bestRank": 125,
+    "offers": [
+      {
+        "source": "bookwalker_tw",
+        "url": "https://www.bookwalker.com.tw/product/315262",
+        "title": "婚姻劇毒 (13)",
+        "rank": 125,
+        "rankList": "rank",
+        "releasedAt": "2026-12-03T00:00:00.000Z",
+        "updatedAt": "2026-12-03T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 80,
+          "regular": 80,
+          "discountRate": 0,
+          "unit": "volume",
+          "rental": 10,
+          "isbn": null,
+          "volume": 13
+        },
+        "promo": null
+      },
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/613421",
+        "title": "婚姻劇毒",
+        "rank": null,
+        "rankList": "lookup",
+        "releasedAt": "2025-05-01T00:00:00.000Z",
+        "updatedAt": "2026-12-05T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 80,
+          "regular": 80,
+          "discountRate": 0,
+          "unit": "volume",
+          "volume": 13
         },
         "promo": null
       }
@@ -1394,43 +2214,6 @@
     ]
   },
   {
-    "key": "我在意的對象並不是男人",
-    "region": "TW",
-    "title": "我在意的對象並不是男人",
-    "cover": "https://cover.myrenta.com/733491.jpg",
-    "authors": [
-      "新井すみこ"
-    ],
-    "category": "百合漫畫",
-    "releasedAt": "2024-02-25T00:00:00.000Z",
-    "updatedAt": "2026-12-11T00:00:00.000Z",
-    "sources": [
-      "renta_tw"
-    ],
-    "multiStore": false,
-    "bestRank": 6,
-    "offers": [
-      {
-        "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/277691",
-        "title": "我在意的對象並不是男人",
-        "rank": 6,
-        "rankList": "month",
-        "releasedAt": "2024-02-25T00:00:00.000Z",
-        "updatedAt": "2026-12-11T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 179,
-          "regular": 210,
-          "discountRate": 15,
-          "unit": "volume",
-          "volume": 4
-        },
-        "promo": null
-      }
-    ]
-  },
-  {
     "key": "我又不會吃了妳我和前不良少年的戀愛情事",
     "region": "TW",
     "title": "我又不會吃了妳～我和前不良少年的戀愛情事",
@@ -1468,6 +2251,43 @@
     ]
   },
   {
+    "key": "我獨自升級",
+    "region": "TW",
+    "title": "我獨自升級  漫畫版",
+    "cover": "https://cover.myrenta.com/671781.jpg",
+    "authors": [
+      "DUBU(REDICE STUDIO)"
+    ],
+    "category": "少年漫畫",
+    "releasedAt": "2023-11-20T00:00:00.000Z",
+    "updatedAt": "2026-12-21T00:00:00.000Z",
+    "sources": [
+      "renta_tw"
+    ],
+    "multiStore": false,
+    "bestRank": 8,
+    "offers": [
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/256591",
+        "title": "我獨自升級  漫畫版",
+        "rank": 8,
+        "rankList": "month",
+        "releasedAt": "2023-11-20T00:00:00.000Z",
+        "updatedAt": "2026-12-21T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 224,
+          "regular": 224,
+          "discountRate": 0,
+          "unit": "volume",
+          "volume": 28
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
     "key": "溺愛誓約壞心眼男友的疼愛方法",
     "region": "TW",
     "title": "溺愛誓約～壞心眼男友的疼愛方法～",
@@ -1483,13 +2303,13 @@
       "renta_tw"
     ],
     "multiStore": false,
-    "bestRank": 7,
+    "bestRank": 8,
     "offers": [
       {
         "source": "renta_tw",
         "url": "https://tw.myrenta.com/item/682321",
         "title": "溺愛誓約～壞心眼男友的疼愛方法～",
-        "rank": 7,
+        "rank": 8,
         "rankList": "week",
         "releasedAt": "2025-08-27T00:00:00.000Z",
         "updatedAt": "2026-12-29T00:00:00.000Z",
@@ -1500,43 +2320,6 @@
           "discountRate": 0,
           "unit": "episode",
           "volume": 15
-        },
-        "promo": null
-      }
-    ]
-  },
-  {
-    "key": "我獨自升級",
-    "region": "TW",
-    "title": "我獨自升級  漫畫版",
-    "cover": "https://cover.myrenta.com/671781.jpg",
-    "authors": [
-      "DUBU(REDICE STUDIO)"
-    ],
-    "category": "少年漫畫",
-    "releasedAt": "2023-11-20T00:00:00.000Z",
-    "updatedAt": "2026-12-21T00:00:00.000Z",
-    "sources": [
-      "renta_tw"
-    ],
-    "multiStore": false,
-    "bestRank": 9,
-    "offers": [
-      {
-        "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/256591",
-        "title": "我獨自升級  漫畫版",
-        "rank": 9,
-        "rankList": "month",
-        "releasedAt": "2023-11-20T00:00:00.000Z",
-        "updatedAt": "2026-12-21T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 224,
-          "regular": 224,
-          "discountRate": 0,
-          "unit": "volume",
-          "volume": 28
         },
         "promo": null
       }
@@ -1617,16 +2400,54 @@
     ]
   },
   {
-    "key": "橡樹之下",
+    "key": "這個男人是我人生中最大的錯誤",
     "region": "TW",
-    "title": "橡樹之下",
-    "cover": "https://cover.myrenta.com/1352981.jpg",
+    "title": "這個男人是我人生中最大的錯誤",
+    "cover": "https://cover.myrenta.com/346641.jpg",
     "authors": [
-      "P"
+      "Kokonose Shiki"
     ],
     "category": "少女漫畫",
-    "releasedAt": "2025-07-25T00:00:00.000Z",
-    "updatedAt": "2026-07-24T00:00:00.000Z",
+    "releasedAt": "2020-05-04T00:00:00.000Z",
+    "updatedAt": "2026-12-30T00:00:00.000Z",
+    "sources": [
+      "renta_tw"
+    ],
+    "multiStore": false,
+    "bestRank": 11,
+    "offers": [
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/142921",
+        "title": "這個男人是我人生中最大的錯誤",
+        "rank": 11,
+        "rankList": "week",
+        "releasedAt": "2020-05-04T00:00:00.000Z",
+        "updatedAt": "2026-12-30T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 45,
+          "regular": 45,
+          "discountRate": 0,
+          "unit": "episode",
+          "volume": 84
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
+    "key": "黒妖的新娘直到人人厭惡的我獲得冷酷上尉的寵愛",
+    "region": "TW",
+    "title": "黒妖的新娘～直到人人厭惡的我獲得冷酷上尉的寵愛～",
+    "cover": "https://cover.myrenta.com/1254241.jpg",
+    "authors": [
+      "音中さわき",
+      "宮之みやこ"
+    ],
+    "category": "少女漫畫",
+    "releasedAt": "2025-05-25T00:00:00.000Z",
+    "updatedAt": "2026-12-30T00:00:00.000Z",
     "sources": [
       "renta_tw"
     ],
@@ -1635,19 +2456,19 @@
     "offers": [
       {
         "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/666901",
-        "title": "橡樹之下",
+        "url": "https://tw.myrenta.com/item/625621",
+        "title": "黒妖的新娘～直到人人厭惡的我獲得冷酷上尉的寵愛～",
         "rank": 12,
-        "rankList": "month",
-        "releasedAt": "2025-07-25T00:00:00.000Z",
-        "updatedAt": "2026-07-24T00:00:00.000Z",
+        "rankList": "week",
+        "releasedAt": "2025-05-25T00:00:00.000Z",
+        "updatedAt": "2026-12-30T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 225,
-          "regular": 285,
-          "discountRate": 21,
-          "unit": "volume",
-          "volume": 3
+          "current": 45,
+          "regular": 45,
+          "discountRate": 0,
+          "unit": "episode",
+          "volume": 19
         },
         "promo": null
       }
@@ -1691,16 +2512,53 @@
     ]
   },
   {
-    "key": "我們開始戀愛的理由",
+    "key": "一弦定音",
     "region": "TW",
-    "title": "我們開始戀愛的理由",
-    "cover": "https://cover.myrenta.com/1495531.jpg",
+    "title": "一弦定音！",
+    "cover": "https://cover.myrenta.com/172671.jpg",
     "authors": [
-      "ma2"
+      "アミュー"
+    ],
+    "category": "少年漫畫",
+    "releasedAt": "2019-01-07T00:00:00.000Z",
+    "updatedAt": "2026-06-03T00:00:00.000Z",
+    "sources": [
+      "renta_tw"
+    ],
+    "multiStore": false,
+    "bestRank": 13,
+    "offers": [
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/103861",
+        "title": "一弦定音！",
+        "rank": 13,
+        "rankList": "week",
+        "releasedAt": "2019-01-07T00:00:00.000Z",
+        "updatedAt": "2026-06-03T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 79,
+          "regular": 79,
+          "discountRate": 0,
+          "unit": "volume",
+          "volume": 33
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
+    "key": "橡樹之下",
+    "region": "TW",
+    "title": "橡樹之下",
+    "cover": "https://cover.myrenta.com/1352981.jpg",
+    "authors": [
+      "P"
     ],
     "category": "少女漫畫",
-    "releasedAt": "2025-12-25T00:00:00.000Z",
-    "updatedAt": "2026-01-15T00:00:00.000Z",
+    "releasedAt": "2025-07-25T00:00:00.000Z",
+    "updatedAt": "2026-07-24T00:00:00.000Z",
     "sources": [
       "renta_tw"
     ],
@@ -1709,19 +2567,58 @@
     "offers": [
       {
         "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/753601",
-        "title": "我們開始戀愛的理由",
+        "url": "https://tw.myrenta.com/item/666901",
+        "title": "橡樹之下",
         "rank": 14,
-        "rankList": "week",
-        "releasedAt": "2025-12-25T00:00:00.000Z",
-        "updatedAt": "2026-01-15T00:00:00.000Z",
+        "rankList": "month",
+        "releasedAt": "2025-07-25T00:00:00.000Z",
+        "updatedAt": "2026-07-24T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 39,
-          "regular": 39,
+          "current": 225,
+          "regular": 285,
+          "discountRate": 21,
+          "unit": "volume",
+          "volume": 3
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
+    "key": "不順遂的千金沒察覺到精英魔術師那過於沉重的愛",
+    "region": "TW",
+    "title": "不順遂的千金沒察覺到精英魔術師那過於沉重的愛",
+    "cover": "https://cover.myrenta.com/1609061.jpg",
+    "authors": [
+      "市川ショウ",
+      "夢魔子",
+      "よしざわ未菜子"
+    ],
+    "category": "少女漫畫",
+    "releasedAt": "2026-03-25T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z",
+    "sources": [
+      "renta_tw"
+    ],
+    "multiStore": false,
+    "bestRank": 15,
+    "offers": [
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/825161",
+        "title": "不順遂的千金沒察覺到精英魔術師那過於沉重的愛",
+        "rank": 15,
+        "rankList": "week",
+        "releasedAt": "2026-03-25T00:00:00.000Z",
+        "updatedAt": "2026-12-28T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 45,
+          "regular": 45,
           "discountRate": 0,
           "unit": "episode",
-          "volume": 4
+          "volume": 13
         },
         "promo": null
       }
@@ -1742,13 +2639,13 @@
       "renta_tw"
     ],
     "multiStore": false,
-    "bestRank": 15,
+    "bestRank": 16,
     "offers": [
       {
         "source": "renta_tw",
         "url": "https://tw.myrenta.com/item/825111",
         "title": "H2 和你在一起的日子 豪華版",
-        "rank": 15,
+        "rank": 16,
         "rankList": "month",
         "releasedAt": "2026-04-16T00:00:00.000Z",
         "updatedAt": "2026-04-16T00:00:00.000Z",
@@ -1779,13 +2676,13 @@
       "renta_tw"
     ],
     "multiStore": false,
-    "bestRank": 16,
+    "bestRank": 17,
     "offers": [
       {
         "source": "renta_tw",
         "url": "https://tw.myrenta.com/item/953431",
         "title": "哆啦A夢",
-        "rank": 16,
+        "rank": 17,
         "rankList": "month",
         "releasedAt": "2026-09-03T00:00:00.000Z",
         "updatedAt": "2026-09-03T00:00:00.000Z",
@@ -1796,6 +2693,43 @@
           "discountRate": 0,
           "unit": "volume",
           "volume": 45
+        },
+        "promo": null
+      }
+    ]
+  },
+  {
+    "key": "我們開始戀愛的理由",
+    "region": "TW",
+    "title": "我們開始戀愛的理由",
+    "cover": "https://cover.myrenta.com/1495531.jpg",
+    "authors": [
+      "ma2"
+    ],
+    "category": "少女漫畫",
+    "releasedAt": "2025-12-25T00:00:00.000Z",
+    "updatedAt": "2026-01-15T00:00:00.000Z",
+    "sources": [
+      "renta_tw"
+    ],
+    "multiStore": false,
+    "bestRank": 17,
+    "offers": [
+      {
+        "source": "renta_tw",
+        "url": "https://tw.myrenta.com/item/753601",
+        "title": "我們開始戀愛的理由",
+        "rank": 17,
+        "rankList": "week",
+        "releasedAt": "2025-12-25T00:00:00.000Z",
+        "updatedAt": "2026-01-15T00:00:00.000Z",
+        "price": {
+          "currency": "TWD",
+          "current": 39,
+          "regular": 39,
+          "discountRate": 0,
+          "unit": "episode",
+          "volume": 4
         },
         "promo": null
       }
@@ -1816,13 +2750,13 @@
       "renta_tw"
     ],
     "multiStore": false,
-    "bestRank": 17,
+    "bestRank": 18,
     "offers": [
       {
         "source": "renta_tw",
         "url": "https://tw.myrenta.com/item/1003761",
         "title": "藤子‧Ｆ‧不二雄大全集 哆啦Ａ夢大長篇",
-        "rank": 17,
+        "rank": 18,
         "rankList": "month",
         "releasedAt": "2026-12-02T00:00:00.000Z",
         "updatedAt": "2026-12-02T00:00:00.000Z",
@@ -1833,44 +2767,6 @@
           "discountRate": 0,
           "unit": "volume",
           "volume": 6
-        },
-        "promo": null
-      }
-    ]
-  },
-  {
-    "key": "黒妖的新娘直到人人厭惡的我獲得冷酷上尉的寵愛",
-    "region": "TW",
-    "title": "黒妖的新娘～直到人人厭惡的我獲得冷酷上尉的寵愛～",
-    "cover": "https://cover.myrenta.com/1254241.jpg",
-    "authors": [
-      "音中さわき",
-      "宮之みやこ"
-    ],
-    "category": "少女漫畫",
-    "releasedAt": "2025-05-25T00:00:00.000Z",
-    "updatedAt": "2026-12-28T00:00:00.000Z",
-    "sources": [
-      "renta_tw"
-    ],
-    "multiStore": false,
-    "bestRank": 17,
-    "offers": [
-      {
-        "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/625621",
-        "title": "黒妖的新娘～直到人人厭惡的我獲得冷酷上尉的寵愛～",
-        "rank": 17,
-        "rankList": "week",
-        "releasedAt": "2025-05-25T00:00:00.000Z",
-        "updatedAt": "2026-12-28T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 45,
-          "regular": 45,
-          "discountRate": 0,
-          "unit": "episode",
-          "volume": 18
         },
         "promo": null
       }
@@ -1892,13 +2788,13 @@
       "renta_tw"
     ],
     "multiStore": false,
-    "bestRank": 18,
+    "bestRank": 19,
     "offers": [
       {
         "source": "renta_tw",
         "url": "https://tw.myrenta.com/item/54782",
         "title": "懷胎十月的鶼鰈夫妻情事～本該是最後的那一夜，竟意外懷上了愛的結晶～",
-        "rank": 18,
+        "rank": 19,
         "rankList": "month",
         "releasedAt": "2025-07-28T00:00:00.000Z",
         "updatedAt": "2026-12-10T00:00:00.000Z",
@@ -1909,43 +2805,6 @@
           "discountRate": 0,
           "unit": "episode",
           "volume": 14
-        },
-        "promo": null
-      }
-    ]
-  },
-  {
-    "key": "在侍寢成為禁忌的這個世界",
-    "region": "TW",
-    "title": "在侍寢成為禁忌的這個世界",
-    "cover": "https://cover.myrenta.com/866171.jpg",
-    "authors": [
-      "Kuryuu"
-    ],
-    "category": "少女漫畫",
-    "releasedAt": "2024-07-10T00:00:00.000Z",
-    "updatedAt": "2026-12-22T00:00:00.000Z",
-    "sources": [
-      "renta_tw"
-    ],
-    "multiStore": false,
-    "bestRank": 18,
-    "offers": [
-      {
-        "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/373451",
-        "title": "在侍寢成為禁忌的這個世界",
-        "rank": 18,
-        "rankList": "week",
-        "releasedAt": "2024-07-10T00:00:00.000Z",
-        "updatedAt": "2026-12-22T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 45,
-          "regular": 45,
-          "discountRate": 0,
-          "unit": "episode",
-          "volume": 31
         },
         "promo": null
       }
@@ -1966,13 +2825,13 @@
       "renta_tw"
     ],
     "multiStore": false,
-    "bestRank": 19,
+    "bestRank": 20,
     "offers": [
       {
         "source": "renta_tw",
         "url": "https://tw.myrenta.com/item/257351",
         "title": "冷酷同期的溺愛癖好",
-        "rank": 19,
+        "rank": 20,
         "rankList": "month",
         "releasedAt": "2023-11-20T00:00:00.000Z",
         "updatedAt": "2026-12-10T00:00:00.000Z",
@@ -1989,17 +2848,16 @@
     ]
   },
   {
-    "key": "甜蜜婚霸道總裁愛上我之專屬獨寵心動",
+    "key": "在侍寢成為禁忌的這個世界",
     "region": "TW",
-    "title": "甜蜜婚～霸道總裁愛上我之專屬獨寵心動～",
-    "cover": "https://cover.myrenta.com/395272.jpg",
+    "title": "在侍寢成為禁忌的這個世界",
+    "cover": "https://cover.myrenta.com/866171.jpg",
     "authors": [
-      "也田ゆき",
-      "明生茉依"
+      "Kuryuu"
     ],
     "category": "少女漫畫",
-    "releasedAt": "2025-08-04T00:00:00.000Z",
-    "updatedAt": "2026-12-25T00:00:00.000Z",
+    "releasedAt": "2024-07-10T00:00:00.000Z",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
     "sources": [
       "renta_tw"
     ],
@@ -2008,19 +2866,19 @@
     "offers": [
       {
         "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/54852",
-        "title": "甜蜜婚～霸道總裁愛上我之專屬獨寵心動～",
+        "url": "https://tw.myrenta.com/item/373451",
+        "title": "在侍寢成為禁忌的這個世界",
         "rank": 20,
         "rankList": "week",
-        "releasedAt": "2025-08-04T00:00:00.000Z",
-        "updatedAt": "2026-12-25T00:00:00.000Z",
+        "releasedAt": "2024-07-10T00:00:00.000Z",
+        "updatedAt": "2026-12-22T00:00:00.000Z",
         "price": {
           "currency": "TWD",
-          "current": 40,
-          "regular": 40,
+          "current": 45,
+          "regular": 45,
           "discountRate": 0,
           "unit": "episode",
-          "volume": 12
+          "volume": 31
         },
         "promo": null
       }
@@ -2048,7 +2906,7 @@
         "url": "https://tw.myrenta.com/item/262421",
         "title": "被低體溫男子纏上了。",
         "rank": 21,
-        "rankList": "month",
+        "rankList": "week",
         "releasedAt": "2023-12-07T00:00:00.000Z",
         "updatedAt": "2026-11-17T00:00:00.000Z",
         "price": {
@@ -2079,13 +2937,13 @@
       "renta_tw"
     ],
     "multiStore": false,
-    "bestRank": 21,
+    "bestRank": 22,
     "offers": [
       {
         "source": "renta_tw",
         "url": "https://tw.myrenta.com/item/695481",
         "title": "被賣掉的紅棕髮新娘成了龍騎士大人的最愛",
-        "rank": 21,
+        "rank": 22,
         "rankList": "week",
         "releasedAt": "2025-09-25T00:00:00.000Z",
         "updatedAt": "2026-12-28T00:00:00.000Z",
@@ -2118,13 +2976,13 @@
       "renta_tw"
     ],
     "multiStore": false,
-    "bestRank": 22,
+    "bestRank": 24,
     "offers": [
       {
         "source": "renta_tw",
         "url": "https://tw.myrenta.com/item/156401",
         "title": "藥屋少女的呢喃～貓貓的後宮解謎手帳～",
-        "rank": 22,
+        "rank": 24,
         "rankList": "month",
         "releasedAt": "2020-10-12T00:00:00.000Z",
         "updatedAt": "2026-12-16T00:00:00.000Z",
@@ -2135,119 +2993,6 @@
           "discountRate": 0,
           "unit": "volume",
           "volume": 20
-        },
-        "promo": null
-      }
-    ]
-  },
-  {
-    "key": "不順遂的千金沒察覺到精英魔術師那過於沉重的愛",
-    "region": "TW",
-    "title": "不順遂的千金沒察覺到精英魔術師那過於沉重的愛",
-    "cover": "https://cover.myrenta.com/1609061.jpg",
-    "authors": [
-      "市川ショウ",
-      "夢魔子",
-      "よしざわ未菜子"
-    ],
-    "category": "少女漫畫",
-    "releasedAt": "2026-03-25T00:00:00.000Z",
-    "updatedAt": "2026-12-28T00:00:00.000Z",
-    "sources": [
-      "renta_tw"
-    ],
-    "multiStore": false,
-    "bestRank": 22,
-    "offers": [
-      {
-        "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/825161",
-        "title": "不順遂的千金沒察覺到精英魔術師那過於沉重的愛",
-        "rank": 22,
-        "rankList": "week",
-        "releasedAt": "2026-03-25T00:00:00.000Z",
-        "updatedAt": "2026-12-28T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 45,
-          "regular": 45,
-          "discountRate": 0,
-          "unit": "episode",
-          "volume": 13
-        },
-        "promo": null
-      }
-    ]
-  },
-  {
-    "key": "外送推友推誠不工",
-    "region": "TW",
-    "title": "外送推友推誠不工",
-    "cover": "https://cover.myrenta.com/1475081.jpg",
-    "authors": [
-      "青島小虎"
-    ],
-    "category": "少年漫畫",
-    "releasedAt": "2025-12-01T00:00:00.000Z",
-    "updatedAt": "2026-12-09T00:00:00.000Z",
-    "sources": [
-      "renta_tw"
-    ],
-    "multiStore": false,
-    "bestRank": 24,
-    "offers": [
-      {
-        "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/740151",
-        "title": "外送推友推誠不工",
-        "rank": 24,
-        "rankList": "month",
-        "releasedAt": "2025-12-01T00:00:00.000Z",
-        "updatedAt": "2026-12-09T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 98,
-          "regular": 98,
-          "discountRate": 0,
-          "unit": "volume",
-          "volume": 3
-        },
-        "promo": null
-      }
-    ]
-  },
-  {
-    "key": "我們是特殊清潔師",
-    "region": "TW",
-    "title": "我們是特殊清潔師",
-    "cover": "https://cover.myrenta.com/1226691.jpg",
-    "authors": [
-      "沖田×華"
-    ],
-    "category": "其他漫畫",
-    "releasedAt": "2025-05-05T00:00:00.000Z",
-    "updatedAt": "2026-09-01T00:00:00.000Z",
-    "sources": [
-      "renta_tw"
-    ],
-    "multiStore": false,
-    "bestRank": 24,
-    "offers": [
-      {
-        "source": "renta_tw",
-        "url": "https://tw.myrenta.com/item/613281",
-        "title": "我們是特殊清潔師",
-        "rank": 24,
-        "rankList": "week",
-        "releasedAt": "2025-05-05T00:00:00.000Z",
-        "updatedAt": "2026-09-01T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 210,
-          "regular": 210,
-          "discountRate": 0,
-          "unit": "volume",
-          "volume": 5
         },
         "promo": null
       }
@@ -2269,13 +3014,13 @@
       "bookwalker_tw"
     ],
     "multiStore": false,
-    "bestRank": 123,
+    "bestRank": 85,
     "offers": [
       {
         "source": "bookwalker_tw",
         "url": "https://www.bookwalker.com.tw/product/313691",
         "title": "幼女戰記 (32)",
-        "rank": 123,
+        "rank": 85,
         "rankList": "rank",
         "releasedAt": "2026-11-20T00:00:00.000Z",
         "updatedAt": "2026-11-20T00:00:00.000Z",
@@ -2288,84 +3033,6 @@
           "rental": 13,
           "isbn": "9786264685467",
           "volume": 32
-        },
-        "promo": null
-      }
-    ]
-  },
-  {
-    "key": "春天的平靜之藍單行本版",
-    "region": "TW",
-    "title": "春天的平靜之藍(單行本版)",
-    "cover": "https://taiwan-image.bookwalker.com.tw/product/311181/311181_1.jpg",
-    "authors": [
-      "依波きさ"
-    ],
-    "category": "漫畫",
-    "releasedAt": "2026-10-20T00:00:00.000Z",
-    "updatedAt": "2026-10-20T00:00:00.000Z",
-    "sources": [
-      "bookwalker_tw"
-    ],
-    "multiStore": false,
-    "bestRank": 124,
-    "offers": [
-      {
-        "source": "bookwalker_tw",
-        "url": "https://www.bookwalker.com.tw/product/311181",
-        "title": "春天的平靜之藍【20P小冊子】",
-        "rank": 124,
-        "rankList": "rank",
-        "releasedAt": "2026-10-20T00:00:00.000Z",
-        "updatedAt": "2026-10-20T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 39,
-          "regular": 39,
-          "discountRate": 0,
-          "unit": "volume",
-          "rental": 5,
-          "isbn": null,
-          "volume": 2
-        },
-        "promo": null
-      }
-    ]
-  },
-  {
-    "key": "我的藍色貓咪",
-    "region": "TW",
-    "title": "我的藍色貓咪",
-    "cover": "https://taiwan-image.bookwalker.com.tw/product/312820/312820_1.jpg",
-    "authors": [
-      "井波エン"
-    ],
-    "category": "漫畫",
-    "releasedAt": "2026-11-04T00:00:00.000Z",
-    "updatedAt": "2026-11-04T00:00:00.000Z",
-    "sources": [
-      "bookwalker_tw"
-    ],
-    "multiStore": false,
-    "bestRank": 129,
-    "offers": [
-      {
-        "source": "bookwalker_tw",
-        "url": "https://www.bookwalker.com.tw/product/312820",
-        "title": "我的藍色貓咪",
-        "rank": 129,
-        "rankList": "rank",
-        "releasedAt": "2026-11-04T00:00:00.000Z",
-        "updatedAt": "2026-11-04T00:00:00.000Z",
-        "price": {
-          "currency": "TWD",
-          "current": 150,
-          "regular": 150,
-          "discountRate": 0,
-          "unit": "volume",
-          "rental": 38,
-          "isbn": "9786267836682",
-          "volume": 1
         },
         "promo": null
       }
