@@ -481,34 +481,6 @@
   {
     "source": "renta_tw",
     "region": "TW",
-    "id": "220161",
-    "url": "https://tw.myrenta.com/item/220161",
-    "title": "SAKAMOTO DAYS 坂本日常",
-    "seriesTitle": "SAKAMOTO DAYS 坂本日常",
-    "authors": [
-      "鈴木祐斗"
-    ],
-    "cover": "https://cover.myrenta.com/573091.jpg",
-    "category": "少年漫畫",
-    "rating": "all",
-    "rank": null,
-    "rankList": "lookup",
-    "releasedAt": "2023-03-09T00:00:00.000Z",
-    "updatedAt": "2026-12-05T00:00:00.000Z",
-    "price": {
-      "currency": "TWD",
-      "current": 80,
-      "regular": 80,
-      "discountRate": 0,
-      "unit": "volume",
-      "volume": 26
-    },
-    "promo": null,
-    "titleKey": "sakamotodays坂本日常"
-  },
-  {
-    "source": "renta_tw",
-    "region": "TW",
     "id": "467281",
     "url": "https://tw.myrenta.com/item/467281",
     "title": "神樂鉢",
@@ -788,6 +760,34 @@
     },
     "promo": null,
     "titleKey": "aftergod神墮之境"
+  },
+  {
+    "source": "renta_tw",
+    "region": "TW",
+    "id": "129161",
+    "url": "https://tw.myrenta.com/item/129161",
+    "title": "ONE PIECE～航海王～",
+    "seriesTitle": "ONE PIECE～航海王～",
+    "authors": [
+      "尾田栄一郎"
+    ],
+    "cover": "https://cover.myrenta.com/279621.jpg",
+    "category": "少年漫畫",
+    "rating": "all",
+    "rank": null,
+    "rankList": "lookup",
+    "releasedAt": "2019-11-07T00:00:00.000Z",
+    "updatedAt": "2026-11-05T00:00:00.000Z",
+    "price": {
+      "currency": "TWD",
+      "current": 80,
+      "regular": 80,
+      "discountRate": 0,
+      "unit": "volume",
+      "volume": 114
+    },
+    "promo": null,
+    "titleKey": "onepiece航海王"
   },
   {
     "source": "renta_tw",
