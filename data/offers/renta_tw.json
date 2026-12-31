@@ -102,9 +102,9 @@
     "updatedAt": "2026-10-06T00:00:00.000Z",
     "price": {
       "currency": "TWD",
-      "current": 83,
+      "current": 105,
       "regular": 105,
-      "discountRate": 21,
+      "discountRate": 0,
       "unit": "volume",
       "volume": 5
     },
@@ -130,9 +130,9 @@
     "updatedAt": "2026-12-11T00:00:00.000Z",
     "price": {
       "currency": "TWD",
-      "current": 179,
+      "current": 210,
       "regular": 210,
-      "discountRate": 15,
+      "discountRate": 0,
       "unit": "volume",
       "volume": 4
     },
@@ -170,34 +170,6 @@
   {
     "source": "renta_tw",
     "region": "TW",
-    "id": "953481",
-    "url": "https://tw.myrenta.com/item/953481",
-    "title": "我又不會吃了妳～我和前不良少年的戀愛情事",
-    "seriesTitle": "我又不會吃了妳～我和前不良少年的戀愛情事",
-    "authors": [
-      "Migita Ikoi"
-    ],
-    "cover": "https://cover.myrenta.com/1796811.jpg",
-    "category": "少女漫畫",
-    "rating": "all",
-    "rank": 8,
-    "rankList": "month",
-    "releasedAt": "2026-08-25T00:00:00.000Z",
-    "updatedAt": "2026-11-13T00:00:00.000Z",
-    "price": {
-      "currency": "TWD",
-      "current": 39,
-      "regular": 39,
-      "discountRate": 0,
-      "unit": "episode",
-      "volume": 11
-    },
-    "promo": null,
-    "titleKey": "我又不會吃了妳我和前不良少年的戀愛情事"
-  },
-  {
-    "source": "renta_tw",
-    "region": "TW",
     "id": "256591",
     "url": "https://tw.myrenta.com/item/256591",
     "title": "我獨自升級  漫畫版",
@@ -208,7 +180,7 @@
     "cover": "https://cover.myrenta.com/671781.jpg",
     "category": "少年漫畫",
     "rating": "all",
-    "rank": 9,
+    "rank": 8,
     "rankList": "month",
     "releasedAt": "2023-11-20T00:00:00.000Z",
     "updatedAt": "2026-12-21T00:00:00.000Z",
@@ -236,7 +208,7 @@
     "cover": "https://cover.myrenta.com/1326391.jpg",
     "category": "少年漫畫",
     "rating": "all",
-    "rank": 10,
+    "rank": 9,
     "rankList": "month",
     "releasedAt": "2023-11-03T00:00:00.000Z",
     "updatedAt": "2026-12-18T00:00:00.000Z",
@@ -264,7 +236,7 @@
     "cover": "https://cover.myrenta.com/671701.jpg",
     "category": "少女漫畫",
     "rating": "all",
-    "rank": 11,
+    "rank": 10,
     "rankList": "month",
     "releasedAt": "2023-11-08T00:00:00.000Z",
     "updatedAt": "2026-10-20T00:00:00.000Z",
@@ -292,15 +264,15 @@
     "cover": "https://cover.myrenta.com/1352981.jpg",
     "category": "少女漫畫",
     "rating": "all",
-    "rank": 12,
+    "rank": 11,
     "rankList": "month",
     "releasedAt": "2025-07-25T00:00:00.000Z",
     "updatedAt": "2026-07-24T00:00:00.000Z",
     "price": {
       "currency": "TWD",
-      "current": 225,
+      "current": 285,
       "regular": 285,
-      "discountRate": 21,
+      "discountRate": 0,
       "unit": "volume",
       "volume": 3
     },
@@ -320,7 +292,7 @@
     "cover": "https://cover.myrenta.com/978771.jpg",
     "category": "青年漫畫",
     "rating": "all",
-    "rank": 13,
+    "rank": 12,
     "rankList": "month",
     "releasedAt": "2024-10-18T00:00:00.000Z",
     "updatedAt": "2026-12-11T00:00:00.000Z",
@@ -348,7 +320,7 @@
     "cover": "https://cover.myrenta.com/1701711.jpg",
     "category": "少年漫畫",
     "rating": "all",
-    "rank": 14,
+    "rank": 13,
     "rankList": "month",
     "releasedAt": "2026-06-18T00:00:00.000Z",
     "updatedAt": "2026-11-05T00:00:00.000Z",
@@ -362,6 +334,34 @@
     },
     "promo": null,
     "titleKey": "地縛少年花子君"
+  },
+  {
+    "source": "renta_tw",
+    "region": "TW",
+    "id": "953481",
+    "url": "https://tw.myrenta.com/item/953481",
+    "title": "我又不會吃了妳～我和前不良少年的戀愛情事",
+    "seriesTitle": "我又不會吃了妳～我和前不良少年的戀愛情事",
+    "authors": [
+      "Migita Ikoi"
+    ],
+    "cover": "https://cover.myrenta.com/1796811.jpg",
+    "category": "少女漫畫",
+    "rating": "all",
+    "rank": 14,
+    "rankList": "month",
+    "releasedAt": "2026-08-25T00:00:00.000Z",
+    "updatedAt": "2026-11-13T00:00:00.000Z",
+    "price": {
+      "currency": "TWD",
+      "current": 39,
+      "regular": 39,
+      "discountRate": 0,
+      "unit": "episode",
+      "volume": 11
+    },
+    "promo": null,
+    "titleKey": "我又不會吃了妳我和前不良少年的戀愛情事"
   },
   {
     "source": "renta_tw",
@@ -394,34 +394,6 @@
   {
     "source": "renta_tw",
     "region": "TW",
-    "id": "953431",
-    "url": "https://tw.myrenta.com/item/953431",
-    "title": "哆啦A夢",
-    "seriesTitle": "哆啦A夢",
-    "authors": [
-      "藤子・F・不二雄"
-    ],
-    "cover": "https://cover.myrenta.com/1795601.jpg",
-    "category": "少年漫畫",
-    "rating": "all",
-    "rank": 17,
-    "rankList": "month",
-    "releasedAt": "2026-09-03T00:00:00.000Z",
-    "updatedAt": "2026-09-03T00:00:00.000Z",
-    "price": {
-      "currency": "TWD",
-      "current": 98,
-      "regular": 98,
-      "discountRate": 0,
-      "unit": "volume",
-      "volume": 45
-    },
-    "promo": null,
-    "titleKey": "哆啦a夢"
-  },
-  {
-    "source": "renta_tw",
-    "region": "TW",
     "id": "682321",
     "url": "https://tw.myrenta.com/item/682321",
     "title": "溺愛誓約～壞心眼男友的疼愛方法～",
@@ -433,7 +405,7 @@
     "cover": "https://cover.myrenta.com/1380811.jpg",
     "category": "少女漫畫",
     "rating": "all",
-    "rank": 18,
+    "rank": 17,
     "rankList": "month",
     "releasedAt": "2025-08-27T00:00:00.000Z",
     "updatedAt": "2026-12-31T00:00:00.000Z",
@@ -447,6 +419,34 @@
     },
     "promo": null,
     "titleKey": "溺愛誓約壞心眼男友的疼愛方法"
+  },
+  {
+    "source": "renta_tw",
+    "region": "TW",
+    "id": "953431",
+    "url": "https://tw.myrenta.com/item/953431",
+    "title": "哆啦A夢",
+    "seriesTitle": "哆啦A夢",
+    "authors": [
+      "藤子・F・不二雄"
+    ],
+    "cover": "https://cover.myrenta.com/1795601.jpg",
+    "category": "少年漫畫",
+    "rating": "all",
+    "rank": 18,
+    "rankList": "month",
+    "releasedAt": "2026-09-03T00:00:00.000Z",
+    "updatedAt": "2026-09-03T00:00:00.000Z",
+    "price": {
+      "currency": "TWD",
+      "current": 98,
+      "regular": 98,
+      "discountRate": 0,
+      "unit": "volume",
+      "volume": 45
+    },
+    "promo": null,
+    "titleKey": "哆啦a夢"
   },
   {
     "source": "renta_tw",
@@ -566,34 +566,6 @@
   {
     "source": "renta_tw",
     "region": "TW",
-    "id": "142921",
-    "url": "https://tw.myrenta.com/item/142921",
-    "title": "這個男人是我人生中最大的錯誤",
-    "seriesTitle": "這個男人是我人生中最大的錯誤",
-    "authors": [
-      "Kokonose Shiki"
-    ],
-    "cover": "https://cover.myrenta.com/346641.jpg",
-    "category": "少女漫畫",
-    "rating": "all",
-    "rank": 11,
-    "rankList": "week",
-    "releasedAt": "2020-05-04T00:00:00.000Z",
-    "updatedAt": "2026-12-31T00:00:00.000Z",
-    "price": {
-      "currency": "TWD",
-      "current": 45,
-      "regular": 45,
-      "discountRate": 0,
-      "unit": "episode",
-      "volume": 85
-    },
-    "promo": null,
-    "titleKey": "這個男人是我人生中最大的錯誤"
-  },
-  {
-    "source": "renta_tw",
-    "region": "TW",
     "id": "625621",
     "url": "https://tw.myrenta.com/item/625621",
     "title": "黒妖的新娘～直到人人厭惡的我獲得冷酷上尉的寵愛～",
@@ -605,7 +577,7 @@
     "cover": "https://cover.myrenta.com/1254241.jpg",
     "category": "少女漫畫",
     "rating": "all",
-    "rank": 12,
+    "rank": 6,
     "rankList": "week",
     "releasedAt": "2025-05-25T00:00:00.000Z",
     "updatedAt": "2026-12-30T00:00:00.000Z",
@@ -623,6 +595,34 @@
   {
     "source": "renta_tw",
     "region": "TW",
+    "id": "142921",
+    "url": "https://tw.myrenta.com/item/142921",
+    "title": "這個男人是我人生中最大的錯誤",
+    "seriesTitle": "這個男人是我人生中最大的錯誤",
+    "authors": [
+      "Kokonose Shiki"
+    ],
+    "cover": "https://cover.myrenta.com/346641.jpg",
+    "category": "少女漫畫",
+    "rating": "all",
+    "rank": 8,
+    "rankList": "week",
+    "releasedAt": "2020-05-04T00:00:00.000Z",
+    "updatedAt": "2027-01-01T00:00:00.000Z",
+    "price": {
+      "currency": "TWD",
+      "current": 45,
+      "regular": 45,
+      "discountRate": 0,
+      "unit": "episode",
+      "volume": 86
+    },
+    "promo": null,
+    "titleKey": "這個男人是我人生中最大的錯誤"
+  },
+  {
+    "source": "renta_tw",
+    "region": "TW",
     "id": "103861",
     "url": "https://tw.myrenta.com/item/103861",
     "title": "一弦定音！",
@@ -633,7 +633,7 @@
     "cover": "https://cover.myrenta.com/172671.jpg",
     "category": "少年漫畫",
     "rating": "all",
-    "rank": 13,
+    "rank": 12,
     "rankList": "week",
     "releasedAt": "2019-01-07T00:00:00.000Z",
     "updatedAt": "2026-06-03T00:00:00.000Z",
@@ -663,7 +663,7 @@
     "cover": "https://cover.myrenta.com/1609061.jpg",
     "category": "少女漫畫",
     "rating": "all",
-    "rank": 14,
+    "rank": 13,
     "rankList": "week",
     "releasedAt": "2026-03-25T00:00:00.000Z",
     "updatedAt": "2026-12-28T00:00:00.000Z",
@@ -691,7 +691,7 @@
     "cover": "https://cover.myrenta.com/573091.jpg",
     "category": "少年漫畫",
     "rating": "all",
-    "rank": 15,
+    "rank": 14,
     "rankList": "week",
     "releasedAt": "2023-03-09T00:00:00.000Z",
     "updatedAt": "2026-12-05T00:00:00.000Z",
@@ -705,6 +705,34 @@
     },
     "promo": null,
     "titleKey": "sakamotodays坂本日常"
+  },
+  {
+    "source": "renta_tw",
+    "region": "TW",
+    "id": "467281",
+    "url": "https://tw.myrenta.com/item/467281",
+    "title": "神樂鉢",
+    "seriesTitle": "神樂鉢",
+    "authors": [
+      "外薗健"
+    ],
+    "cover": "https://cover.myrenta.com/1008731.jpg",
+    "category": "少年漫畫",
+    "rating": "all",
+    "rank": 16,
+    "rankList": "week",
+    "releasedAt": "2024-11-07T00:00:00.000Z",
+    "updatedAt": "2026-11-19T00:00:00.000Z",
+    "price": {
+      "currency": "TWD",
+      "current": 80,
+      "regular": 80,
+      "discountRate": 0,
+      "unit": "volume",
+      "volume": 11
+    },
+    "promo": null,
+    "titleKey": "神樂鉢"
   },
   {
     "source": "renta_tw",
@@ -734,34 +762,6 @@
     },
     "promo": null,
     "titleKey": "一對一的甜點課程"
-  },
-  {
-    "source": "renta_tw",
-    "region": "TW",
-    "id": "753601",
-    "url": "https://tw.myrenta.com/item/753601",
-    "title": "我們開始戀愛的理由",
-    "seriesTitle": "我們開始戀愛的理由",
-    "authors": [
-      "ma2"
-    ],
-    "cover": "https://cover.myrenta.com/1495531.jpg",
-    "category": "少女漫畫",
-    "rating": "all",
-    "rank": 19,
-    "rankList": "week",
-    "releasedAt": "2025-12-25T00:00:00.000Z",
-    "updatedAt": "2026-01-15T00:00:00.000Z",
-    "price": {
-      "currency": "TWD",
-      "current": 39,
-      "regular": 39,
-      "discountRate": 0,
-      "unit": "episode",
-      "volume": 4
-    },
-    "promo": null,
-    "titleKey": "我們開始戀愛的理由"
   },
   {
     "source": "renta_tw",
@@ -819,5 +819,34 @@
     },
     "promo": null,
     "titleKey": "被低體溫男子纏上了"
+  },
+  {
+    "source": "renta_tw",
+    "region": "TW",
+    "id": "54852",
+    "url": "https://tw.myrenta.com/item/54852",
+    "title": "甜蜜婚～霸道總裁愛上我之專屬獨寵心動～",
+    "seriesTitle": "甜蜜婚～霸道總裁愛上我之專屬獨寵心動～",
+    "authors": [
+      "也田ゆき",
+      "明生茉依"
+    ],
+    "cover": "https://cover.myrenta.com/395272.jpg",
+    "category": "少女漫畫",
+    "rating": "all",
+    "rank": 22,
+    "rankList": "week",
+    "releasedAt": "2025-08-04T00:00:00.000Z",
+    "updatedAt": "2026-12-25T00:00:00.000Z",
+    "price": {
+      "currency": "TWD",
+      "current": 40,
+      "regular": 40,
+      "discountRate": 0,
+      "unit": "episode",
+      "volume": 12
+    },
+    "promo": null,
+    "titleKey": "甜蜜婚霸道總裁愛上我之專屬獨寵心動"
   }
 ]

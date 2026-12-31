@@ -439,9 +439,9 @@
     "updatedAt": "2025-04-14T00:00:00.000Z",
     "price": {
       "currency": "TWD",
-      "current": 83,
+      "current": 105,
       "regular": 105,
-      "discountRate": 21,
+      "discountRate": 0,
       "unit": "volume",
       "volume": 10
     },
@@ -477,34 +477,6 @@
     },
     "promo": null,
     "titleKey": "安逸領主的愉快領地防衛"
-  },
-  {
-    "source": "renta_tw",
-    "region": "TW",
-    "id": "467281",
-    "url": "https://tw.myrenta.com/item/467281",
-    "title": "神樂鉢",
-    "seriesTitle": "神樂鉢",
-    "authors": [
-      "外薗健"
-    ],
-    "cover": "https://cover.myrenta.com/1008731.jpg",
-    "category": "少年漫畫",
-    "rating": "all",
-    "rank": null,
-    "rankList": "lookup",
-    "releasedAt": "2024-11-07T00:00:00.000Z",
-    "updatedAt": "2026-11-19T00:00:00.000Z",
-    "price": {
-      "currency": "TWD",
-      "current": 80,
-      "regular": 80,
-      "discountRate": 0,
-      "unit": "volume",
-      "volume": 11
-    },
-    "promo": null,
-    "titleKey": "神樂鉢"
   },
   {
     "source": "renta_tw",
@@ -581,9 +553,9 @@
     "updatedAt": "2026-10-31T00:00:00.000Z",
     "price": {
       "currency": "TWD",
-      "current": 91,
+      "current": 115,
       "regular": 115,
-      "discountRate": 21,
+      "discountRate": 0,
       "unit": "volume",
       "volume": 14
     },
